@@ -10,7 +10,7 @@ import 'hashes.dart';
 /// عشوائية النظام دائماً — بحيث لا يمكن لمُدخل ضعيف أن يُضعِف الناتج.
 class EntropySource {
   /// البانِ الافتراضي يستخدم `Random.secure()`. المُعامل `random` مخصّص
-  /// للاختبار فقط — لا تُمرِّر `Random()` غير الآمن في كود الإنتاج.
+  /// للاختبار فقط — لا تُمرِّر مولّداً غير آمن (غير `Random.secure`) في كود الإنتاج.
   EntropySource([Random? random]) : _random = random ?? Random.secure();
 
   final Random _random;
