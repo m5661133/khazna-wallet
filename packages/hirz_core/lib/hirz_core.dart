@@ -8,3 +8,4 @@ export 'src/networks.dart' show HirzNetwork, HirzNetworkInfo;
 export 'src/models.dart' show DerivedAccount;
 export 'src/derivation_service.dart' show DerivationService;
 export 'src/qr_service.dart' show QrService;
+export 'src/verification_service.dart' show VerificationService;
