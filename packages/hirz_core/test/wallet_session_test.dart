@@ -45,4 +45,11 @@ void main() {
     expect(withPass.accounts.first.address,
         isNot(noPass.accounts.first.address));
   });
+
+  test('generateFromMnemonic يرمي ArgumentError لعبارة بـ checksum خاطئ', () {
+    final s = WalletSession();
+    const invalid =
+        'abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon';
+    expect(() => s.generateFromMnemonic(invalid), throwsArgumentError);
+  });
 }

@@ -54,6 +54,9 @@ class WalletSession {
     String label = '',
     String passphrase = '',
   }) {
+    if (!_mnemonic.validateMnemonic(mnemonic)) {
+      throw ArgumentError('عبارة استرجاع غير صالحة (checksum خاطئ)');
+    }
     final seed = _mnemonic.mnemonicToSeed(mnemonic, passphrase: passphrase);
     final accounts = _derivation.deriveAll(seed);
     final card = WalletCard(
