@@ -69,6 +69,12 @@ class HdNode {
     final ir = i.sublist(32, 64);
     // ki = (IL + kpar) mod n.
     final ki = (il + _bytesToBigInt(privateKey)) % _n;
+    // وفق BIP32: إن كان IL >= n أو ki == 0 فالمشتق غير صالح (احتمال ~2⁻¹²٧
+    // عملياً مستحيل الحدوث) ويجب تخطّي الفهرس — هنا نرمي بدل التخطّي
+    // الصامت لأن الاستدعاء أحادي الفهرس ولا يوجد "الفهرس التالي" ضمني.
+    if (il >= _n || ki == BigInt.zero) {
+      throw StateError('مفتاح مشتق غير صالح — احتمال نادر جداً (BIP32)');
+    }
     return HdNode(_bigIntToBytes(ki, 32), Uint8List.fromList(ir));
   }
 
