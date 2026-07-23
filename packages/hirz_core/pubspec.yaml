@@ -1,0 +1,11 @@
+name: hirz_core
+description: نواة حِرز لتوليد المحافظ الباردة (BIP39/BIP32) — بلا شبكة وبلا تخزين.
+version: 0.1.0
+publish_to: none
+environment:
+  sdk: ^3.12.0
+dependencies:
+  pointycastle: ^3.9.1
+dev_dependencies:
+  test: ^1.25.0
+  lints: ^4.0.0
