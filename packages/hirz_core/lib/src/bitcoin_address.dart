@@ -11,6 +11,9 @@ const _b58Alphabet =
 /// يشتق عنوان P2WPKH (bech32، witness v0) من مفتاح عام مضغوط ٣٣ بايت.
 /// النتيجة سلسلة `bc1...` على الشبكة الرئيسية.
 String p2wpkhAddress(Uint8List publicKey33) {
+  if (publicKey33.length != 33) {
+    throw ArgumentError('المفتاح العام يجب أن يكون ٣٣ بايت (مضغوط)');
+  }
   final program = hash160(publicKey33); // برنامج الشاهد ٢٠ بايت
   // البيانات = نسخة الشاهد (0) متبوعة بالبرنامج محوَّلاً من ٨ إلى ٥ بتات.
   final data = <int>[0, ..._convertBits(program, 8, 5, true)];
@@ -20,6 +23,9 @@ String p2wpkhAddress(Uint8List publicKey33) {
 /// يحوّل مفتاحاً خاصاً ٣٢ بايت إلى صيغة WIF على الشبكة الرئيسية.
 /// عند [compressed] تُضاف البايت 0x01 (النتيجة تبدأ بـ K/L بطول ٥٢ رمزاً).
 String privateKeyToWif(Uint8List privateKey32, {bool compressed = true}) {
+  if (privateKey32.length != 32) {
+    throw ArgumentError('المفتاح الخاص يجب أن يكون ٣٢ بايت');
+  }
   final payload = <int>[
     0x80, // بادئة الشبكة الرئيسية
     ...privateKey32,
@@ -91,15 +97,15 @@ String _base58Encode(Uint8List bytes) {
   while (zeros < bytes.length && bytes[zeros] == 0) {
     zeros++;
   }
-  var num = BigInt.zero;
+  var acc = BigInt.zero;
   for (final b in bytes) {
-    num = num * BigInt.from(256) + BigInt.from(b);
+    acc = acc * BigInt.from(256) + BigInt.from(b);
   }
   final sb = StringBuffer();
   final b58 = BigInt.from(58);
-  while (num > BigInt.zero) {
-    final rem = (num % b58).toInt();
-    num = num ~/ b58;
+  while (acc > BigInt.zero) {
+    final rem = (acc % b58).toInt();
+    acc = acc ~/ b58;
     sb.write(_b58Alphabet[rem]);
   }
   for (var i = 0; i < zeros; i++) {
