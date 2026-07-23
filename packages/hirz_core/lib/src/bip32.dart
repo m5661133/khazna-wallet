@@ -38,6 +38,14 @@ class HdNode {
     return _encodePoint(q!, true);
   }
 
+  /// المفتاح العام غير المضغوط (٦٥ بايت): بادئة 0x04 ثم إحداثيا x وy.
+  /// يحتاجه اشتقاق عناوين EVM (Keccak-256 لآخر ٦٤ بايت).
+  Uint8List get uncompressedPublicKey {
+    final d = _bytesToBigInt(privateKey);
+    final q = _curve.G * d;
+    return _encodePoint(q!, false);
+  }
+
   /// اشتقاق ابن عند الفهرس index (مُصلّب hardened إن كان >= 0x80000000).
   HdNode deriveChild(int index) {
     final data = Uint8List(37);
