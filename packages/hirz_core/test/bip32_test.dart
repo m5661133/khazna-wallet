@@ -29,4 +29,17 @@ void main() {
     expect(node.publicKey.length, 33);
     expect(node.publicKey[0], anyOf(0x02, 0x03));
   });
+
+  test("BIP32 Vector 1: m/0'/1 (غير مُصلّب) المفتاح الخاص", () {
+    final node = HdNode.fromSeed(hexToBytes('000102030405060708090a0b0c0d0e0f'))
+        .derivePath("m/0'/1");
+    expect(bytesToHex(node.privateKey),
+        '3c6cb8d0f6a264c91ea8b5030fadaa8e538b020f0a387421a12de9319dc93368');
+  });
+
+  test('المفتاح العام المضغوط للجذر يطابق متجه Vector 1', () {
+    final node = HdNode.fromSeed(hexToBytes('000102030405060708090a0b0c0d0e0f'));
+    expect(bytesToHex(node.publicKey),
+        '0339a36013301597daef41fbe593a02cc513d0b55527ec2df1050e2e8ff49c85c2');
+  });
 }
