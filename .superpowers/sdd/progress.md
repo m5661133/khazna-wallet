@@ -16,3 +16,10 @@
 - Task 10: complete (commits 2805d43..5f0a98d, review clean)
 - Task 11: complete (commits 5f0a98d..8449c1b, review clean; Minor: ignore-vs-delete in test; NOTE: generateFromMnemonic no checksum validation — UI layer must validate)
 - Task 12: complete (commits 8449c1b..410e278, review clean; Minor: guard is text-based, comment false-positive risk)
+
+## المراجعة الشاملة والإصلاحات
+- Final review: يحتاج إصلاحات → طُبّقت كلها
+- I-1 checksum validation (b980fe5), I-3 input guards + I-4 WIF/hex values + I-8 num rename (4cfe595), I-6 BIP32 rare-key guard (e44d866)
+- I-2 (قرار المستخدم: النواة تفرض المزج) — userEntropy يُمزَج داخلياً (0117738)
+- الإجمالي: 58/58 اختبار ✅ · dart analyze نظيف · الخطة محدّثة (presetEntropy→userEntropy)
+- المؤجَّل (دَين موثّق): bytesToHex مشترك، دعم H الكبير في المسار، تقوية الحارس النصّي، حرس مدى checkAnswer
