@@ -1,7 +1,6 @@
 // جلسة المحافظ: نموذج في الذاكرة فقط لإدارة كروت المحافظ المولَّدة خلال
 // الجلسة الحالية. لا كتابة على القرص، لا شبكة، لا طباعة لمواد سرية —
 // بمجرد إنهاء الجلسة (أو استدعاء clear) تُمسح كل المراجع.
-import 'dart:typed_data';
 import 'derivation_service.dart';
 import 'entropy_source.dart';
 import 'mnemonic_service.dart';
@@ -30,19 +29,27 @@ class WalletSession {
   List<WalletCard> get cards => List.unmodifiable(_cards);
 
   /// يولّد كرتاً جديداً بعبارة عشوائية من [words] كلمة (١٢ أو ٢٤ فقط).
-  /// يقبل [presetEntropy] لاستخدامها بدل عشوائية النظام (للقرعة/الوضع
-  /// المحترف) — يُستخدم بحذر وفقط عند توفّرها.
+  ///
+  /// [userEntropy] اختياري — بايتات خام من مُدخل المستخدم (مثل رميات قرعة
+  /// عبر [EntropySource.fromCoinTosses]). لا تُستخدم هذه البايتات وحدها
+  /// أبداً كبذرة: تُولَّد عشوائية النظام دائماً أولاً، ثم تُمزَج معها
+  /// [userEntropy] (إن وُجدت) عبر [EntropySource.mixUserEntropy] حيث
+  /// عشوائية النظام هي مفتاح الـHMAC — بذلك لا يمكن لأي مُدخل ضعيف أو
+  /// معروف من المستخدم أن يصل خاماً إلى البذرة (منع «محفظة الدماغ»).
   WalletCard generate({
     required int words,
     String label = '',
     String passphrase = '',
-    Uint8List? presetEntropy,
+    List<int>? userEntropy,
   }) {
     if (words != 12 && words != 24) {
       throw ArgumentError('عدد الكلمات يجب أن يكون ١٢ أو ٢٤');
     }
     final bytes = words == 12 ? 16 : 32;
-    final entropy = presetEntropy ?? _entropy.generate(bytes);
+    final systemEntropy = _entropy.generate(bytes);
+    final entropy = userEntropy == null
+        ? systemEntropy
+        : _entropy.mixUserEntropy(systemEntropy, userEntropy);
     final mnemonic = _mnemonic.entropyToMnemonic(entropy);
     return generateFromMnemonic(mnemonic, label: label, passphrase: passphrase);
   }

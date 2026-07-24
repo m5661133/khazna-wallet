@@ -1,3 +1,6 @@
+import 'dart:math';
+import 'dart:typed_data';
+
 import 'package:hirz_core/hirz_core.dart';
 import 'package:test/test.dart';
 
@@ -51,5 +54,42 @@ void main() {
     const invalid =
         'abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon';
     expect(() => s.generateFromMnemonic(invalid), throwsArgumentError);
+  });
+
+  group('خاصية أمنية I-2: النواة تفرض مزج userEntropy ولا تستخدمه خاماً', () {
+    const seed = 424242;
+    final userBytes = List<int>.generate(16, (i) => i);
+
+    test('حتمي: نفس الـRandom المحقون + نفس userEntropy ⇒ نفس الناتج', () {
+      final s1 = WalletSession(entropy: EntropySource(Random(seed)));
+      final card1 = s1.generate(words: 12, userEntropy: userBytes);
+
+      final s2 = WalletSession(entropy: EntropySource(Random(seed)));
+      final card2 = s2.generate(words: 12, userEntropy: userBytes);
+
+      expect(card1.mnemonic, card2.mnemonic);
+    });
+
+    test('الناتج يختلف عمّا كان لينتج لو استُخدم userEntropy خاماً كإنتروبيا',
+        () {
+      final s = WalletSession(entropy: EntropySource(Random(seed)));
+      final card = s.generate(words: 12, userEntropy: userBytes);
+
+      final rawMnemonic = MnemonicService(WordList.english())
+          .entropyToMnemonic(Uint8List.fromList(userBytes));
+
+      expect(card.mnemonic, isNot(rawMnemonic));
+    });
+
+    test('تغيّر userEntropy (مع تثبيت الـRandom المحقون) يغيّر الناتج', () {
+      final s1 = WalletSession(entropy: EntropySource(Random(seed)));
+      final card1 = s1.generate(words: 12, userEntropy: userBytes);
+
+      final otherUserBytes = List<int>.generate(16, (i) => 255 - i);
+      final s2 = WalletSession(entropy: EntropySource(Random(seed)));
+      final card2 = s2.generate(words: 12, userEntropy: otherUserBytes);
+
+      expect(card1.mnemonic, isNot(card2.mnemonic));
+    });
   });
 }
