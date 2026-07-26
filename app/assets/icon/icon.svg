@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#EDE7DB"/>
+  <g transform="translate(512,512)">
+    <!-- درع -->
+    <path d="M0,-300 L-210,-210 L-210,30 C-210,210 -110,300 0,350 C110,300 210,210 210,30 L210,-210 Z"
+          fill="none" stroke="#B8912B" stroke-width="46" stroke-linejoin="round"/>
+    <!-- علامة تحقّق -->
+    <path d="M-120,-10 L-30,80 L140,-110" fill="none" stroke="#3FCAA0" stroke-width="52"
+          stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
