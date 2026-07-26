@@ -17,6 +17,7 @@ class HZ {
   static const ink = Color(0xFF2F2A22); // نص أساسي دافئ
   static const muted = Color(0xFF8A8172); // نص ثانوي
   static const faint = Color(0xFFB4AC9C);
+  static const line = Color(0xFFDDD3C2); // خط فاصل خفيف
 
   // ظلال الكلاي (أساس كريمي: ظل داكن + إضاءة بيضاء)
   static const _shDark = Color(0x8CA09278); // rgba(160,146,120,.55)

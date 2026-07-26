@@ -126,18 +126,34 @@ class _WalletView extends StatelessWidget {
           itemBuilder: (_, i) => _WordCell(n: i + 1, en: words[i]),
         ),
         const SizedBox(height: 12),
-        // العناوين + QR
+        // باركود عبارة الاسترجاع كاملة
         ClayCard(
           padding: const EdgeInsets.all(13),
-          child: Column(
+          child: Row(
             children: [
-              for (final acc in card.accounts) ...[
-                _AddressRow(acc: acc),
-                if (acc != card.accounts.last) const SizedBox(height: 10),
-              ],
+              _QrTile(data: card.mnemonic),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('باركود عبارة الاسترجاع',
+                        style: HZ.sans(size: 13, w: FontWeight.w700, c: HZ.goldDeep)),
+                    const SizedBox(height: 3),
+                    Text('امسحه لاسترجاع الكلمات الـ${words.length} كاملة',
+                        style: HZ.sans(size: 11, c: HZ.muted)),
+                  ],
+                ),
+              ),
             ],
           ),
         ),
+        const SizedBox(height: 12),
+        // لكل شبكة: عنوان التحويل + المفتاح الخاص (كلاهما بباركود)
+        for (final acc in card.accounts) ...[
+          _NetworkBlock(acc: acc),
+          const SizedBox(height: 10),
+        ],
       ],
     );
   }
@@ -173,58 +189,112 @@ class _WordCell extends StatelessWidget {
   }
 }
 
-class _AddressRow extends StatelessWidget {
-  const _AddressRow({required this.acc});
+/// مربّع QR أبيض صغير.
+class _QrTile extends StatelessWidget {
+  const _QrTile({required this.data, this.size = 52});
+  final String data;
+  final double size;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.all(4),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(9),
+        boxShadow: HZ.raisedSm,
+      ),
+      child: QrImageView(
+        data: data,
+        size: size,
+        padding: EdgeInsets.zero,
+        backgroundColor: Colors.white,
+      ),
+    );
+  }
+}
+
+/// صندوق شبكة — عنوان التحويل والمفتاح الخاص، كلاهما بباركود.
+class _NetworkBlock extends StatelessWidget {
+  const _NetworkBlock({required this.acc});
   final DerivedAccount acc;
 
   @override
   Widget build(BuildContext context) {
     final isBtc = acc.network == HirzNetwork.bitcoin;
-    final qrData = isBtc ? 'bitcoin:${acc.address}' : 'ethereum:${acc.address}';
+    final title = isBtc ? 'بتكوين' : 'EVM / Base';
+    final addrQr = isBtc ? 'bitcoin:${acc.address}' : 'ethereum:${acc.address}';
+    return ClayCard(
+      padding: const EdgeInsets.all(13),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Row(
+            children: [
+              Text('${isBtc ? '₿' : '⬡'}  $title',
+                  style: HZ.sans(size: 13, w: FontWeight.w700, c: HZ.goldDeep)),
+              const SizedBox(width: 7),
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
+                decoration: BoxDecoration(
+                  color: HZ.cream,
+                  borderRadius: BorderRadius.circular(6),
+                  boxShadow: HZ.raisedSm,
+                ),
+                child: Text(acc.derivationPath, style: HZ.mono(size: 9, c: HZ.muted)),
+              ),
+            ],
+          ),
+          const SizedBox(height: 10),
+          _KeyRow(
+            label: 'عنوان التحويل (للاستقبال)',
+            value: acc.address,
+            qrData: addrQr,
+            danger: false,
+          ),
+          const Padding(
+            padding: EdgeInsets.symmetric(vertical: 9),
+            child: Divider(height: 1, color: HZ.line),
+          ),
+          _KeyRow(
+            label: 'المفتاح الخاص (لا تشاركه)',
+            value: acc.privateKey,
+            qrData: acc.privateKey,
+            danger: true,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// صف عنوان/مفتاح — QR + تسمية + قيمة مختصرة.
+class _KeyRow extends StatelessWidget {
+  const _KeyRow({
+    required this.label,
+    required this.value,
+    required this.qrData,
+    required this.danger,
+  });
+  final String label, value, qrData;
+  final bool danger;
+
+  @override
+  Widget build(BuildContext context) {
     return Row(
+      crossAxisAlignment: CrossAxisAlignment.center,
       children: [
-        Container(
-          padding: const EdgeInsets.all(4),
-          decoration: BoxDecoration(
-            color: Colors.white,
-            borderRadius: BorderRadius.circular(9),
-            boxShadow: HZ.raisedSm,
-          ),
-          child: QrImageView(
-            data: qrData,
-            size: 46,
-            padding: EdgeInsets.zero,
-            backgroundColor: Colors.white,
-          ),
-        ),
+        _QrTile(data: qrData, size: 44),
         const SizedBox(width: 11),
         Expanded(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Row(
-                children: [
-                  Text(isBtc ? '₿ بتكوين' : '⬡ EVM / Base',
-                      style: HZ.sans(size: 11, w: FontWeight.w600, c: HZ.muted)),
-                  const SizedBox(width: 6),
-                  Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
-                    decoration: BoxDecoration(
-                      color: HZ.cream,
-                      borderRadius: BorderRadius.circular(6),
-                      boxShadow: HZ.raisedSm,
-                    ),
-                    child: Text(isBtc ? "m/84'" : "m/44'/60'",
-                        style: HZ.mono(size: 9, c: HZ.goldDeep)),
-                  ),
-                ],
-              ),
+              Text(label,
+                  style: HZ.sans(
+                      size: 11, w: FontWeight.w600, c: danger ? HZ.danger : HZ.muted)),
               const SizedBox(height: 2),
-              Text(
-                _short(acc.address),
-                style: HZ.mono(size: 11, c: HZ.ink),
-                overflow: TextOverflow.ellipsis,
-              ),
+              Text(_short(value), style: HZ.mono(size: 11, c: HZ.ink)),
             ],
           ),
         ),
@@ -233,5 +303,5 @@ class _AddressRow extends StatelessWidget {
   }
 
   static String _short(String a) =>
-      a.length > 22 ? '${a.substring(0, 14)}…${a.substring(a.length - 6)}' : a;
+      a.length > 24 ? '${a.substring(0, 15)}…${a.substring(a.length - 6)}' : a;
 }

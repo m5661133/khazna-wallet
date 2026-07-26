@@ -44,6 +44,7 @@ dependencies:
   printing: ^5.13.4          # طباعة/مشاركة PDF (بطاقتان في A4)
   pdf: ^3.11.1               # بناء مستند البطاقة
   intl: ^0.20.2
+  connectivity_plus: ^7.3.1
 
 dev_dependencies:
   flutter_test:

@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../core/theme/clay.dart';
 import '../core/theme/tokens.dart';
+import '../state/connectivity.dart';
 import '../widgets/hirz_logo.dart';
 import 'setup_screen.dart';
 import 'recovery_screen.dart';
@@ -66,21 +68,29 @@ class WelcomeScreen extends StatelessWidget {
   }
 }
 
-class _IsolationBadge extends StatelessWidget {
+class _IsolationBadge extends ConsumerWidget {
   const _IsolationBadge();
 
   @override
-  Widget build(BuildContext context) {
-    // TODO(المرحلة التالية): فحص الاتصال الفعلي وتبديل الحالة/اللون.
+  Widget build(BuildContext context, WidgetRef ref) {
+    final iso = ref.watch(isolationProvider);
+    // أثناء الفحص نتحفّظ ونعرض «متصل» (الأسوأ) حتى نتأكّد من العزل.
+    final isolated = iso.valueOrNull ?? false;
+    final color = isolated ? HZ.success : HZ.amber;
     return ClayInset(
       padding: const EdgeInsets.symmetric(vertical: 9, horizontal: 12),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          const Icon(Icons.check_circle_outline, size: 16, color: HZ.success),
+          Icon(isolated ? Icons.check_circle_outline : Icons.wifi_tethering,
+              size: 16, color: color),
           const SizedBox(width: 8),
-          Text('الجهاز معزول — لا اتصال بالإنترنت',
-              style: HZ.mono(size: 12, c: HZ.success)),
+          Text(
+            isolated
+                ? 'الجهاز معزول — لا اتصال بالإنترنت'
+                : 'تحذير: الجهاز متصل — يُفضّل فصل الإنترنت',
+            style: HZ.mono(size: 12, c: color),
+          ),
         ],
       ),
     );

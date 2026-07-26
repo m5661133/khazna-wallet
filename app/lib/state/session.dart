@@ -41,16 +41,24 @@ class WalletSessionController extends StateNotifier<List<WalletCard>> {
   final WalletSession _session = WalletSession();
 
   /// يولّد [count] محافظ بطول [words]. [labels] أسماء اختيارية.
+  /// [userEntropy] بايتات المستخدم من القرعة (اختيارية) — تُمزَج مع عشوائية
+  /// النظام إجبارياً داخل النواة لكل محفظة، فلا تُضعِف ولا تصل خاماً.
   void generate({
     required int count,
     required int words,
     List<String> labels = const [],
     String passphrase = '',
+    List<int>? userEntropy,
   }) {
     _session.clear();
     for (var i = 0; i < count; i++) {
       final label = i < labels.length ? labels[i] : 'محفظة ${i + 1}';
-      _session.generate(words: words, label: label, passphrase: passphrase);
+      _session.generate(
+        words: words,
+        label: label,
+        passphrase: passphrase,
+        userEntropy: userEntropy,
+      );
     }
     state = _session.cards;
   }
