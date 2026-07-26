@@ -40,7 +40,6 @@ dependencies:
     path: ../packages/hirz_core
 
   flutter_riverpod: ^2.6.1   # إدارة الحالة (نمط قسط)
-  google_fonts: ^6.2.1       # Amiri / Fraunces / Outfit / JetBrains Mono
   qr_flutter: ^4.1.0         # رسم أكواد QR
   printing: ^5.13.4          # طباعة/مشاركة PDF (بطاقتان في A4)
   pdf: ^3.11.1               # بناء مستند البطاقة
@@ -70,8 +69,25 @@ flutter:
 
   assets:
     - assets/data/khazna_wordlist.json
-    - assets/fonts/Amiri-Regular.ttf
-    - assets/fonts/Amiri-Bold.ttf
+
+  # خطوط مضمّنة — التطبيق يعمل بلا اتصال (لا جلب من الشبكة).
+  # مسارات الخطوط تُبنى كأصول أيضاً، فيقرؤها مولّد الـPDF عبر rootBundle.
+  fonts:
+    - family: Amiri
+      fonts:
+        - asset: assets/fonts/Amiri-Regular.ttf
+        - asset: assets/fonts/Amiri-Bold.ttf
+          weight: 700
+    - family: JetBrainsMono
+      fonts:
+        - asset: assets/fonts/JetBrainsMono-Regular.ttf
+        - asset: assets/fonts/JetBrainsMono-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/JetBrainsMono-Bold.ttf
+          weight: 700
+    - family: NotoSansArabic
+      fonts:
+        - asset: assets/fonts/NotoSansArabic-Regular.ttf
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

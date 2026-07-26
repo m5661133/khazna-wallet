@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 /// رموز تصميم حِرز — هوية قسط الذهبية (كلاي‑مورفيزم).
 /// المصدر: نظام تصميم قسط المعتمد (خلفية كريمية + ذهبي بطل + ظلال طينية).
@@ -46,14 +45,16 @@ class HZ {
     colors: [Color(0xFFE0C05A), Color(0xFFB8912B)],
   );
 
-  // الخطوط: Amiri (عناوين عربية)، Fraunces (لاتيني عرض)، Outfit (واجهة)،
-  // JetBrains Mono (الكلمات والعناوين التقنية — تمييز 0/O و 1/l).
+  // الخطوط مضمّنة (بلا جلب شبكي — وعد العزل):
+  // Amiri للعناوين العربية، NotoSansArabic للنص، JetBrainsMono للكلمات
+  // والعناوين التقنية (تمييز 0/O و 1/l حرج عند النسخ اليدوي).
   static TextStyle serif({double size = 24, FontWeight w = FontWeight.w700, Color? c}) =>
-      GoogleFonts.amiri(fontSize: size, fontWeight: w, color: c ?? ink, height: 1.3);
+      TextStyle(fontFamily: 'Amiri', fontSize: size, fontWeight: w, color: c ?? ink, height: 1.3);
 
   static TextStyle sans({double size = 14, FontWeight w = FontWeight.w400, Color? c}) =>
-      GoogleFonts.notoSansArabic(fontSize: size, fontWeight: w, color: c ?? ink, height: 1.5);
+      TextStyle(
+          fontFamily: 'NotoSansArabic', fontSize: size, fontWeight: w, color: c ?? ink, height: 1.5);
 
   static TextStyle mono({double size = 13, FontWeight w = FontWeight.w500, Color? c}) =>
-      GoogleFonts.jetBrainsMono(fontSize: size, fontWeight: w, color: c ?? ink);
+      TextStyle(fontFamily: 'JetBrainsMono', fontSize: size, fontWeight: w, color: c ?? ink);
 }
