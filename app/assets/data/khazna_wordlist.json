@@ -1,0 +1,10242 @@
+[
+  {
+    "index": 0,
+    "en": "abandon",
+    "ar": "هجر"
+  },
+  {
+    "index": 1,
+    "en": "ability",
+    "ar": "قدرة"
+  },
+  {
+    "index": 2,
+    "en": "able",
+    "ar": "قادر"
+  },
+  {
+    "index": 3,
+    "en": "about",
+    "ar": "بشان"
+  },
+  {
+    "index": 4,
+    "en": "above",
+    "ar": "سابق"
+  },
+  {
+    "index": 5,
+    "en": "absent",
+    "ar": "غائب"
+  },
+  {
+    "index": 6,
+    "en": "absorb",
+    "ar": "امتص"
+  },
+  {
+    "index": 7,
+    "en": "abstract",
+    "ar": "مجرد"
+  },
+  {
+    "index": 8,
+    "en": "absurd",
+    "ar": "عبثي"
+  },
+  {
+    "index": 9,
+    "en": "abuse",
+    "ar": "اساءة"
+  },
+  {
+    "index": 10,
+    "en": "access",
+    "ar": "وصول"
+  },
+  {
+    "index": 11,
+    "en": "accident",
+    "ar": "حادث"
+  },
+  {
+    "index": 12,
+    "en": "account",
+    "ar": "حساب"
+  },
+  {
+    "index": 13,
+    "en": "accuse",
+    "ar": "اتهم"
+  },
+  {
+    "index": 14,
+    "en": "achieve",
+    "ar": "حقق"
+  },
+  {
+    "index": 15,
+    "en": "acid",
+    "ar": "حمض"
+  },
+  {
+    "index": 16,
+    "en": "acoustic",
+    "ar": "سمعي"
+  },
+  {
+    "index": 17,
+    "en": "acquire",
+    "ar": "يكتسب"
+  },
+  {
+    "index": 18,
+    "en": "across",
+    "ar": "عبر"
+  },
+  {
+    "index": 19,
+    "en": "act",
+    "ar": "عمل"
+  },
+  {
+    "index": 20,
+    "en": "action",
+    "ar": "اجراء"
+  },
+  {
+    "index": 21,
+    "en": "actor",
+    "ar": "ممثل"
+  },
+  {
+    "index": 22,
+    "en": "actress",
+    "ar": "ممثلة"
+  },
+  {
+    "index": 23,
+    "en": "actual",
+    "ar": "فعلي"
+  },
+  {
+    "index": 24,
+    "en": "adapt",
+    "ar": "تكيف"
+  },
+  {
+    "index": 25,
+    "en": "add",
+    "ar": "يضيف"
+  },
+  {
+    "index": 26,
+    "en": "addict",
+    "ar": "مدمن"
+  },
+  {
+    "index": 27,
+    "en": "address",
+    "ar": "عنوان"
+  },
+  {
+    "index": 28,
+    "en": "adjust",
+    "ar": "ضبط"
+  },
+  {
+    "index": 29,
+    "en": "admit",
+    "ar": "اعترف"
+  },
+  {
+    "index": 30,
+    "en": "adult",
+    "ar": "بالغ"
+  },
+  {
+    "index": 31,
+    "en": "advance",
+    "ar": "تقدم"
+  },
+  {
+    "index": 32,
+    "en": "advice",
+    "ar": "نصيحة"
+  },
+  {
+    "index": 33,
+    "en": "aerobic",
+    "ar": "هوائي"
+  },
+  {
+    "index": 34,
+    "en": "affair",
+    "ar": "شان"
+  },
+  {
+    "index": 35,
+    "en": "afford",
+    "ar": "تحمل"
+  },
+  {
+    "index": 36,
+    "en": "afraid",
+    "ar": "خائف"
+  },
+  {
+    "index": 37,
+    "en": "again",
+    "ar": "مجددا"
+  },
+  {
+    "index": 38,
+    "en": "age",
+    "ar": "عمر"
+  },
+  {
+    "index": 39,
+    "en": "agent",
+    "ar": "وكيل"
+  },
+  {
+    "index": 40,
+    "en": "agree",
+    "ar": "وافق"
+  },
+  {
+    "index": 41,
+    "en": "ahead",
+    "ar": "قدما"
+  },
+  {
+    "index": 42,
+    "en": "aim",
+    "ar": "غاية"
+  },
+  {
+    "index": 43,
+    "en": "air",
+    "ar": "هواء"
+  },
+  {
+    "index": 44,
+    "en": "airport",
+    "ar": "مطار"
+  },
+  {
+    "index": 45,
+    "en": "aisle",
+    "ar": "ممر"
+  },
+  {
+    "index": 46,
+    "en": "alarm",
+    "ar": "انذار"
+  },
+  {
+    "index": 47,
+    "en": "album",
+    "ar": "البوم"
+  },
+  {
+    "index": 48,
+    "en": "alcohol",
+    "ar": "كحول"
+  },
+  {
+    "index": 49,
+    "en": "alert",
+    "ar": "يقظ"
+  },
+  {
+    "index": 50,
+    "en": "alien",
+    "ar": "دخيل"
+  },
+  {
+    "index": 51,
+    "en": "all",
+    "ar": "كل"
+  },
+  {
+    "index": 52,
+    "en": "alley",
+    "ar": "زقاق"
+  },
+  {
+    "index": 53,
+    "en": "allow",
+    "ar": "سمح"
+  },
+  {
+    "index": 54,
+    "en": "almost",
+    "ar": "تقريبا"
+  },
+  {
+    "index": 55,
+    "en": "alone",
+    "ar": "منفرد"
+  },
+  {
+    "index": 56,
+    "en": "alpha",
+    "ar": "الفا"
+  },
+  {
+    "index": 57,
+    "en": "already",
+    "ar": "بالفعل"
+  },
+  {
+    "index": 58,
+    "en": "also",
+    "ar": "ايضا"
+  },
+  {
+    "index": 59,
+    "en": "alter",
+    "ar": "عدل"
+  },
+  {
+    "index": 60,
+    "en": "always",
+    "ar": "دائما"
+  },
+  {
+    "index": 61,
+    "en": "amateur",
+    "ar": "هاو"
+  },
+  {
+    "index": 62,
+    "en": "amazing",
+    "ar": "مذهل"
+  },
+  {
+    "index": 63,
+    "en": "among",
+    "ar": "اثناء"
+  },
+  {
+    "index": 64,
+    "en": "amount",
+    "ar": "مقدار"
+  },
+  {
+    "index": 65,
+    "en": "amused",
+    "ar": "مسرور"
+  },
+  {
+    "index": 66,
+    "en": "analyst",
+    "ar": "محلل"
+  },
+  {
+    "index": 67,
+    "en": "anchor",
+    "ar": "مرساة"
+  },
+  {
+    "index": 68,
+    "en": "ancient",
+    "ar": "سحيق"
+  },
+  {
+    "index": 69,
+    "en": "anger",
+    "ar": "غضب"
+  },
+  {
+    "index": 70,
+    "en": "angle",
+    "ar": "زاوية"
+  },
+  {
+    "index": 71,
+    "en": "angry",
+    "ar": "غاضب"
+  },
+  {
+    "index": 72,
+    "en": "animal",
+    "ar": "حيوان"
+  },
+  {
+    "index": 73,
+    "en": "ankle",
+    "ar": "كاحل"
+  },
+  {
+    "index": 74,
+    "en": "announce",
+    "ar": "يعلن"
+  },
+  {
+    "index": 75,
+    "en": "annual",
+    "ar": "سنوي"
+  },
+  {
+    "index": 76,
+    "en": "another",
+    "ar": "اخر"
+  },
+  {
+    "index": 77,
+    "en": "answer",
+    "ar": "جواب"
+  },
+  {
+    "index": 78,
+    "en": "antenna",
+    "ar": "هوائية"
+  },
+  {
+    "index": 79,
+    "en": "antique",
+    "ar": "تحفة"
+  },
+  {
+    "index": 80,
+    "en": "anxiety",
+    "ar": "قلق"
+  },
+  {
+    "index": 81,
+    "en": "any",
+    "ar": "اي"
+  },
+  {
+    "index": 82,
+    "en": "apart",
+    "ar": "منفصل"
+  },
+  {
+    "index": 83,
+    "en": "apology",
+    "ar": "اعتذار"
+  },
+  {
+    "index": 84,
+    "en": "appear",
+    "ar": "يظهر"
+  },
+  {
+    "index": 85,
+    "en": "apple",
+    "ar": "تفاح"
+  },
+  {
+    "index": 86,
+    "en": "approve",
+    "ar": "يوافق"
+  },
+  {
+    "index": 87,
+    "en": "april",
+    "ar": "ابريل"
+  },
+  {
+    "index": 88,
+    "en": "arch",
+    "ar": "قوس"
+  },
+  {
+    "index": 89,
+    "en": "arctic",
+    "ar": "شمالي"
+  },
+  {
+    "index": 90,
+    "en": "area",
+    "ar": "منطقة"
+  },
+  {
+    "index": 91,
+    "en": "arena",
+    "ar": "ساحة"
+  },
+  {
+    "index": 92,
+    "en": "argue",
+    "ar": "يجادل"
+  },
+  {
+    "index": 93,
+    "en": "arm",
+    "ar": "ذراع"
+  },
+  {
+    "index": 94,
+    "en": "armed",
+    "ar": "مسلح"
+  },
+  {
+    "index": 95,
+    "en": "armor",
+    "ar": "درع"
+  },
+  {
+    "index": 96,
+    "en": "army",
+    "ar": "جيش"
+  },
+  {
+    "index": 97,
+    "en": "around",
+    "ar": "حول"
+  },
+  {
+    "index": 98,
+    "en": "arrange",
+    "ar": "يرتب"
+  },
+  {
+    "index": 99,
+    "en": "arrest",
+    "ar": "يقبض"
+  },
+  {
+    "index": 100,
+    "en": "arrive",
+    "ar": "يصل"
+  },
+  {
+    "index": 101,
+    "en": "arrow",
+    "ar": "سهم"
+  },
+  {
+    "index": 102,
+    "en": "art",
+    "ar": "فن"
+  },
+  {
+    "index": 103,
+    "en": "artefact",
+    "ar": "مصنوع"
+  },
+  {
+    "index": 104,
+    "en": "artist",
+    "ar": "فنان"
+  },
+  {
+    "index": 105,
+    "en": "artwork",
+    "ar": "ابداع"
+  },
+  {
+    "index": 106,
+    "en": "ask",
+    "ar": "يسال"
+  },
+  {
+    "index": 107,
+    "en": "aspect",
+    "ar": "جانب"
+  },
+  {
+    "index": 108,
+    "en": "assault",
+    "ar": "اعتداء"
+  },
+  {
+    "index": 109,
+    "en": "asset",
+    "ar": "اصل"
+  },
+  {
+    "index": 110,
+    "en": "assist",
+    "ar": "يساعد"
+  },
+  {
+    "index": 111,
+    "en": "assume",
+    "ar": "يفترض"
+  },
+  {
+    "index": 112,
+    "en": "asthma",
+    "ar": "ربو"
+  },
+  {
+    "index": 113,
+    "en": "athlete",
+    "ar": "رياضي"
+  },
+  {
+    "index": 114,
+    "en": "atom",
+    "ar": "ذرة"
+  },
+  {
+    "index": 115,
+    "en": "attack",
+    "ar": "هجوم"
+  },
+  {
+    "index": 116,
+    "en": "attend",
+    "ar": "يحضر"
+  },
+  {
+    "index": 117,
+    "en": "attitude",
+    "ar": "موقف"
+  },
+  {
+    "index": 118,
+    "en": "attract",
+    "ar": "يجذب"
+  },
+  {
+    "index": 119,
+    "en": "auction",
+    "ar": "مزاد"
+  },
+  {
+    "index": 120,
+    "en": "audit",
+    "ar": "تدقيق"
+  },
+  {
+    "index": 121,
+    "en": "august",
+    "ar": "اغسطس"
+  },
+  {
+    "index": 122,
+    "en": "aunt",
+    "ar": "عمة"
+  },
+  {
+    "index": 123,
+    "en": "author",
+    "ar": "مؤلف"
+  },
+  {
+    "index": 124,
+    "en": "auto",
+    "ar": "عربة"
+  },
+  {
+    "index": 125,
+    "en": "autumn",
+    "ar": "خريف"
+  },
+  {
+    "index": 126,
+    "en": "average",
+    "ar": "متوسط"
+  },
+  {
+    "index": 127,
+    "en": "avocado",
+    "ar": "افوكادو"
+  },
+  {
+    "index": 128,
+    "en": "avoid",
+    "ar": "تجنب"
+  },
+  {
+    "index": 129,
+    "en": "awake",
+    "ar": "مستيقظ"
+  },
+  {
+    "index": 130,
+    "en": "aware",
+    "ar": "مدرك"
+  },
+  {
+    "index": 131,
+    "en": "away",
+    "ar": "بعيدا"
+  },
+  {
+    "index": 132,
+    "en": "awesome",
+    "ar": "رائع"
+  },
+  {
+    "index": 133,
+    "en": "awful",
+    "ar": "فظيع"
+  },
+  {
+    "index": 134,
+    "en": "awkward",
+    "ar": "محرج"
+  },
+  {
+    "index": 135,
+    "en": "axis",
+    "ar": "محور"
+  },
+  {
+    "index": 136,
+    "en": "baby",
+    "ar": "مولود"
+  },
+  {
+    "index": 137,
+    "en": "bachelor",
+    "ar": "اعزب"
+  },
+  {
+    "index": 138,
+    "en": "bacon",
+    "ar": "لحم مقدد"
+  },
+  {
+    "index": 139,
+    "en": "badge",
+    "ar": "شارة"
+  },
+  {
+    "index": 140,
+    "en": "bag",
+    "ar": "حقيبة"
+  },
+  {
+    "index": 141,
+    "en": "balance",
+    "ar": "توازن"
+  },
+  {
+    "index": 142,
+    "en": "balcony",
+    "ar": "شرفة"
+  },
+  {
+    "index": 143,
+    "en": "ball",
+    "ar": "كرة"
+  },
+  {
+    "index": 144,
+    "en": "bamboo",
+    "ar": "خيزران"
+  },
+  {
+    "index": 145,
+    "en": "banana",
+    "ar": "موز"
+  },
+  {
+    "index": 146,
+    "en": "banner",
+    "ar": "لافتة"
+  },
+  {
+    "index": 147,
+    "en": "bar",
+    "ar": "قضيب"
+  },
+  {
+    "index": 148,
+    "en": "barely",
+    "ar": "بالكاد"
+  },
+  {
+    "index": 149,
+    "en": "bargain",
+    "ar": "مساومة"
+  },
+  {
+    "index": 150,
+    "en": "barrel",
+    "ar": "برميل"
+  },
+  {
+    "index": 151,
+    "en": "base",
+    "ar": "قاعدة"
+  },
+  {
+    "index": 152,
+    "en": "basic",
+    "ar": "اساسي"
+  },
+  {
+    "index": 153,
+    "en": "basket",
+    "ar": "سلة"
+  },
+  {
+    "index": 154,
+    "en": "battle",
+    "ar": "معركة"
+  },
+  {
+    "index": 155,
+    "en": "beach",
+    "ar": "شاطئ"
+  },
+  {
+    "index": 156,
+    "en": "bean",
+    "ar": "فاصولياء"
+  },
+  {
+    "index": 157,
+    "en": "beauty",
+    "ar": "جمال"
+  },
+  {
+    "index": 158,
+    "en": "because",
+    "ar": "لان"
+  },
+  {
+    "index": 159,
+    "en": "become",
+    "ar": "يصبح"
+  },
+  {
+    "index": 160,
+    "en": "beef",
+    "ar": "بقر"
+  },
+  {
+    "index": 161,
+    "en": "before",
+    "ar": "قبل"
+  },
+  {
+    "index": 162,
+    "en": "begin",
+    "ar": "شروع"
+  },
+  {
+    "index": 163,
+    "en": "behave",
+    "ar": "تصرف"
+  },
+  {
+    "index": 164,
+    "en": "behind",
+    "ar": "خلف"
+  },
+  {
+    "index": 165,
+    "en": "believe",
+    "ar": "يصدق"
+  },
+  {
+    "index": 166,
+    "en": "below",
+    "ar": "اسفل"
+  },
+  {
+    "index": 167,
+    "en": "belt",
+    "ar": "حزام"
+  },
+  {
+    "index": 168,
+    "en": "bench",
+    "ar": "مصطبة"
+  },
+  {
+    "index": 169,
+    "en": "benefit",
+    "ar": "فائدة"
+  },
+  {
+    "index": 170,
+    "en": "best",
+    "ar": "افضل"
+  },
+  {
+    "index": 171,
+    "en": "betray",
+    "ar": "يخون"
+  },
+  {
+    "index": 172,
+    "en": "better",
+    "ar": "احسن"
+  },
+  {
+    "index": 173,
+    "en": "between",
+    "ar": "بين"
+  },
+  {
+    "index": 174,
+    "en": "beyond",
+    "ar": "وراء"
+  },
+  {
+    "index": 175,
+    "en": "bicycle",
+    "ar": "دراجة"
+  },
+  {
+    "index": 176,
+    "en": "bid",
+    "ar": "مزايدة"
+  },
+  {
+    "index": 177,
+    "en": "bike",
+    "ar": "عجلة"
+  },
+  {
+    "index": 178,
+    "en": "bind",
+    "ar": "ربط"
+  },
+  {
+    "index": 179,
+    "en": "biology",
+    "ar": "احياء"
+  },
+  {
+    "index": 180,
+    "en": "bird",
+    "ar": "طائر"
+  },
+  {
+    "index": 181,
+    "en": "birth",
+    "ar": "ولادة"
+  },
+  {
+    "index": 182,
+    "en": "bitter",
+    "ar": "مر"
+  },
+  {
+    "index": 183,
+    "en": "black",
+    "ar": "اسود"
+  },
+  {
+    "index": 184,
+    "en": "blade",
+    "ar": "نصل"
+  },
+  {
+    "index": 185,
+    "en": "blame",
+    "ar": "لوم"
+  },
+  {
+    "index": 186,
+    "en": "blanket",
+    "ar": "بطانية"
+  },
+  {
+    "index": 187,
+    "en": "blast",
+    "ar": "انفجار"
+  },
+  {
+    "index": 188,
+    "en": "bleak",
+    "ar": "كئيب"
+  },
+  {
+    "index": 189,
+    "en": "bless",
+    "ar": "يبارك"
+  },
+  {
+    "index": 190,
+    "en": "blind",
+    "ar": "اعمى"
+  },
+  {
+    "index": 191,
+    "en": "blood",
+    "ar": "دم"
+  },
+  {
+    "index": 192,
+    "en": "blossom",
+    "ar": "زهرة"
+  },
+  {
+    "index": 193,
+    "en": "blouse",
+    "ar": "بلوزة"
+  },
+  {
+    "index": 194,
+    "en": "blue",
+    "ar": "ازرق"
+  },
+  {
+    "index": 195,
+    "en": "blur",
+    "ar": "ضبابية"
+  },
+  {
+    "index": 196,
+    "en": "blush",
+    "ar": "احمرار"
+  },
+  {
+    "index": 197,
+    "en": "board",
+    "ar": "لوح"
+  },
+  {
+    "index": 198,
+    "en": "boat",
+    "ar": "قارب"
+  },
+  {
+    "index": 199,
+    "en": "body",
+    "ar": "جسم"
+  },
+  {
+    "index": 200,
+    "en": "boil",
+    "ar": "غلي"
+  },
+  {
+    "index": 201,
+    "en": "bomb",
+    "ar": "قنبلة"
+  },
+  {
+    "index": 202,
+    "en": "bone",
+    "ar": "عظم"
+  },
+  {
+    "index": 203,
+    "en": "bonus",
+    "ar": "علاوة"
+  },
+  {
+    "index": 204,
+    "en": "book",
+    "ar": "كتاب"
+  },
+  {
+    "index": 205,
+    "en": "boost",
+    "ar": "تعزيز"
+  },
+  {
+    "index": 206,
+    "en": "border",
+    "ar": "حدود"
+  },
+  {
+    "index": 207,
+    "en": "boring",
+    "ar": "ممل"
+  },
+  {
+    "index": 208,
+    "en": "borrow",
+    "ar": "اقتراض"
+  },
+  {
+    "index": 209,
+    "en": "boss",
+    "ar": "رئيس"
+  },
+  {
+    "index": 210,
+    "en": "bottom",
+    "ar": "قاع"
+  },
+  {
+    "index": 211,
+    "en": "bounce",
+    "ar": "ارتداد"
+  },
+  {
+    "index": 212,
+    "en": "box",
+    "ar": "صندوق"
+  },
+  {
+    "index": 213,
+    "en": "boy",
+    "ar": "صبي"
+  },
+  {
+    "index": 214,
+    "en": "bracket",
+    "ar": "دعامة"
+  },
+  {
+    "index": 215,
+    "en": "brain",
+    "ar": "دماغ"
+  },
+  {
+    "index": 216,
+    "en": "brand",
+    "ar": "سمة"
+  },
+  {
+    "index": 217,
+    "en": "brass",
+    "ar": "نحاس"
+  },
+  {
+    "index": 218,
+    "en": "brave",
+    "ar": "شجاع"
+  },
+  {
+    "index": 219,
+    "en": "bread",
+    "ar": "خبز"
+  },
+  {
+    "index": 220,
+    "en": "breeze",
+    "ar": "نسيم"
+  },
+  {
+    "index": 221,
+    "en": "brick",
+    "ar": "طوب"
+  },
+  {
+    "index": 222,
+    "en": "bridge",
+    "ar": "جسر"
+  },
+  {
+    "index": 223,
+    "en": "brief",
+    "ar": "موجز"
+  },
+  {
+    "index": 224,
+    "en": "bright",
+    "ar": "ساطع"
+  },
+  {
+    "index": 225,
+    "en": "bring",
+    "ar": "جلب"
+  },
+  {
+    "index": 226,
+    "en": "brisk",
+    "ar": "نشط"
+  },
+  {
+    "index": 227,
+    "en": "broccoli",
+    "ar": "بروكلي"
+  },
+  {
+    "index": 228,
+    "en": "broken",
+    "ar": "مكسور"
+  },
+  {
+    "index": 229,
+    "en": "bronze",
+    "ar": "برونز"
+  },
+  {
+    "index": 230,
+    "en": "broom",
+    "ar": "مكنسة"
+  },
+  {
+    "index": 231,
+    "en": "brother",
+    "ar": "اخ"
+  },
+  {
+    "index": 232,
+    "en": "brown",
+    "ar": "بني"
+  },
+  {
+    "index": 233,
+    "en": "brush",
+    "ar": "فرشاة"
+  },
+  {
+    "index": 234,
+    "en": "bubble",
+    "ar": "فقاعة"
+  },
+  {
+    "index": 235,
+    "en": "buddy",
+    "ar": "رفيق"
+  },
+  {
+    "index": 236,
+    "en": "budget",
+    "ar": "ميزانية"
+  },
+  {
+    "index": 237,
+    "en": "buffalo",
+    "ar": "جاموس"
+  },
+  {
+    "index": 238,
+    "en": "build",
+    "ar": "بناء"
+  },
+  {
+    "index": 239,
+    "en": "bulb",
+    "ar": "مصباح"
+  },
+  {
+    "index": 240,
+    "en": "bulk",
+    "ar": "حجم"
+  },
+  {
+    "index": 241,
+    "en": "bullet",
+    "ar": "رصاصة"
+  },
+  {
+    "index": 242,
+    "en": "bundle",
+    "ar": "حزمة"
+  },
+  {
+    "index": 243,
+    "en": "bunker",
+    "ar": "مخبا"
+  },
+  {
+    "index": 244,
+    "en": "burden",
+    "ar": "عبء"
+  },
+  {
+    "index": 245,
+    "en": "burger",
+    "ar": "برغر"
+  },
+  {
+    "index": 246,
+    "en": "burst",
+    "ar": "اندفاع"
+  },
+  {
+    "index": 247,
+    "en": "bus",
+    "ar": "حافلة"
+  },
+  {
+    "index": 248,
+    "en": "business",
+    "ar": "مهنة"
+  },
+  {
+    "index": 249,
+    "en": "busy",
+    "ar": "مشغول"
+  },
+  {
+    "index": 250,
+    "en": "butter",
+    "ar": "زبدة"
+  },
+  {
+    "index": 251,
+    "en": "buyer",
+    "ar": "مشتر"
+  },
+  {
+    "index": 252,
+    "en": "buzz",
+    "ar": "طنين"
+  },
+  {
+    "index": 253,
+    "en": "cabbage",
+    "ar": "ملفوف"
+  },
+  {
+    "index": 254,
+    "en": "cabin",
+    "ar": "كوخ"
+  },
+  {
+    "index": 255,
+    "en": "cable",
+    "ar": "كابل"
+  },
+  {
+    "index": 256,
+    "en": "cactus",
+    "ar": "صبار"
+  },
+  {
+    "index": 257,
+    "en": "cage",
+    "ar": "قفص"
+  },
+  {
+    "index": 258,
+    "en": "cake",
+    "ar": "كعكة"
+  },
+  {
+    "index": 259,
+    "en": "call",
+    "ar": "نداء"
+  },
+  {
+    "index": 260,
+    "en": "calm",
+    "ar": "هدوء"
+  },
+  {
+    "index": 261,
+    "en": "camera",
+    "ar": "كاميرا"
+  },
+  {
+    "index": 262,
+    "en": "camp",
+    "ar": "مخيم"
+  },
+  {
+    "index": 263,
+    "en": "can",
+    "ar": "علبة"
+  },
+  {
+    "index": 264,
+    "en": "canal",
+    "ar": "قناة"
+  },
+  {
+    "index": 265,
+    "en": "cancel",
+    "ar": "الغاء"
+  },
+  {
+    "index": 266,
+    "en": "candy",
+    "ar": "حلوى"
+  },
+  {
+    "index": 267,
+    "en": "cannon",
+    "ar": "مدفع"
+  },
+  {
+    "index": 268,
+    "en": "canoe",
+    "ar": "زورق"
+  },
+  {
+    "index": 269,
+    "en": "canvas",
+    "ar": "خيش"
+  },
+  {
+    "index": 270,
+    "en": "canyon",
+    "ar": "اخدود"
+  },
+  {
+    "index": 271,
+    "en": "capable",
+    "ar": "كفء"
+  },
+  {
+    "index": 272,
+    "en": "capital",
+    "ar": "عاصمة"
+  },
+  {
+    "index": 273,
+    "en": "captain",
+    "ar": "قبطان"
+  },
+  {
+    "index": 274,
+    "en": "car",
+    "ar": "سيارة"
+  },
+  {
+    "index": 275,
+    "en": "carbon",
+    "ar": "كربون"
+  },
+  {
+    "index": 276,
+    "en": "card",
+    "ar": "بطاقة"
+  },
+  {
+    "index": 277,
+    "en": "cargo",
+    "ar": "شحنة"
+  },
+  {
+    "index": 278,
+    "en": "carpet",
+    "ar": "سجاد"
+  },
+  {
+    "index": 279,
+    "en": "carry",
+    "ar": "حمل"
+  },
+  {
+    "index": 280,
+    "en": "cart",
+    "ar": "نقالة"
+  },
+  {
+    "index": 281,
+    "en": "case",
+    "ar": "حالة"
+  },
+  {
+    "index": 282,
+    "en": "cash",
+    "ar": "نقد"
+  },
+  {
+    "index": 283,
+    "en": "casino",
+    "ar": "كازينو"
+  },
+  {
+    "index": 284,
+    "en": "castle",
+    "ar": "قلعة"
+  },
+  {
+    "index": 285,
+    "en": "casual",
+    "ar": "عفوي"
+  },
+  {
+    "index": 286,
+    "en": "cat",
+    "ar": "قط"
+  },
+  {
+    "index": 287,
+    "en": "catalog",
+    "ar": "كتالوج"
+  },
+  {
+    "index": 288,
+    "en": "catch",
+    "ar": "امساك"
+  },
+  {
+    "index": 289,
+    "en": "category",
+    "ar": "فئة"
+  },
+  {
+    "index": 290,
+    "en": "cattle",
+    "ar": "ماشية"
+  },
+  {
+    "index": 291,
+    "en": "caught",
+    "ar": "امسك"
+  },
+  {
+    "index": 292,
+    "en": "cause",
+    "ar": "سبب"
+  },
+  {
+    "index": 293,
+    "en": "caution",
+    "ar": "حذر"
+  },
+  {
+    "index": 294,
+    "en": "cave",
+    "ar": "كهف"
+  },
+  {
+    "index": 295,
+    "en": "ceiling",
+    "ar": "سقف"
+  },
+  {
+    "index": 296,
+    "en": "celery",
+    "ar": "كرفس"
+  },
+  {
+    "index": 297,
+    "en": "cement",
+    "ar": "اسمنت"
+  },
+  {
+    "index": 298,
+    "en": "census",
+    "ar": "احصاء"
+  },
+  {
+    "index": 299,
+    "en": "century",
+    "ar": "قرن"
+  },
+  {
+    "index": 300,
+    "en": "cereal",
+    "ar": "حبوب"
+  },
+  {
+    "index": 301,
+    "en": "certain",
+    "ar": "مؤكد"
+  },
+  {
+    "index": 302,
+    "en": "chair",
+    "ar": "كرسي"
+  },
+  {
+    "index": 303,
+    "en": "chalk",
+    "ar": "طبشور"
+  },
+  {
+    "index": 304,
+    "en": "champion",
+    "ar": "بطل"
+  },
+  {
+    "index": 305,
+    "en": "change",
+    "ar": "تغيير"
+  },
+  {
+    "index": 306,
+    "en": "chaos",
+    "ar": "فوضى"
+  },
+  {
+    "index": 307,
+    "en": "chapter",
+    "ar": "فصل"
+  },
+  {
+    "index": 308,
+    "en": "charge",
+    "ar": "شحن"
+  },
+  {
+    "index": 309,
+    "en": "chase",
+    "ar": "مطاردة"
+  },
+  {
+    "index": 310,
+    "en": "chat",
+    "ar": "دردشة"
+  },
+  {
+    "index": 311,
+    "en": "cheap",
+    "ar": "رخيص"
+  },
+  {
+    "index": 312,
+    "en": "check",
+    "ar": "فحص"
+  },
+  {
+    "index": 313,
+    "en": "cheese",
+    "ar": "جبن"
+  },
+  {
+    "index": 314,
+    "en": "chef",
+    "ar": "طاه"
+  },
+  {
+    "index": 315,
+    "en": "cherry",
+    "ar": "كرز"
+  },
+  {
+    "index": 316,
+    "en": "chest",
+    "ar": "صدر"
+  },
+  {
+    "index": 317,
+    "en": "chicken",
+    "ar": "دجاج"
+  },
+  {
+    "index": 318,
+    "en": "chief",
+    "ar": "زعيم"
+  },
+  {
+    "index": 319,
+    "en": "child",
+    "ar": "طفل"
+  },
+  {
+    "index": 320,
+    "en": "chimney",
+    "ar": "مدخنة"
+  },
+  {
+    "index": 321,
+    "en": "choice",
+    "ar": "انتقاء"
+  },
+  {
+    "index": 322,
+    "en": "choose",
+    "ar": "اختر"
+  },
+  {
+    "index": 323,
+    "en": "chronic",
+    "ar": "مزمن"
+  },
+  {
+    "index": 324,
+    "en": "chuckle",
+    "ar": "كركرة"
+  },
+  {
+    "index": 325,
+    "en": "chunk",
+    "ar": "كتلة"
+  },
+  {
+    "index": 326,
+    "en": "churn",
+    "ar": "خض"
+  },
+  {
+    "index": 327,
+    "en": "cigar",
+    "ar": "سيجار"
+  },
+  {
+    "index": 328,
+    "en": "cinnamon",
+    "ar": "قرفة"
+  },
+  {
+    "index": 329,
+    "en": "circle",
+    "ar": "دائرة"
+  },
+  {
+    "index": 330,
+    "en": "citizen",
+    "ar": "مواطن"
+  },
+  {
+    "index": 331,
+    "en": "city",
+    "ar": "مدينة"
+  },
+  {
+    "index": 332,
+    "en": "civil",
+    "ar": "مدني"
+  },
+  {
+    "index": 333,
+    "en": "claim",
+    "ar": "ادعاء"
+  },
+  {
+    "index": 334,
+    "en": "clap",
+    "ar": "تصفيق"
+  },
+  {
+    "index": 335,
+    "en": "clarify",
+    "ar": "وضح"
+  },
+  {
+    "index": 336,
+    "en": "claw",
+    "ar": "مخلب"
+  },
+  {
+    "index": 337,
+    "en": "clay",
+    "ar": "طين"
+  },
+  {
+    "index": 338,
+    "en": "clean",
+    "ar": "نظيف"
+  },
+  {
+    "index": 339,
+    "en": "clerk",
+    "ar": "كاتب"
+  },
+  {
+    "index": 340,
+    "en": "clever",
+    "ar": "بارع"
+  },
+  {
+    "index": 341,
+    "en": "click",
+    "ar": "نقرة"
+  },
+  {
+    "index": 342,
+    "en": "client",
+    "ar": "عميل"
+  },
+  {
+    "index": 343,
+    "en": "cliff",
+    "ar": "جرف"
+  },
+  {
+    "index": 344,
+    "en": "climb",
+    "ar": "تسلق"
+  },
+  {
+    "index": 345,
+    "en": "clinic",
+    "ar": "عيادة"
+  },
+  {
+    "index": 346,
+    "en": "clip",
+    "ar": "مشبك"
+  },
+  {
+    "index": 347,
+    "en": "clock",
+    "ar": "ساعة"
+  },
+  {
+    "index": 348,
+    "en": "clog",
+    "ar": "انسداد"
+  },
+  {
+    "index": 349,
+    "en": "close",
+    "ar": "اغلق"
+  },
+  {
+    "index": 350,
+    "en": "cloth",
+    "ar": "قماش"
+  },
+  {
+    "index": 351,
+    "en": "cloud",
+    "ar": "سحابة"
+  },
+  {
+    "index": 352,
+    "en": "clown",
+    "ar": "مهرج"
+  },
+  {
+    "index": 353,
+    "en": "club",
+    "ar": "ناد"
+  },
+  {
+    "index": 354,
+    "en": "clump",
+    "ar": "تكتل"
+  },
+  {
+    "index": 355,
+    "en": "cluster",
+    "ar": "عنقود"
+  },
+  {
+    "index": 356,
+    "en": "clutch",
+    "ar": "قابض"
+  },
+  {
+    "index": 357,
+    "en": "coach",
+    "ar": "مدرب"
+  },
+  {
+    "index": 358,
+    "en": "coast",
+    "ar": "ساحل"
+  },
+  {
+    "index": 359,
+    "en": "coconut",
+    "ar": "جوز هند"
+  },
+  {
+    "index": 360,
+    "en": "code",
+    "ar": "شفرة"
+  },
+  {
+    "index": 361,
+    "en": "coffee",
+    "ar": "قهوة"
+  },
+  {
+    "index": 362,
+    "en": "coil",
+    "ar": "لفة"
+  },
+  {
+    "index": 363,
+    "en": "coin",
+    "ar": "عملة"
+  },
+  {
+    "index": 364,
+    "en": "collect",
+    "ar": "يحصل"
+  },
+  {
+    "index": 365,
+    "en": "color",
+    "ar": "لون"
+  },
+  {
+    "index": 366,
+    "en": "column",
+    "ar": "عمود"
+  },
+  {
+    "index": 367,
+    "en": "combine",
+    "ar": "ضم"
+  },
+  {
+    "index": 368,
+    "en": "come",
+    "ar": "جاء"
+  },
+  {
+    "index": 369,
+    "en": "comfort",
+    "ar": "راحة"
+  },
+  {
+    "index": 370,
+    "en": "comic",
+    "ar": "هزلي"
+  },
+  {
+    "index": 371,
+    "en": "common",
+    "ar": "شائع"
+  },
+  {
+    "index": 372,
+    "en": "company",
+    "ar": "شركة"
+  },
+  {
+    "index": 373,
+    "en": "concert",
+    "ar": "حفلة"
+  },
+  {
+    "index": 374,
+    "en": "conduct",
+    "ar": "سلوك"
+  },
+  {
+    "index": 375,
+    "en": "confirm",
+    "ar": "اكد"
+  },
+  {
+    "index": 376,
+    "en": "congress",
+    "ar": "مؤتمر"
+  },
+  {
+    "index": 377,
+    "en": "connect",
+    "ar": "وصل"
+  },
+  {
+    "index": 378,
+    "en": "consider",
+    "ar": "اعتبر"
+  },
+  {
+    "index": 379,
+    "en": "control",
+    "ar": "سيطرة"
+  },
+  {
+    "index": 380,
+    "en": "convince",
+    "ar": "اقنع"
+  },
+  {
+    "index": 381,
+    "en": "cook",
+    "ar": "طبخ"
+  },
+  {
+    "index": 382,
+    "en": "cool",
+    "ar": "بارد"
+  },
+  {
+    "index": 383,
+    "en": "copper",
+    "ar": "نحاسة"
+  },
+  {
+    "index": 384,
+    "en": "copy",
+    "ar": "نسخ"
+  },
+  {
+    "index": 385,
+    "en": "coral",
+    "ar": "مرجان"
+  },
+  {
+    "index": 386,
+    "en": "core",
+    "ar": "لب"
+  },
+  {
+    "index": 387,
+    "en": "corn",
+    "ar": "ذرة صفراء"
+  },
+  {
+    "index": 388,
+    "en": "correct",
+    "ar": "صحيح"
+  },
+  {
+    "index": 389,
+    "en": "cost",
+    "ar": "كلفة"
+  },
+  {
+    "index": 390,
+    "en": "cotton",
+    "ar": "قطن"
+  },
+  {
+    "index": 391,
+    "en": "couch",
+    "ar": "اريكة"
+  },
+  {
+    "index": 392,
+    "en": "country",
+    "ar": "بلد"
+  },
+  {
+    "index": 393,
+    "en": "couple",
+    "ar": "قرينان"
+  },
+  {
+    "index": 394,
+    "en": "course",
+    "ar": "مسار"
+  },
+  {
+    "index": 395,
+    "en": "cousin",
+    "ar": "قريب"
+  },
+  {
+    "index": 396,
+    "en": "cover",
+    "ar": "ستار"
+  },
+  {
+    "index": 397,
+    "en": "coyote",
+    "ar": "ذئب امريكي"
+  },
+  {
+    "index": 398,
+    "en": "crack",
+    "ar": "صدع"
+  },
+  {
+    "index": 399,
+    "en": "cradle",
+    "ar": "مهد"
+  },
+  {
+    "index": 400,
+    "en": "craft",
+    "ar": "حرفة"
+  },
+  {
+    "index": 401,
+    "en": "cram",
+    "ar": "حشو"
+  },
+  {
+    "index": 402,
+    "en": "crane",
+    "ar": "رافعة"
+  },
+  {
+    "index": 403,
+    "en": "crash",
+    "ar": "تحطم"
+  },
+  {
+    "index": 404,
+    "en": "crater",
+    "ar": "فوهة"
+  },
+  {
+    "index": 405,
+    "en": "crawl",
+    "ar": "زحف"
+  },
+  {
+    "index": 406,
+    "en": "crazy",
+    "ar": "مخبول"
+  },
+  {
+    "index": 407,
+    "en": "cream",
+    "ar": "قشدة"
+  },
+  {
+    "index": 408,
+    "en": "credit",
+    "ar": "ائتمان"
+  },
+  {
+    "index": 409,
+    "en": "creek",
+    "ar": "جدول"
+  },
+  {
+    "index": 410,
+    "en": "crew",
+    "ar": "طاقم"
+  },
+  {
+    "index": 411,
+    "en": "cricket",
+    "ar": "صرصور"
+  },
+  {
+    "index": 412,
+    "en": "crime",
+    "ar": "جريمة"
+  },
+  {
+    "index": 413,
+    "en": "crisp",
+    "ar": "مقرمش"
+  },
+  {
+    "index": 414,
+    "en": "critic",
+    "ar": "ناقد"
+  },
+  {
+    "index": 415,
+    "en": "crop",
+    "ar": "محصول"
+  },
+  {
+    "index": 416,
+    "en": "cross",
+    "ar": "صليب"
+  },
+  {
+    "index": 417,
+    "en": "crouch",
+    "ar": "قرفصة"
+  },
+  {
+    "index": 418,
+    "en": "crowd",
+    "ar": "حشد"
+  },
+  {
+    "index": 419,
+    "en": "crucial",
+    "ar": "حاسم"
+  },
+  {
+    "index": 420,
+    "en": "cruel",
+    "ar": "قاس"
+  },
+  {
+    "index": 421,
+    "en": "cruise",
+    "ar": "ابحار"
+  },
+  {
+    "index": 422,
+    "en": "crumble",
+    "ar": "تفتت"
+  },
+  {
+    "index": 423,
+    "en": "crunch",
+    "ar": "طقطقة"
+  },
+  {
+    "index": 424,
+    "en": "crush",
+    "ar": "سحق"
+  },
+  {
+    "index": 425,
+    "en": "cry",
+    "ar": "بكاء"
+  },
+  {
+    "index": 426,
+    "en": "crystal",
+    "ar": "بلور"
+  },
+  {
+    "index": 427,
+    "en": "cube",
+    "ar": "مكعب"
+  },
+  {
+    "index": 428,
+    "en": "culture",
+    "ar": "ثقافة"
+  },
+  {
+    "index": 429,
+    "en": "cup",
+    "ar": "كوب"
+  },
+  {
+    "index": 430,
+    "en": "cupboard",
+    "ar": "خزانة"
+  },
+  {
+    "index": 431,
+    "en": "curious",
+    "ar": "فضولي"
+  },
+  {
+    "index": 432,
+    "en": "current",
+    "ar": "تيار"
+  },
+  {
+    "index": 433,
+    "en": "curtain",
+    "ar": "ستارة"
+  },
+  {
+    "index": 434,
+    "en": "curve",
+    "ar": "منحنى"
+  },
+  {
+    "index": 435,
+    "en": "cushion",
+    "ar": "وسادة"
+  },
+  {
+    "index": 436,
+    "en": "custom",
+    "ar": "عرف"
+  },
+  {
+    "index": 437,
+    "en": "cute",
+    "ar": "ظريف"
+  },
+  {
+    "index": 438,
+    "en": "cycle",
+    "ar": "دورة"
+  },
+  {
+    "index": 439,
+    "en": "dad",
+    "ar": "بابا"
+  },
+  {
+    "index": 440,
+    "en": "damage",
+    "ar": "ضرر"
+  },
+  {
+    "index": 441,
+    "en": "damp",
+    "ar": "رطب"
+  },
+  {
+    "index": 442,
+    "en": "dance",
+    "ar": "رقص"
+  },
+  {
+    "index": 443,
+    "en": "danger",
+    "ar": "خطر"
+  },
+  {
+    "index": 444,
+    "en": "daring",
+    "ar": "جريء"
+  },
+  {
+    "index": 445,
+    "en": "dash",
+    "ar": "انطلاق"
+  },
+  {
+    "index": 446,
+    "en": "daughter",
+    "ar": "ابنة"
+  },
+  {
+    "index": 447,
+    "en": "dawn",
+    "ar": "فجر"
+  },
+  {
+    "index": 448,
+    "en": "day",
+    "ar": "يوم"
+  },
+  {
+    "index": 449,
+    "en": "deal",
+    "ar": "صفقة"
+  },
+  {
+    "index": 450,
+    "en": "debate",
+    "ar": "نقاش"
+  },
+  {
+    "index": 451,
+    "en": "debris",
+    "ar": "انقاض"
+  },
+  {
+    "index": 452,
+    "en": "decade",
+    "ar": "عقد"
+  },
+  {
+    "index": 453,
+    "en": "december",
+    "ar": "ديسمبر"
+  },
+  {
+    "index": 454,
+    "en": "decide",
+    "ar": "يقرر"
+  },
+  {
+    "index": 455,
+    "en": "decline",
+    "ar": "انخفاض"
+  },
+  {
+    "index": 456,
+    "en": "decorate",
+    "ar": "يزين"
+  },
+  {
+    "index": 457,
+    "en": "decrease",
+    "ar": "نقص"
+  },
+  {
+    "index": 458,
+    "en": "deer",
+    "ar": "غزال"
+  },
+  {
+    "index": 459,
+    "en": "defense",
+    "ar": "دفاع"
+  },
+  {
+    "index": 460,
+    "en": "define",
+    "ar": "يعرف"
+  },
+  {
+    "index": 461,
+    "en": "defy",
+    "ar": "يتحدى"
+  },
+  {
+    "index": 462,
+    "en": "degree",
+    "ar": "درجة"
+  },
+  {
+    "index": 463,
+    "en": "delay",
+    "ar": "تاخير"
+  },
+  {
+    "index": 464,
+    "en": "deliver",
+    "ar": "يسلم"
+  },
+  {
+    "index": 465,
+    "en": "demand",
+    "ar": "طلب"
+  },
+  {
+    "index": 466,
+    "en": "demise",
+    "ar": "زوال"
+  },
+  {
+    "index": 467,
+    "en": "denial",
+    "ar": "انكار"
+  },
+  {
+    "index": 468,
+    "en": "dentist",
+    "ar": "طبيب اسنان"
+  },
+  {
+    "index": 469,
+    "en": "deny",
+    "ar": "ينكر"
+  },
+  {
+    "index": 470,
+    "en": "depart",
+    "ar": "يغادر"
+  },
+  {
+    "index": 471,
+    "en": "depend",
+    "ar": "يعتمد"
+  },
+  {
+    "index": 472,
+    "en": "deposit",
+    "ar": "ايداع"
+  },
+  {
+    "index": 473,
+    "en": "depth",
+    "ar": "عمق"
+  },
+  {
+    "index": 474,
+    "en": "deputy",
+    "ar": "نائب"
+  },
+  {
+    "index": 475,
+    "en": "derive",
+    "ar": "يشتق"
+  },
+  {
+    "index": 476,
+    "en": "describe",
+    "ar": "يصف"
+  },
+  {
+    "index": 477,
+    "en": "desert",
+    "ar": "صحراء"
+  },
+  {
+    "index": 478,
+    "en": "design",
+    "ar": "تصميم"
+  },
+  {
+    "index": 479,
+    "en": "desk",
+    "ar": "مكتب"
+  },
+  {
+    "index": 480,
+    "en": "despair",
+    "ar": "ياس"
+  },
+  {
+    "index": 481,
+    "en": "destroy",
+    "ar": "يدمر"
+  },
+  {
+    "index": 482,
+    "en": "detail",
+    "ar": "تفصيل"
+  },
+  {
+    "index": 483,
+    "en": "detect",
+    "ar": "يكشف"
+  },
+  {
+    "index": 484,
+    "en": "develop",
+    "ar": "يطور"
+  },
+  {
+    "index": 485,
+    "en": "device",
+    "ar": "جهاز"
+  },
+  {
+    "index": 486,
+    "en": "devote",
+    "ar": "يكرس"
+  },
+  {
+    "index": 487,
+    "en": "diagram",
+    "ar": "مخطط"
+  },
+  {
+    "index": 488,
+    "en": "dial",
+    "ar": "قرص"
+  },
+  {
+    "index": 489,
+    "en": "diamond",
+    "ar": "ماس"
+  },
+  {
+    "index": 490,
+    "en": "diary",
+    "ar": "مذكرات"
+  },
+  {
+    "index": 491,
+    "en": "dice",
+    "ar": "نرد"
+  },
+  {
+    "index": 492,
+    "en": "diesel",
+    "ar": "ديزل"
+  },
+  {
+    "index": 493,
+    "en": "diet",
+    "ar": "حمية"
+  },
+  {
+    "index": 494,
+    "en": "differ",
+    "ar": "يختلف"
+  },
+  {
+    "index": 495,
+    "en": "digital",
+    "ar": "رقمي"
+  },
+  {
+    "index": 496,
+    "en": "dignity",
+    "ar": "كرامة"
+  },
+  {
+    "index": 497,
+    "en": "dilemma",
+    "ar": "معضلة"
+  },
+  {
+    "index": 498,
+    "en": "dinner",
+    "ar": "عشاء"
+  },
+  {
+    "index": 499,
+    "en": "dinosaur",
+    "ar": "ديناصور"
+  },
+  {
+    "index": 500,
+    "en": "direct",
+    "ar": "مباشر"
+  },
+  {
+    "index": 501,
+    "en": "dirt",
+    "ar": "وسخ"
+  },
+  {
+    "index": 502,
+    "en": "disagree",
+    "ar": "يعارض"
+  },
+  {
+    "index": 503,
+    "en": "discover",
+    "ar": "يكتشف"
+  },
+  {
+    "index": 504,
+    "en": "disease",
+    "ar": "داء"
+  },
+  {
+    "index": 505,
+    "en": "dish",
+    "ar": "طبق"
+  },
+  {
+    "index": 506,
+    "en": "dismiss",
+    "ar": "يطرد"
+  },
+  {
+    "index": 507,
+    "en": "disorder",
+    "ar": "اضطراب"
+  },
+  {
+    "index": 508,
+    "en": "display",
+    "ar": "عرض"
+  },
+  {
+    "index": 509,
+    "en": "distance",
+    "ar": "مسافة"
+  },
+  {
+    "index": 510,
+    "en": "divert",
+    "ar": "يحول"
+  },
+  {
+    "index": 511,
+    "en": "divide",
+    "ar": "يقسم"
+  },
+  {
+    "index": 512,
+    "en": "divorce",
+    "ar": "طلاق"
+  },
+  {
+    "index": 513,
+    "en": "dizzy",
+    "ar": "دوار"
+  },
+  {
+    "index": 514,
+    "en": "doctor",
+    "ar": "طبيب"
+  },
+  {
+    "index": 515,
+    "en": "document",
+    "ar": "وثيقة"
+  },
+  {
+    "index": 516,
+    "en": "dog",
+    "ar": "كلب"
+  },
+  {
+    "index": 517,
+    "en": "doll",
+    "ar": "دمية"
+  },
+  {
+    "index": 518,
+    "en": "dolphin",
+    "ar": "دلفين"
+  },
+  {
+    "index": 519,
+    "en": "domain",
+    "ar": "مجال"
+  },
+  {
+    "index": 520,
+    "en": "donate",
+    "ar": "تبرع"
+  },
+  {
+    "index": 521,
+    "en": "donkey",
+    "ar": "حمار"
+  },
+  {
+    "index": 522,
+    "en": "donor",
+    "ar": "متبرع"
+  },
+  {
+    "index": 523,
+    "en": "door",
+    "ar": "باب"
+  },
+  {
+    "index": 524,
+    "en": "dose",
+    "ar": "جرعة"
+  },
+  {
+    "index": 525,
+    "en": "double",
+    "ar": "مضاعف"
+  },
+  {
+    "index": 526,
+    "en": "dove",
+    "ar": "يمامة"
+  },
+  {
+    "index": 527,
+    "en": "draft",
+    "ar": "مسودة"
+  },
+  {
+    "index": 528,
+    "en": "dragon",
+    "ar": "تنين"
+  },
+  {
+    "index": 529,
+    "en": "drama",
+    "ar": "دراما"
+  },
+  {
+    "index": 530,
+    "en": "drastic",
+    "ar": "جذري"
+  },
+  {
+    "index": 531,
+    "en": "draw",
+    "ar": "رسم"
+  },
+  {
+    "index": 532,
+    "en": "dream",
+    "ar": "حلم"
+  },
+  {
+    "index": 533,
+    "en": "dress",
+    "ar": "فستان"
+  },
+  {
+    "index": 534,
+    "en": "drift",
+    "ar": "انجراف"
+  },
+  {
+    "index": 535,
+    "en": "drill",
+    "ar": "مثقاب"
+  },
+  {
+    "index": 536,
+    "en": "drink",
+    "ar": "شرب"
+  },
+  {
+    "index": 537,
+    "en": "drip",
+    "ar": "تنقيط"
+  },
+  {
+    "index": 538,
+    "en": "drive",
+    "ar": "قيادة"
+  },
+  {
+    "index": 539,
+    "en": "drop",
+    "ar": "قطرة"
+  },
+  {
+    "index": 540,
+    "en": "drum",
+    "ar": "طبل"
+  },
+  {
+    "index": 541,
+    "en": "dry",
+    "ar": "جاف"
+  },
+  {
+    "index": 542,
+    "en": "duck",
+    "ar": "بطة"
+  },
+  {
+    "index": 543,
+    "en": "dumb",
+    "ar": "ابكم"
+  },
+  {
+    "index": 544,
+    "en": "dune",
+    "ar": "كثيب"
+  },
+  {
+    "index": 545,
+    "en": "during",
+    "ar": "خلال"
+  },
+  {
+    "index": 546,
+    "en": "dust",
+    "ar": "غبار"
+  },
+  {
+    "index": 547,
+    "en": "dutch",
+    "ar": "هولندي"
+  },
+  {
+    "index": 548,
+    "en": "duty",
+    "ar": "واجب"
+  },
+  {
+    "index": 549,
+    "en": "dwarf",
+    "ar": "قزم"
+  },
+  {
+    "index": 550,
+    "en": "dynamic",
+    "ar": "ديناميكي"
+  },
+  {
+    "index": 551,
+    "en": "eager",
+    "ar": "متحمس"
+  },
+  {
+    "index": 552,
+    "en": "eagle",
+    "ar": "نسر"
+  },
+  {
+    "index": 553,
+    "en": "early",
+    "ar": "مبكر"
+  },
+  {
+    "index": 554,
+    "en": "earn",
+    "ar": "كسب"
+  },
+  {
+    "index": 555,
+    "en": "earth",
+    "ar": "ارض"
+  },
+  {
+    "index": 556,
+    "en": "easily",
+    "ar": "بسهولة"
+  },
+  {
+    "index": 557,
+    "en": "east",
+    "ar": "شرق"
+  },
+  {
+    "index": 558,
+    "en": "easy",
+    "ar": "سهل"
+  },
+  {
+    "index": 559,
+    "en": "echo",
+    "ar": "صدى"
+  },
+  {
+    "index": 560,
+    "en": "ecology",
+    "ar": "بيئة"
+  },
+  {
+    "index": 561,
+    "en": "economy",
+    "ar": "اقتصاد"
+  },
+  {
+    "index": 562,
+    "en": "edge",
+    "ar": "حافة"
+  },
+  {
+    "index": 563,
+    "en": "edit",
+    "ar": "تحرير"
+  },
+  {
+    "index": 564,
+    "en": "educate",
+    "ar": "تعليم"
+  },
+  {
+    "index": 565,
+    "en": "effort",
+    "ar": "جهد"
+  },
+  {
+    "index": 566,
+    "en": "egg",
+    "ar": "بيضة"
+  },
+  {
+    "index": 567,
+    "en": "eight",
+    "ar": "ثمانية"
+  },
+  {
+    "index": 568,
+    "en": "either",
+    "ar": "اما"
+  },
+  {
+    "index": 569,
+    "en": "elbow",
+    "ar": "مرفق"
+  },
+  {
+    "index": 570,
+    "en": "elder",
+    "ar": "اكبر"
+  },
+  {
+    "index": 571,
+    "en": "electric",
+    "ar": "كهربائي"
+  },
+  {
+    "index": 572,
+    "en": "elegant",
+    "ar": "انيق"
+  },
+  {
+    "index": 573,
+    "en": "element",
+    "ar": "عنصر"
+  },
+  {
+    "index": 574,
+    "en": "elephant",
+    "ar": "فيل"
+  },
+  {
+    "index": 575,
+    "en": "elevator",
+    "ar": "مصعد"
+  },
+  {
+    "index": 576,
+    "en": "elite",
+    "ar": "نخبة"
+  },
+  {
+    "index": 577,
+    "en": "else",
+    "ar": "سوى"
+  },
+  {
+    "index": 578,
+    "en": "embark",
+    "ar": "شرع"
+  },
+  {
+    "index": 579,
+    "en": "embody",
+    "ar": "جسد"
+  },
+  {
+    "index": 580,
+    "en": "embrace",
+    "ar": "عانق"
+  },
+  {
+    "index": 581,
+    "en": "emerge",
+    "ar": "ظهر"
+  },
+  {
+    "index": 582,
+    "en": "emotion",
+    "ar": "عاطفة"
+  },
+  {
+    "index": 583,
+    "en": "employ",
+    "ar": "وظف"
+  },
+  {
+    "index": 584,
+    "en": "empower",
+    "ar": "تمكين"
+  },
+  {
+    "index": 585,
+    "en": "empty",
+    "ar": "فارغ"
+  },
+  {
+    "index": 586,
+    "en": "enable",
+    "ar": "يتيح"
+  },
+  {
+    "index": 587,
+    "en": "enact",
+    "ar": "يسن"
+  },
+  {
+    "index": 588,
+    "en": "end",
+    "ar": "نهاية"
+  },
+  {
+    "index": 589,
+    "en": "endless",
+    "ar": "دائم"
+  },
+  {
+    "index": 590,
+    "en": "endorse",
+    "ar": "ايد"
+  },
+  {
+    "index": 591,
+    "en": "enemy",
+    "ar": "عدو"
+  },
+  {
+    "index": 592,
+    "en": "energy",
+    "ar": "طاقة"
+  },
+  {
+    "index": 593,
+    "en": "enforce",
+    "ar": "ينفذ"
+  },
+  {
+    "index": 594,
+    "en": "engage",
+    "ar": "شارك"
+  },
+  {
+    "index": 595,
+    "en": "engine",
+    "ar": "محرك"
+  },
+  {
+    "index": 596,
+    "en": "enhance",
+    "ar": "يحسن"
+  },
+  {
+    "index": 597,
+    "en": "enjoy",
+    "ar": "استمتع"
+  },
+  {
+    "index": 598,
+    "en": "enlist",
+    "ar": "جند"
+  },
+  {
+    "index": 599,
+    "en": "enough",
+    "ar": "كاف"
+  },
+  {
+    "index": 600,
+    "en": "enrich",
+    "ar": "اثرى"
+  },
+  {
+    "index": 601,
+    "en": "enroll",
+    "ar": "يلتحق"
+  },
+  {
+    "index": 602,
+    "en": "ensure",
+    "ar": "ضمن"
+  },
+  {
+    "index": 603,
+    "en": "enter",
+    "ar": "يدخل"
+  },
+  {
+    "index": 604,
+    "en": "entire",
+    "ar": "كامل"
+  },
+  {
+    "index": 605,
+    "en": "entry",
+    "ar": "دخول"
+  },
+  {
+    "index": 606,
+    "en": "envelope",
+    "ar": "ظرف"
+  },
+  {
+    "index": 607,
+    "en": "episode",
+    "ar": "حلقة"
+  },
+  {
+    "index": 608,
+    "en": "equal",
+    "ar": "مساو"
+  },
+  {
+    "index": 609,
+    "en": "equip",
+    "ar": "يجهز"
+  },
+  {
+    "index": 610,
+    "en": "era",
+    "ar": "عصر"
+  },
+  {
+    "index": 611,
+    "en": "erase",
+    "ar": "محا"
+  },
+  {
+    "index": 612,
+    "en": "erode",
+    "ar": "يتاكل"
+  },
+  {
+    "index": 613,
+    "en": "erosion",
+    "ar": "تاكل"
+  },
+  {
+    "index": 614,
+    "en": "error",
+    "ar": "خطا"
+  },
+  {
+    "index": 615,
+    "en": "erupt",
+    "ar": "ثار"
+  },
+  {
+    "index": 616,
+    "en": "escape",
+    "ar": "يفر"
+  },
+  {
+    "index": 617,
+    "en": "essay",
+    "ar": "مقال"
+  },
+  {
+    "index": 618,
+    "en": "essence",
+    "ar": "جوهر"
+  },
+  {
+    "index": 619,
+    "en": "estate",
+    "ar": "عقار"
+  },
+  {
+    "index": 620,
+    "en": "eternal",
+    "ar": "ابدي"
+  },
+  {
+    "index": 621,
+    "en": "ethics",
+    "ar": "اخلاق"
+  },
+  {
+    "index": 622,
+    "en": "evidence",
+    "ar": "دليل"
+  },
+  {
+    "index": 623,
+    "en": "evil",
+    "ar": "شر"
+  },
+  {
+    "index": 624,
+    "en": "evoke",
+    "ar": "استحضر"
+  },
+  {
+    "index": 625,
+    "en": "evolve",
+    "ar": "تطور"
+  },
+  {
+    "index": 626,
+    "en": "exact",
+    "ar": "دقيق"
+  },
+  {
+    "index": 627,
+    "en": "example",
+    "ar": "مثال"
+  },
+  {
+    "index": 628,
+    "en": "excess",
+    "ar": "فائض"
+  },
+  {
+    "index": 629,
+    "en": "exchange",
+    "ar": "تبادل"
+  },
+  {
+    "index": 630,
+    "en": "excite",
+    "ar": "اثار"
+  },
+  {
+    "index": 631,
+    "en": "exclude",
+    "ar": "استبعد"
+  },
+  {
+    "index": 632,
+    "en": "excuse",
+    "ar": "عذر"
+  },
+  {
+    "index": 633,
+    "en": "execute",
+    "ar": "نفذ"
+  },
+  {
+    "index": 634,
+    "en": "exercise",
+    "ar": "تمرين"
+  },
+  {
+    "index": 635,
+    "en": "exhaust",
+    "ar": "انهك"
+  },
+  {
+    "index": 636,
+    "en": "exhibit",
+    "ar": "معروضة"
+  },
+  {
+    "index": 637,
+    "en": "exile",
+    "ar": "منفى"
+  },
+  {
+    "index": 638,
+    "en": "exist",
+    "ar": "وجد"
+  },
+  {
+    "index": 639,
+    "en": "exit",
+    "ar": "خروج"
+  },
+  {
+    "index": 640,
+    "en": "exotic",
+    "ar": "غرائبي"
+  },
+  {
+    "index": 641,
+    "en": "expand",
+    "ar": "وسع"
+  },
+  {
+    "index": 642,
+    "en": "expect",
+    "ar": "توقع"
+  },
+  {
+    "index": 643,
+    "en": "expire",
+    "ar": "انتهى"
+  },
+  {
+    "index": 644,
+    "en": "explain",
+    "ar": "شرح"
+  },
+  {
+    "index": 645,
+    "en": "expose",
+    "ar": "فضح"
+  },
+  {
+    "index": 646,
+    "en": "express",
+    "ar": "يعبر"
+  },
+  {
+    "index": 647,
+    "en": "extend",
+    "ar": "تمديد"
+  },
+  {
+    "index": 648,
+    "en": "extra",
+    "ar": "زائد"
+  },
+  {
+    "index": 649,
+    "en": "eye",
+    "ar": "عين"
+  },
+  {
+    "index": 650,
+    "en": "eyebrow",
+    "ar": "حاجب"
+  },
+  {
+    "index": 651,
+    "en": "fabric",
+    "ar": "منسوج"
+  },
+  {
+    "index": 652,
+    "en": "face",
+    "ar": "وجه"
+  },
+  {
+    "index": 653,
+    "en": "faculty",
+    "ar": "ملكة"
+  },
+  {
+    "index": 654,
+    "en": "fade",
+    "ar": "تلاشى"
+  },
+  {
+    "index": 655,
+    "en": "faint",
+    "ar": "غشي"
+  },
+  {
+    "index": 656,
+    "en": "faith",
+    "ar": "ايمان"
+  },
+  {
+    "index": 657,
+    "en": "fall",
+    "ar": "سقط"
+  },
+  {
+    "index": 658,
+    "en": "false",
+    "ar": "زائف"
+  },
+  {
+    "index": 659,
+    "en": "fame",
+    "ar": "شهرة"
+  },
+  {
+    "index": 660,
+    "en": "family",
+    "ar": "اسرة"
+  },
+  {
+    "index": 661,
+    "en": "famous",
+    "ar": "مشهور"
+  },
+  {
+    "index": 662,
+    "en": "fan",
+    "ar": "معجب"
+  },
+  {
+    "index": 663,
+    "en": "fancy",
+    "ar": "فاخر"
+  },
+  {
+    "index": 664,
+    "en": "fantasy",
+    "ar": "وهم"
+  },
+  {
+    "index": 665,
+    "en": "farm",
+    "ar": "مزرعة"
+  },
+  {
+    "index": 666,
+    "en": "fashion",
+    "ar": "موضة"
+  },
+  {
+    "index": 667,
+    "en": "fat",
+    "ar": "دهن"
+  },
+  {
+    "index": 668,
+    "en": "fatal",
+    "ar": "مميت"
+  },
+  {
+    "index": 669,
+    "en": "father",
+    "ar": "اب"
+  },
+  {
+    "index": 670,
+    "en": "fatigue",
+    "ar": "ارهاق"
+  },
+  {
+    "index": 671,
+    "en": "fault",
+    "ar": "عيب"
+  },
+  {
+    "index": 672,
+    "en": "favorite",
+    "ar": "مفضل"
+  },
+  {
+    "index": 673,
+    "en": "feature",
+    "ar": "ميزة"
+  },
+  {
+    "index": 674,
+    "en": "february",
+    "ar": "فبراير"
+  },
+  {
+    "index": 675,
+    "en": "federal",
+    "ar": "اتحادي"
+  },
+  {
+    "index": 676,
+    "en": "fee",
+    "ar": "بدل"
+  },
+  {
+    "index": 677,
+    "en": "feed",
+    "ar": "اطعم"
+  },
+  {
+    "index": 678,
+    "en": "feel",
+    "ar": "احساس"
+  },
+  {
+    "index": 679,
+    "en": "female",
+    "ar": "انثى"
+  },
+  {
+    "index": 680,
+    "en": "fence",
+    "ar": "سياج"
+  },
+  {
+    "index": 681,
+    "en": "festival",
+    "ar": "مهرجان"
+  },
+  {
+    "index": 682,
+    "en": "fetch",
+    "ar": "احضر"
+  },
+  {
+    "index": 683,
+    "en": "fever",
+    "ar": "حمى"
+  },
+  {
+    "index": 684,
+    "en": "few",
+    "ar": "قليل"
+  },
+  {
+    "index": 685,
+    "en": "fiber",
+    "ar": "ليف"
+  },
+  {
+    "index": 686,
+    "en": "fiction",
+    "ar": "قصص"
+  },
+  {
+    "index": 687,
+    "en": "field",
+    "ar": "حقل"
+  },
+  {
+    "index": 688,
+    "en": "figure",
+    "ar": "شكل"
+  },
+  {
+    "index": 689,
+    "en": "file",
+    "ar": "ملف"
+  },
+  {
+    "index": 690,
+    "en": "film",
+    "ar": "فيلم"
+  },
+  {
+    "index": 691,
+    "en": "filter",
+    "ar": "مرشح"
+  },
+  {
+    "index": 692,
+    "en": "final",
+    "ar": "نهائي"
+  },
+  {
+    "index": 693,
+    "en": "find",
+    "ar": "عثر"
+  },
+  {
+    "index": 694,
+    "en": "fine",
+    "ar": "بديع"
+  },
+  {
+    "index": 695,
+    "en": "finger",
+    "ar": "اصبع"
+  },
+  {
+    "index": 696,
+    "en": "finish",
+    "ar": "انهى"
+  },
+  {
+    "index": 697,
+    "en": "fire",
+    "ar": "نار"
+  },
+  {
+    "index": 698,
+    "en": "firm",
+    "ar": "مؤسسة"
+  },
+  {
+    "index": 699,
+    "en": "first",
+    "ar": "اول"
+  },
+  {
+    "index": 700,
+    "en": "fiscal",
+    "ar": "مالي"
+  },
+  {
+    "index": 701,
+    "en": "fish",
+    "ar": "سمك"
+  },
+  {
+    "index": 702,
+    "en": "fit",
+    "ar": "لائق"
+  },
+  {
+    "index": 703,
+    "en": "fitness",
+    "ar": "لياقة"
+  },
+  {
+    "index": 704,
+    "en": "fix",
+    "ar": "صلح"
+  },
+  {
+    "index": 705,
+    "en": "flag",
+    "ar": "راية"
+  },
+  {
+    "index": 706,
+    "en": "flame",
+    "ar": "لهب"
+  },
+  {
+    "index": 707,
+    "en": "flash",
+    "ar": "ومضة"
+  },
+  {
+    "index": 708,
+    "en": "flat",
+    "ar": "مسطح"
+  },
+  {
+    "index": 709,
+    "en": "flavor",
+    "ar": "نكهة"
+  },
+  {
+    "index": 710,
+    "en": "flee",
+    "ar": "يهرب"
+  },
+  {
+    "index": 711,
+    "en": "flight",
+    "ar": "طيران"
+  },
+  {
+    "index": 712,
+    "en": "flip",
+    "ar": "قلب"
+  },
+  {
+    "index": 713,
+    "en": "float",
+    "ar": "طفو"
+  },
+  {
+    "index": 714,
+    "en": "flock",
+    "ar": "قطيع"
+  },
+  {
+    "index": 715,
+    "en": "floor",
+    "ar": "ارضية"
+  },
+  {
+    "index": 716,
+    "en": "flower",
+    "ar": "زهر"
+  },
+  {
+    "index": 717,
+    "en": "fluid",
+    "ar": "مائع"
+  },
+  {
+    "index": 718,
+    "en": "flush",
+    "ar": "تدفق"
+  },
+  {
+    "index": 719,
+    "en": "fly",
+    "ar": "طار"
+  },
+  {
+    "index": 720,
+    "en": "foam",
+    "ar": "رغوة"
+  },
+  {
+    "index": 721,
+    "en": "focus",
+    "ar": "تركيز"
+  },
+  {
+    "index": 722,
+    "en": "fog",
+    "ar": "ضباب"
+  },
+  {
+    "index": 723,
+    "en": "foil",
+    "ar": "رقاقة"
+  },
+  {
+    "index": 724,
+    "en": "fold",
+    "ar": "طي"
+  },
+  {
+    "index": 725,
+    "en": "follow",
+    "ar": "تبع"
+  },
+  {
+    "index": 726,
+    "en": "food",
+    "ar": "طعام"
+  },
+  {
+    "index": 727,
+    "en": "foot",
+    "ar": "اساس"
+  },
+  {
+    "index": 728,
+    "en": "force",
+    "ar": "قوة"
+  },
+  {
+    "index": 729,
+    "en": "forest",
+    "ar": "غابة"
+  },
+  {
+    "index": 730,
+    "en": "forget",
+    "ar": "نسي"
+  },
+  {
+    "index": 731,
+    "en": "fork",
+    "ar": "شوكة"
+  },
+  {
+    "index": 732,
+    "en": "fortune",
+    "ar": "حظ"
+  },
+  {
+    "index": 733,
+    "en": "forum",
+    "ar": "منتدى"
+  },
+  {
+    "index": 734,
+    "en": "forward",
+    "ar": "امام"
+  },
+  {
+    "index": 735,
+    "en": "fossil",
+    "ar": "احفورة"
+  },
+  {
+    "index": 736,
+    "en": "foster",
+    "ar": "رعى"
+  },
+  {
+    "index": 737,
+    "en": "found",
+    "ar": "اسس"
+  },
+  {
+    "index": 738,
+    "en": "fox",
+    "ar": "ثعلب"
+  },
+  {
+    "index": 739,
+    "en": "fragile",
+    "ar": "هش"
+  },
+  {
+    "index": 740,
+    "en": "frame",
+    "ar": "اطار"
+  },
+  {
+    "index": 741,
+    "en": "frequent",
+    "ar": "متكرر"
+  },
+  {
+    "index": 742,
+    "en": "fresh",
+    "ar": "طازج"
+  },
+  {
+    "index": 743,
+    "en": "friend",
+    "ar": "صديق"
+  },
+  {
+    "index": 744,
+    "en": "fringe",
+    "ar": "حاشية"
+  },
+  {
+    "index": 745,
+    "en": "frog",
+    "ar": "ضفدع"
+  },
+  {
+    "index": 746,
+    "en": "front",
+    "ar": "مقدمة"
+  },
+  {
+    "index": 747,
+    "en": "frost",
+    "ar": "صقيع"
+  },
+  {
+    "index": 748,
+    "en": "frown",
+    "ar": "عبس"
+  },
+  {
+    "index": 749,
+    "en": "frozen",
+    "ar": "مجمد"
+  },
+  {
+    "index": 750,
+    "en": "fruit",
+    "ar": "فاكهة"
+  },
+  {
+    "index": 751,
+    "en": "fuel",
+    "ar": "وقود"
+  },
+  {
+    "index": 752,
+    "en": "fun",
+    "ar": "متعة"
+  },
+  {
+    "index": 753,
+    "en": "funny",
+    "ar": "مضحك"
+  },
+  {
+    "index": 754,
+    "en": "furnace",
+    "ar": "اتون"
+  },
+  {
+    "index": 755,
+    "en": "fury",
+    "ar": "سخط"
+  },
+  {
+    "index": 756,
+    "en": "future",
+    "ar": "مستقبل"
+  },
+  {
+    "index": 757,
+    "en": "gadget",
+    "ar": "نبيطة"
+  },
+  {
+    "index": 758,
+    "en": "gain",
+    "ar": "مكسب"
+  },
+  {
+    "index": 759,
+    "en": "galaxy",
+    "ar": "مجرة"
+  },
+  {
+    "index": 760,
+    "en": "gallery",
+    "ar": "معرض"
+  },
+  {
+    "index": 761,
+    "en": "game",
+    "ar": "لعبة"
+  },
+  {
+    "index": 762,
+    "en": "gap",
+    "ar": "فجوة"
+  },
+  {
+    "index": 763,
+    "en": "garage",
+    "ar": "مراب"
+  },
+  {
+    "index": 764,
+    "en": "garbage",
+    "ar": "قمامة"
+  },
+  {
+    "index": 765,
+    "en": "garden",
+    "ar": "حديقة"
+  },
+  {
+    "index": 766,
+    "en": "garlic",
+    "ar": "ثوم"
+  },
+  {
+    "index": 767,
+    "en": "garment",
+    "ar": "ثوب"
+  },
+  {
+    "index": 768,
+    "en": "gas",
+    "ar": "غاز"
+  },
+  {
+    "index": 769,
+    "en": "gasp",
+    "ar": "شهق"
+  },
+  {
+    "index": 770,
+    "en": "gate",
+    "ar": "بوابة"
+  },
+  {
+    "index": 771,
+    "en": "gather",
+    "ar": "يجمع"
+  },
+  {
+    "index": 772,
+    "en": "gauge",
+    "ar": "مؤشر"
+  },
+  {
+    "index": 773,
+    "en": "gaze",
+    "ar": "تحديق"
+  },
+  {
+    "index": 774,
+    "en": "general",
+    "ar": "عام"
+  },
+  {
+    "index": 775,
+    "en": "genius",
+    "ar": "عبقري"
+  },
+  {
+    "index": 776,
+    "en": "genre",
+    "ar": "صنف"
+  },
+  {
+    "index": 777,
+    "en": "gentle",
+    "ar": "رقيق"
+  },
+  {
+    "index": 778,
+    "en": "genuine",
+    "ar": "اصيل"
+  },
+  {
+    "index": 779,
+    "en": "gesture",
+    "ar": "اشارة"
+  },
+  {
+    "index": 780,
+    "en": "ghost",
+    "ar": "شبح"
+  },
+  {
+    "index": 781,
+    "en": "giant",
+    "ar": "عملاق"
+  },
+  {
+    "index": 782,
+    "en": "gift",
+    "ar": "هدية"
+  },
+  {
+    "index": 783,
+    "en": "giggle",
+    "ar": "قهقهة"
+  },
+  {
+    "index": 784,
+    "en": "ginger",
+    "ar": "زنجبيل"
+  },
+  {
+    "index": 785,
+    "en": "giraffe",
+    "ar": "زرافة"
+  },
+  {
+    "index": 786,
+    "en": "girl",
+    "ar": "فتاة"
+  },
+  {
+    "index": 787,
+    "en": "give",
+    "ar": "اعطاء"
+  },
+  {
+    "index": 788,
+    "en": "glad",
+    "ar": "مبتهج"
+  },
+  {
+    "index": 789,
+    "en": "glance",
+    "ar": "نظرة"
+  },
+  {
+    "index": 790,
+    "en": "glare",
+    "ar": "وهج"
+  },
+  {
+    "index": 791,
+    "en": "glass",
+    "ar": "زجاج"
+  },
+  {
+    "index": 792,
+    "en": "glide",
+    "ar": "انسياب"
+  },
+  {
+    "index": 793,
+    "en": "glimpse",
+    "ar": "لمحة"
+  },
+  {
+    "index": 794,
+    "en": "globe",
+    "ar": "دنيا"
+  },
+  {
+    "index": 795,
+    "en": "gloom",
+    "ar": "كابة"
+  },
+  {
+    "index": 796,
+    "en": "glory",
+    "ar": "مجد"
+  },
+  {
+    "index": 797,
+    "en": "glove",
+    "ar": "قفاز"
+  },
+  {
+    "index": 798,
+    "en": "glow",
+    "ar": "توهج"
+  },
+  {
+    "index": 799,
+    "en": "glue",
+    "ar": "غراء"
+  },
+  {
+    "index": 800,
+    "en": "goat",
+    "ar": "ماعز"
+  },
+  {
+    "index": 801,
+    "en": "goddess",
+    "ar": "الهة"
+  },
+  {
+    "index": 802,
+    "en": "gold",
+    "ar": "ذهب"
+  },
+  {
+    "index": 803,
+    "en": "good",
+    "ar": "جيد"
+  },
+  {
+    "index": 804,
+    "en": "goose",
+    "ar": "اوزة"
+  },
+  {
+    "index": 805,
+    "en": "gorilla",
+    "ar": "غوريلا"
+  },
+  {
+    "index": 806,
+    "en": "gospel",
+    "ar": "انجيل"
+  },
+  {
+    "index": 807,
+    "en": "gossip",
+    "ar": "نميمة"
+  },
+  {
+    "index": 808,
+    "en": "govern",
+    "ar": "حكم"
+  },
+  {
+    "index": 809,
+    "en": "gown",
+    "ar": "رداء"
+  },
+  {
+    "index": 810,
+    "en": "grab",
+    "ar": "خطف"
+  },
+  {
+    "index": 811,
+    "en": "grace",
+    "ar": "نعمة"
+  },
+  {
+    "index": 812,
+    "en": "grain",
+    "ar": "حبة"
+  },
+  {
+    "index": 813,
+    "en": "grant",
+    "ar": "منحة"
+  },
+  {
+    "index": 814,
+    "en": "grape",
+    "ar": "عنب"
+  },
+  {
+    "index": 815,
+    "en": "grass",
+    "ar": "عشب"
+  },
+  {
+    "index": 816,
+    "en": "gravity",
+    "ar": "جاذبية"
+  },
+  {
+    "index": 817,
+    "en": "great",
+    "ar": "عظيم"
+  },
+  {
+    "index": 818,
+    "en": "green",
+    "ar": "اخضر"
+  },
+  {
+    "index": 819,
+    "en": "grid",
+    "ar": "شبكة"
+  },
+  {
+    "index": 820,
+    "en": "grief",
+    "ar": "اسى"
+  },
+  {
+    "index": 821,
+    "en": "grit",
+    "ar": "عزيمة"
+  },
+  {
+    "index": 822,
+    "en": "grocery",
+    "ar": "بقالة"
+  },
+  {
+    "index": 823,
+    "en": "group",
+    "ar": "مجموعة"
+  },
+  {
+    "index": 824,
+    "en": "grow",
+    "ar": "نمو"
+  },
+  {
+    "index": 825,
+    "en": "grunt",
+    "ar": "انين"
+  },
+  {
+    "index": 826,
+    "en": "guard",
+    "ar": "حارس"
+  },
+  {
+    "index": 827,
+    "en": "guess",
+    "ar": "خمن"
+  },
+  {
+    "index": 828,
+    "en": "guide",
+    "ar": "مرشد"
+  },
+  {
+    "index": 829,
+    "en": "guilt",
+    "ar": "ذنب"
+  },
+  {
+    "index": 830,
+    "en": "guitar",
+    "ar": "قيثارة"
+  },
+  {
+    "index": 831,
+    "en": "gun",
+    "ar": "رشاش"
+  },
+  {
+    "index": 832,
+    "en": "gym",
+    "ar": "نادي"
+  },
+  {
+    "index": 833,
+    "en": "habit",
+    "ar": "عادة"
+  },
+  {
+    "index": 834,
+    "en": "hair",
+    "ar": "شعر"
+  },
+  {
+    "index": 835,
+    "en": "half",
+    "ar": "نصف"
+  },
+  {
+    "index": 836,
+    "en": "hammer",
+    "ar": "مطرقة"
+  },
+  {
+    "index": 837,
+    "en": "hamster",
+    "ar": "هامستر"
+  },
+  {
+    "index": 838,
+    "en": "hand",
+    "ar": "يد"
+  },
+  {
+    "index": 839,
+    "en": "happy",
+    "ar": "سعيد"
+  },
+  {
+    "index": 840,
+    "en": "harbor",
+    "ar": "ميناء"
+  },
+  {
+    "index": 841,
+    "en": "hard",
+    "ar": "صعب"
+  },
+  {
+    "index": 842,
+    "en": "harsh",
+    "ar": "صارم"
+  },
+  {
+    "index": 843,
+    "en": "harvest",
+    "ar": "حصاد"
+  },
+  {
+    "index": 844,
+    "en": "hat",
+    "ar": "قبعة"
+  },
+  {
+    "index": 845,
+    "en": "have",
+    "ar": "يملك"
+  },
+  {
+    "index": 846,
+    "en": "hawk",
+    "ar": "صقر"
+  },
+  {
+    "index": 847,
+    "en": "hazard",
+    "ar": "مخاطرة"
+  },
+  {
+    "index": 848,
+    "en": "head",
+    "ar": "راس"
+  },
+  {
+    "index": 849,
+    "en": "health",
+    "ar": "صحة"
+  },
+  {
+    "index": 850,
+    "en": "heart",
+    "ar": "فؤاد"
+  },
+  {
+    "index": 851,
+    "en": "heavy",
+    "ar": "ثقيل"
+  },
+  {
+    "index": 852,
+    "en": "hedgehog",
+    "ar": "قنفذ"
+  },
+  {
+    "index": 853,
+    "en": "height",
+    "ar": "ارتفاع"
+  },
+  {
+    "index": 854,
+    "en": "hello",
+    "ar": "مرحبا"
+  },
+  {
+    "index": 855,
+    "en": "helmet",
+    "ar": "خوذة"
+  },
+  {
+    "index": 856,
+    "en": "help",
+    "ar": "مساعدة"
+  },
+  {
+    "index": 857,
+    "en": "hen",
+    "ar": "دجاجة"
+  },
+  {
+    "index": 858,
+    "en": "hero",
+    "ar": "مغوار"
+  },
+  {
+    "index": 859,
+    "en": "hidden",
+    "ar": "مخفي"
+  },
+  {
+    "index": 860,
+    "en": "high",
+    "ar": "مرتفع"
+  },
+  {
+    "index": 861,
+    "en": "hill",
+    "ar": "تل"
+  },
+  {
+    "index": 862,
+    "en": "hint",
+    "ar": "تلميح"
+  },
+  {
+    "index": 863,
+    "en": "hip",
+    "ar": "ورك"
+  },
+  {
+    "index": 864,
+    "en": "hire",
+    "ar": "توظيف"
+  },
+  {
+    "index": 865,
+    "en": "history",
+    "ar": "تاريخ"
+  },
+  {
+    "index": 866,
+    "en": "hobby",
+    "ar": "هواية"
+  },
+  {
+    "index": 867,
+    "en": "hockey",
+    "ar": "هوكي"
+  },
+  {
+    "index": 868,
+    "en": "hold",
+    "ar": "يمسك"
+  },
+  {
+    "index": 869,
+    "en": "hole",
+    "ar": "ثقب"
+  },
+  {
+    "index": 870,
+    "en": "holiday",
+    "ar": "عطلة"
+  },
+  {
+    "index": 871,
+    "en": "hollow",
+    "ar": "اجوف"
+  },
+  {
+    "index": 872,
+    "en": "home",
+    "ar": "بيت"
+  },
+  {
+    "index": 873,
+    "en": "honey",
+    "ar": "عسل"
+  },
+  {
+    "index": 874,
+    "en": "hood",
+    "ar": "قلنسوة"
+  },
+  {
+    "index": 875,
+    "en": "hope",
+    "ar": "امل"
+  },
+  {
+    "index": 876,
+    "en": "horn",
+    "ar": "نفير"
+  },
+  {
+    "index": 877,
+    "en": "horror",
+    "ar": "رعب"
+  },
+  {
+    "index": 878,
+    "en": "horse",
+    "ar": "حصان"
+  },
+  {
+    "index": 879,
+    "en": "hospital",
+    "ar": "مستشفى"
+  },
+  {
+    "index": 880,
+    "en": "host",
+    "ar": "مضيف"
+  },
+  {
+    "index": 881,
+    "en": "hotel",
+    "ar": "فندق"
+  },
+  {
+    "index": 882,
+    "en": "hour",
+    "ar": "ساعة زمنية"
+  },
+  {
+    "index": 883,
+    "en": "hover",
+    "ar": "يحوم"
+  },
+  {
+    "index": 884,
+    "en": "hub",
+    "ar": "مركز"
+  },
+  {
+    "index": 885,
+    "en": "huge",
+    "ar": "ضخم"
+  },
+  {
+    "index": 886,
+    "en": "human",
+    "ar": "انسان"
+  },
+  {
+    "index": 887,
+    "en": "humble",
+    "ar": "متواضع"
+  },
+  {
+    "index": 888,
+    "en": "humor",
+    "ar": "فكاهة"
+  },
+  {
+    "index": 889,
+    "en": "hundred",
+    "ar": "مئة"
+  },
+  {
+    "index": 890,
+    "en": "hungry",
+    "ar": "جائع"
+  },
+  {
+    "index": 891,
+    "en": "hunt",
+    "ar": "صيد"
+  },
+  {
+    "index": 892,
+    "en": "hurdle",
+    "ar": "عائق"
+  },
+  {
+    "index": 893,
+    "en": "hurry",
+    "ar": "استعجال"
+  },
+  {
+    "index": 894,
+    "en": "hurt",
+    "ar": "يؤذي"
+  },
+  {
+    "index": 895,
+    "en": "husband",
+    "ar": "زوج"
+  },
+  {
+    "index": 896,
+    "en": "hybrid",
+    "ar": "هجين"
+  },
+  {
+    "index": 897,
+    "en": "ice",
+    "ar": "جليد"
+  },
+  {
+    "index": 898,
+    "en": "icon",
+    "ar": "ايقونة"
+  },
+  {
+    "index": 899,
+    "en": "idea",
+    "ar": "فكرة"
+  },
+  {
+    "index": 900,
+    "en": "identify",
+    "ar": "يحدد"
+  },
+  {
+    "index": 901,
+    "en": "idle",
+    "ar": "عاطل"
+  },
+  {
+    "index": 902,
+    "en": "ignore",
+    "ar": "تجاهل"
+  },
+  {
+    "index": 903,
+    "en": "ill",
+    "ar": "عليل"
+  },
+  {
+    "index": 904,
+    "en": "illegal",
+    "ar": "محظور"
+  },
+  {
+    "index": 905,
+    "en": "illness",
+    "ar": "مرض"
+  },
+  {
+    "index": 906,
+    "en": "image",
+    "ar": "صورة"
+  },
+  {
+    "index": 907,
+    "en": "imitate",
+    "ar": "قلد"
+  },
+  {
+    "index": 908,
+    "en": "immense",
+    "ar": "هائل"
+  },
+  {
+    "index": 909,
+    "en": "immune",
+    "ar": "محصن"
+  },
+  {
+    "index": 910,
+    "en": "impact",
+    "ar": "اثر"
+  },
+  {
+    "index": 911,
+    "en": "impose",
+    "ar": "يفرض"
+  },
+  {
+    "index": 912,
+    "en": "improve",
+    "ar": "حسن"
+  },
+  {
+    "index": 913,
+    "en": "impulse",
+    "ar": "دافع"
+  },
+  {
+    "index": 914,
+    "en": "inch",
+    "ar": "بوصة"
+  },
+  {
+    "index": 915,
+    "en": "include",
+    "ar": "يتضمن"
+  },
+  {
+    "index": 916,
+    "en": "income",
+    "ar": "دخل"
+  },
+  {
+    "index": 917,
+    "en": "increase",
+    "ar": "يزيد"
+  },
+  {
+    "index": 918,
+    "en": "index",
+    "ar": "فهرس"
+  },
+  {
+    "index": 919,
+    "en": "indicate",
+    "ar": "يشير"
+  },
+  {
+    "index": 920,
+    "en": "indoor",
+    "ar": "داخلي"
+  },
+  {
+    "index": 921,
+    "en": "industry",
+    "ar": "صناعة"
+  },
+  {
+    "index": 922,
+    "en": "infant",
+    "ar": "رضيع"
+  },
+  {
+    "index": 923,
+    "en": "inflict",
+    "ar": "يلحق"
+  },
+  {
+    "index": 924,
+    "en": "inform",
+    "ar": "يبلغ"
+  },
+  {
+    "index": 925,
+    "en": "inhale",
+    "ar": "يستنشق"
+  },
+  {
+    "index": 926,
+    "en": "inherit",
+    "ar": "يرث"
+  },
+  {
+    "index": 927,
+    "en": "initial",
+    "ar": "مبدئي"
+  },
+  {
+    "index": 928,
+    "en": "inject",
+    "ar": "حقن"
+  },
+  {
+    "index": 929,
+    "en": "injury",
+    "ar": "اصابة"
+  },
+  {
+    "index": 930,
+    "en": "inmate",
+    "ar": "سجين"
+  },
+  {
+    "index": 931,
+    "en": "inner",
+    "ar": "باطني"
+  },
+  {
+    "index": 932,
+    "en": "innocent",
+    "ar": "بريء"
+  },
+  {
+    "index": 933,
+    "en": "input",
+    "ar": "مدخل"
+  },
+  {
+    "index": 934,
+    "en": "inquiry",
+    "ar": "استفسار"
+  },
+  {
+    "index": 935,
+    "en": "insane",
+    "ar": "مختل"
+  },
+  {
+    "index": 936,
+    "en": "insect",
+    "ar": "حشرة"
+  },
+  {
+    "index": 937,
+    "en": "inside",
+    "ar": "داخل"
+  },
+  {
+    "index": 938,
+    "en": "inspire",
+    "ar": "الهم"
+  },
+  {
+    "index": 939,
+    "en": "install",
+    "ar": "ثبت"
+  },
+  {
+    "index": 940,
+    "en": "intact",
+    "ar": "سليم"
+  },
+  {
+    "index": 941,
+    "en": "interest",
+    "ar": "اهتمام"
+  },
+  {
+    "index": 942,
+    "en": "into",
+    "ar": "الى"
+  },
+  {
+    "index": 943,
+    "en": "invest",
+    "ar": "يستثمر"
+  },
+  {
+    "index": 944,
+    "en": "invite",
+    "ar": "يدعو"
+  },
+  {
+    "index": 945,
+    "en": "involve",
+    "ar": "تضمن"
+  },
+  {
+    "index": 946,
+    "en": "iron",
+    "ar": "حديد"
+  },
+  {
+    "index": 947,
+    "en": "island",
+    "ar": "جزيرة"
+  },
+  {
+    "index": 948,
+    "en": "isolate",
+    "ar": "عزل"
+  },
+  {
+    "index": 949,
+    "en": "issue",
+    "ar": "قضية"
+  },
+  {
+    "index": 950,
+    "en": "item",
+    "ar": "بند"
+  },
+  {
+    "index": 951,
+    "en": "ivory",
+    "ar": "عاج"
+  },
+  {
+    "index": 952,
+    "en": "jacket",
+    "ar": "سترة"
+  },
+  {
+    "index": 953,
+    "en": "jaguar",
+    "ar": "يغور"
+  },
+  {
+    "index": 954,
+    "en": "jar",
+    "ar": "جرة"
+  },
+  {
+    "index": 955,
+    "en": "jazz",
+    "ar": "جاز"
+  },
+  {
+    "index": 956,
+    "en": "jealous",
+    "ar": "غيور"
+  },
+  {
+    "index": 957,
+    "en": "jeans",
+    "ar": "جينز"
+  },
+  {
+    "index": 958,
+    "en": "jelly",
+    "ar": "هلام"
+  },
+  {
+    "index": 959,
+    "en": "jewel",
+    "ar": "جوهرة"
+  },
+  {
+    "index": 960,
+    "en": "job",
+    "ar": "وظيفة"
+  },
+  {
+    "index": 961,
+    "en": "join",
+    "ar": "انضمام"
+  },
+  {
+    "index": 962,
+    "en": "joke",
+    "ar": "نكتة"
+  },
+  {
+    "index": 963,
+    "en": "journey",
+    "ar": "رحلة"
+  },
+  {
+    "index": 964,
+    "en": "joy",
+    "ar": "فرح"
+  },
+  {
+    "index": 965,
+    "en": "judge",
+    "ar": "قاض"
+  },
+  {
+    "index": 966,
+    "en": "juice",
+    "ar": "عصير"
+  },
+  {
+    "index": 967,
+    "en": "jump",
+    "ar": "قفز"
+  },
+  {
+    "index": 968,
+    "en": "jungle",
+    "ar": "ادغال"
+  },
+  {
+    "index": 969,
+    "en": "junior",
+    "ar": "اصغر"
+  },
+  {
+    "index": 970,
+    "en": "junk",
+    "ar": "خردة"
+  },
+  {
+    "index": 971,
+    "en": "just",
+    "ar": "عادل"
+  },
+  {
+    "index": 972,
+    "en": "kangaroo",
+    "ar": "كنغر"
+  },
+  {
+    "index": 973,
+    "en": "keen",
+    "ar": "حريص"
+  },
+  {
+    "index": 974,
+    "en": "keep",
+    "ar": "احتفظ"
+  },
+  {
+    "index": 975,
+    "en": "ketchup",
+    "ar": "كاتشب"
+  },
+  {
+    "index": 976,
+    "en": "key",
+    "ar": "مفتاح"
+  },
+  {
+    "index": 977,
+    "en": "kick",
+    "ar": "ركل"
+  },
+  {
+    "index": 978,
+    "en": "kid",
+    "ar": "صغير"
+  },
+  {
+    "index": 979,
+    "en": "kidney",
+    "ar": "كلية"
+  },
+  {
+    "index": 980,
+    "en": "kind",
+    "ar": "جنس"
+  },
+  {
+    "index": 981,
+    "en": "kingdom",
+    "ar": "مملكة"
+  },
+  {
+    "index": 982,
+    "en": "kiss",
+    "ar": "قبلة"
+  },
+  {
+    "index": 983,
+    "en": "kit",
+    "ar": "عدة"
+  },
+  {
+    "index": 984,
+    "en": "kitchen",
+    "ar": "مطبخ"
+  },
+  {
+    "index": 985,
+    "en": "kite",
+    "ar": "طائرة"
+  },
+  {
+    "index": 986,
+    "en": "kitten",
+    "ar": "هريرة"
+  },
+  {
+    "index": 987,
+    "en": "kiwi",
+    "ar": "كيوي"
+  },
+  {
+    "index": 988,
+    "en": "knee",
+    "ar": "ركبة"
+  },
+  {
+    "index": 989,
+    "en": "knife",
+    "ar": "سكين"
+  },
+  {
+    "index": 990,
+    "en": "knock",
+    "ar": "طرق"
+  },
+  {
+    "index": 991,
+    "en": "know",
+    "ar": "معرفة"
+  },
+  {
+    "index": 992,
+    "en": "lab",
+    "ar": "مختبر"
+  },
+  {
+    "index": 993,
+    "en": "label",
+    "ar": "ملصق"
+  },
+  {
+    "index": 994,
+    "en": "labor",
+    "ar": "كدح"
+  },
+  {
+    "index": 995,
+    "en": "ladder",
+    "ar": "سلم"
+  },
+  {
+    "index": 996,
+    "en": "lady",
+    "ar": "سيدة"
+  },
+  {
+    "index": 997,
+    "en": "lake",
+    "ar": "بحيرة"
+  },
+  {
+    "index": 998,
+    "en": "lamp",
+    "ar": "سراج"
+  },
+  {
+    "index": 999,
+    "en": "language",
+    "ar": "لغة"
+  },
+  {
+    "index": 1000,
+    "en": "laptop",
+    "ar": "حاسوب"
+  },
+  {
+    "index": 1001,
+    "en": "large",
+    "ar": "كبير"
+  },
+  {
+    "index": 1002,
+    "en": "later",
+    "ar": "لاحقا"
+  },
+  {
+    "index": 1003,
+    "en": "latin",
+    "ar": "لاتيني"
+  },
+  {
+    "index": 1004,
+    "en": "laugh",
+    "ar": "ضحك"
+  },
+  {
+    "index": 1005,
+    "en": "laundry",
+    "ar": "غسيل"
+  },
+  {
+    "index": 1006,
+    "en": "lava",
+    "ar": "حمم"
+  },
+  {
+    "index": 1007,
+    "en": "law",
+    "ar": "قانون"
+  },
+  {
+    "index": 1008,
+    "en": "lawn",
+    "ar": "نجيل"
+  },
+  {
+    "index": 1009,
+    "en": "lawsuit",
+    "ar": "دعوى"
+  },
+  {
+    "index": 1010,
+    "en": "layer",
+    "ar": "طبقة"
+  },
+  {
+    "index": 1011,
+    "en": "lazy",
+    "ar": "كسول"
+  },
+  {
+    "index": 1012,
+    "en": "leader",
+    "ar": "قائد"
+  },
+  {
+    "index": 1013,
+    "en": "leaf",
+    "ar": "ورقة"
+  },
+  {
+    "index": 1014,
+    "en": "learn",
+    "ar": "تعلم"
+  },
+  {
+    "index": 1015,
+    "en": "leave",
+    "ar": "مغادرة"
+  },
+  {
+    "index": 1016,
+    "en": "lecture",
+    "ar": "محاضرة"
+  },
+  {
+    "index": 1017,
+    "en": "left",
+    "ar": "يسار"
+  },
+  {
+    "index": 1018,
+    "en": "leg",
+    "ar": "ساق"
+  },
+  {
+    "index": 1019,
+    "en": "legal",
+    "ar": "قانوني"
+  },
+  {
+    "index": 1020,
+    "en": "legend",
+    "ar": "اسطورة"
+  },
+  {
+    "index": 1021,
+    "en": "leisure",
+    "ar": "ترفيه"
+  },
+  {
+    "index": 1022,
+    "en": "lemon",
+    "ar": "ليمون"
+  },
+  {
+    "index": 1023,
+    "en": "lend",
+    "ar": "اقراض"
+  },
+  {
+    "index": 1024,
+    "en": "length",
+    "ar": "طول"
+  },
+  {
+    "index": 1025,
+    "en": "lens",
+    "ar": "عدسة"
+  },
+  {
+    "index": 1026,
+    "en": "leopard",
+    "ar": "خيتل"
+  },
+  {
+    "index": 1027,
+    "en": "lesson",
+    "ar": "درس"
+  },
+  {
+    "index": 1028,
+    "en": "letter",
+    "ar": "خطاب"
+  },
+  {
+    "index": 1029,
+    "en": "level",
+    "ar": "مستوى"
+  },
+  {
+    "index": 1030,
+    "en": "liar",
+    "ar": "كذاب"
+  },
+  {
+    "index": 1031,
+    "en": "liberty",
+    "ar": "حرية"
+  },
+  {
+    "index": 1032,
+    "en": "library",
+    "ar": "مكتبة"
+  },
+  {
+    "index": 1033,
+    "en": "license",
+    "ar": "رخصة"
+  },
+  {
+    "index": 1034,
+    "en": "life",
+    "ar": "حياة"
+  },
+  {
+    "index": 1035,
+    "en": "lift",
+    "ar": "اعلاء"
+  },
+  {
+    "index": 1036,
+    "en": "light",
+    "ar": "ضوء"
+  },
+  {
+    "index": 1037,
+    "en": "like",
+    "ar": "مثل"
+  },
+  {
+    "index": 1038,
+    "en": "limb",
+    "ar": "عضو"
+  },
+  {
+    "index": 1039,
+    "en": "limit",
+    "ar": "حد"
+  },
+  {
+    "index": 1040,
+    "en": "link",
+    "ar": "رابط"
+  },
+  {
+    "index": 1041,
+    "en": "lion",
+    "ar": "اسد"
+  },
+  {
+    "index": 1042,
+    "en": "liquid",
+    "ar": "سائل"
+  },
+  {
+    "index": 1043,
+    "en": "list",
+    "ar": "قائمة"
+  },
+  {
+    "index": 1044,
+    "en": "little",
+    "ar": "يسير"
+  },
+  {
+    "index": 1045,
+    "en": "live",
+    "ar": "يعيش"
+  },
+  {
+    "index": 1046,
+    "en": "lizard",
+    "ar": "سحلية"
+  },
+  {
+    "index": 1047,
+    "en": "load",
+    "ar": "تحميل"
+  },
+  {
+    "index": 1048,
+    "en": "loan",
+    "ar": "قرض"
+  },
+  {
+    "index": 1049,
+    "en": "lobster",
+    "ar": "كركند"
+  },
+  {
+    "index": 1050,
+    "en": "local",
+    "ar": "محلي"
+  },
+  {
+    "index": 1051,
+    "en": "lock",
+    "ar": "قفل"
+  },
+  {
+    "index": 1052,
+    "en": "logic",
+    "ar": "منطق"
+  },
+  {
+    "index": 1053,
+    "en": "lonely",
+    "ar": "وحيد"
+  },
+  {
+    "index": 1054,
+    "en": "long",
+    "ar": "طويل"
+  },
+  {
+    "index": 1055,
+    "en": "loop",
+    "ar": "عروة"
+  },
+  {
+    "index": 1056,
+    "en": "lottery",
+    "ar": "يانصيب"
+  },
+  {
+    "index": 1057,
+    "en": "loud",
+    "ar": "عال"
+  },
+  {
+    "index": 1058,
+    "en": "lounge",
+    "ar": "صالة"
+  },
+  {
+    "index": 1059,
+    "en": "love",
+    "ar": "حب"
+  },
+  {
+    "index": 1060,
+    "en": "loyal",
+    "ar": "وفي"
+  },
+  {
+    "index": 1061,
+    "en": "lucky",
+    "ar": "محظوظ"
+  },
+  {
+    "index": 1062,
+    "en": "luggage",
+    "ar": "امتعة"
+  },
+  {
+    "index": 1063,
+    "en": "lumber",
+    "ar": "اخشاب"
+  },
+  {
+    "index": 1064,
+    "en": "lunar",
+    "ar": "قمري"
+  },
+  {
+    "index": 1065,
+    "en": "lunch",
+    "ar": "غداء"
+  },
+  {
+    "index": 1066,
+    "en": "luxury",
+    "ar": "ترف"
+  },
+  {
+    "index": 1067,
+    "en": "lyrics",
+    "ar": "كلمات"
+  },
+  {
+    "index": 1068,
+    "en": "machine",
+    "ar": "الة"
+  },
+  {
+    "index": 1069,
+    "en": "mad",
+    "ar": "مجنون"
+  },
+  {
+    "index": 1070,
+    "en": "magic",
+    "ar": "سحر"
+  },
+  {
+    "index": 1071,
+    "en": "magnet",
+    "ar": "مغناطيس"
+  },
+  {
+    "index": 1072,
+    "en": "maid",
+    "ar": "خادمة"
+  },
+  {
+    "index": 1073,
+    "en": "mail",
+    "ar": "بريد"
+  },
+  {
+    "index": 1074,
+    "en": "main",
+    "ar": "رئيسي"
+  },
+  {
+    "index": 1075,
+    "en": "major",
+    "ar": "مهم"
+  },
+  {
+    "index": 1076,
+    "en": "make",
+    "ar": "صنع"
+  },
+  {
+    "index": 1077,
+    "en": "mammal",
+    "ar": "ثديي"
+  },
+  {
+    "index": 1078,
+    "en": "man",
+    "ar": "رجل"
+  },
+  {
+    "index": 1079,
+    "en": "manage",
+    "ar": "يدير"
+  },
+  {
+    "index": 1080,
+    "en": "mandate",
+    "ar": "تفويض"
+  },
+  {
+    "index": 1081,
+    "en": "mango",
+    "ar": "مانجو"
+  },
+  {
+    "index": 1082,
+    "en": "mansion",
+    "ar": "قصر"
+  },
+  {
+    "index": 1083,
+    "en": "manual",
+    "ar": "يدوي"
+  },
+  {
+    "index": 1084,
+    "en": "maple",
+    "ar": "قيقب"
+  },
+  {
+    "index": 1085,
+    "en": "marble",
+    "ar": "رخام"
+  },
+  {
+    "index": 1086,
+    "en": "march",
+    "ar": "مسيرة"
+  },
+  {
+    "index": 1087,
+    "en": "margin",
+    "ar": "هامش"
+  },
+  {
+    "index": 1088,
+    "en": "marine",
+    "ar": "بحري"
+  },
+  {
+    "index": 1089,
+    "en": "market",
+    "ar": "سوق"
+  },
+  {
+    "index": 1090,
+    "en": "marriage",
+    "ar": "زواج"
+  },
+  {
+    "index": 1091,
+    "en": "mask",
+    "ar": "قناع"
+  },
+  {
+    "index": 1092,
+    "en": "mass",
+    "ar": "كومة"
+  },
+  {
+    "index": 1093,
+    "en": "master",
+    "ar": "سيد"
+  },
+  {
+    "index": 1094,
+    "en": "match",
+    "ar": "مباراة"
+  },
+  {
+    "index": 1095,
+    "en": "material",
+    "ar": "مادة"
+  },
+  {
+    "index": 1096,
+    "en": "math",
+    "ar": "رياضيات"
+  },
+  {
+    "index": 1097,
+    "en": "matrix",
+    "ar": "مصفوفة"
+  },
+  {
+    "index": 1098,
+    "en": "matter",
+    "ar": "مسالة"
+  },
+  {
+    "index": 1099,
+    "en": "maximum",
+    "ar": "اقصى"
+  },
+  {
+    "index": 1100,
+    "en": "maze",
+    "ar": "متاهة"
+  },
+  {
+    "index": 1101,
+    "en": "meadow",
+    "ar": "مرج"
+  },
+  {
+    "index": 1102,
+    "en": "mean",
+    "ar": "وسطي"
+  },
+  {
+    "index": 1103,
+    "en": "measure",
+    "ar": "قياس"
+  },
+  {
+    "index": 1104,
+    "en": "meat",
+    "ar": "لحم"
+  },
+  {
+    "index": 1105,
+    "en": "mechanic",
+    "ar": "ميكانيكي"
+  },
+  {
+    "index": 1106,
+    "en": "medal",
+    "ar": "وسام"
+  },
+  {
+    "index": 1107,
+    "en": "media",
+    "ar": "اعلام"
+  },
+  {
+    "index": 1108,
+    "en": "melody",
+    "ar": "لحن"
+  },
+  {
+    "index": 1109,
+    "en": "melt",
+    "ar": "ذوبان"
+  },
+  {
+    "index": 1110,
+    "en": "member",
+    "ar": "منتسب"
+  },
+  {
+    "index": 1111,
+    "en": "memory",
+    "ar": "ذاكرة"
+  },
+  {
+    "index": 1112,
+    "en": "mention",
+    "ar": "ذكر"
+  },
+  {
+    "index": 1113,
+    "en": "menu",
+    "ar": "لائحة"
+  },
+  {
+    "index": 1114,
+    "en": "mercy",
+    "ar": "رحمة"
+  },
+  {
+    "index": 1115,
+    "en": "merge",
+    "ar": "يدمج"
+  },
+  {
+    "index": 1116,
+    "en": "merit",
+    "ar": "جدارة"
+  },
+  {
+    "index": 1117,
+    "en": "merry",
+    "ar": "مرح"
+  },
+  {
+    "index": 1118,
+    "en": "mesh",
+    "ar": "تشابك"
+  },
+  {
+    "index": 1119,
+    "en": "message",
+    "ar": "رسالة"
+  },
+  {
+    "index": 1120,
+    "en": "metal",
+    "ar": "معدن"
+  },
+  {
+    "index": 1121,
+    "en": "method",
+    "ar": "طريقة"
+  },
+  {
+    "index": 1122,
+    "en": "middle",
+    "ar": "وسط"
+  },
+  {
+    "index": 1123,
+    "en": "midnight",
+    "ar": "منتصف"
+  },
+  {
+    "index": 1124,
+    "en": "milk",
+    "ar": "حليب"
+  },
+  {
+    "index": 1125,
+    "en": "million",
+    "ar": "مليون"
+  },
+  {
+    "index": 1126,
+    "en": "mimic",
+    "ar": "محاكاة"
+  },
+  {
+    "index": 1127,
+    "en": "mind",
+    "ar": "عقل"
+  },
+  {
+    "index": 1128,
+    "en": "minimum",
+    "ar": "ادنى"
+  },
+  {
+    "index": 1129,
+    "en": "minor",
+    "ar": "ثانوي"
+  },
+  {
+    "index": 1130,
+    "en": "minute",
+    "ar": "دقيقة"
+  },
+  {
+    "index": 1131,
+    "en": "miracle",
+    "ar": "معجزة"
+  },
+  {
+    "index": 1132,
+    "en": "mirror",
+    "ar": "مراة"
+  },
+  {
+    "index": 1133,
+    "en": "misery",
+    "ar": "بؤس"
+  },
+  {
+    "index": 1134,
+    "en": "miss",
+    "ar": "فقد"
+  },
+  {
+    "index": 1135,
+    "en": "mistake",
+    "ar": "غلطة"
+  },
+  {
+    "index": 1136,
+    "en": "mix",
+    "ar": "مزج"
+  },
+  {
+    "index": 1137,
+    "en": "mixed",
+    "ar": "مختلط"
+  },
+  {
+    "index": 1138,
+    "en": "mixture",
+    "ar": "خليط"
+  },
+  {
+    "index": 1139,
+    "en": "mobile",
+    "ar": "متنقل"
+  },
+  {
+    "index": 1140,
+    "en": "model",
+    "ar": "نموذج"
+  },
+  {
+    "index": 1141,
+    "en": "modify",
+    "ar": "تعديل"
+  },
+  {
+    "index": 1142,
+    "en": "mom",
+    "ar": "ماما"
+  },
+  {
+    "index": 1143,
+    "en": "moment",
+    "ar": "لحظة"
+  },
+  {
+    "index": 1144,
+    "en": "monitor",
+    "ar": "عارضة"
+  },
+  {
+    "index": 1145,
+    "en": "monkey",
+    "ar": "قرد"
+  },
+  {
+    "index": 1146,
+    "en": "monster",
+    "ar": "وحش"
+  },
+  {
+    "index": 1147,
+    "en": "month",
+    "ar": "شهر"
+  },
+  {
+    "index": 1148,
+    "en": "moon",
+    "ar": "قمر"
+  },
+  {
+    "index": 1149,
+    "en": "moral",
+    "ar": "اخلاقي"
+  },
+  {
+    "index": 1150,
+    "en": "more",
+    "ar": "اكثر"
+  },
+  {
+    "index": 1151,
+    "en": "morning",
+    "ar": "صباح"
+  },
+  {
+    "index": 1152,
+    "en": "mosquito",
+    "ar": "بعوضة"
+  },
+  {
+    "index": 1153,
+    "en": "mother",
+    "ar": "ام"
+  },
+  {
+    "index": 1154,
+    "en": "motion",
+    "ar": "حركة"
+  },
+  {
+    "index": 1155,
+    "en": "motor",
+    "ar": "محركة"
+  },
+  {
+    "index": 1156,
+    "en": "mountain",
+    "ar": "جبل"
+  },
+  {
+    "index": 1157,
+    "en": "mouse",
+    "ar": "فار"
+  },
+  {
+    "index": 1158,
+    "en": "move",
+    "ar": "تحرك"
+  },
+  {
+    "index": 1159,
+    "en": "movie",
+    "ar": "شريط"
+  },
+  {
+    "index": 1160,
+    "en": "much",
+    "ar": "كثير"
+  },
+  {
+    "index": 1161,
+    "en": "muffin",
+    "ar": "مافن"
+  },
+  {
+    "index": 1162,
+    "en": "mule",
+    "ar": "بغل"
+  },
+  {
+    "index": 1163,
+    "en": "multiply",
+    "ar": "ضاعف"
+  },
+  {
+    "index": 1164,
+    "en": "muscle",
+    "ar": "عضلة"
+  },
+  {
+    "index": 1165,
+    "en": "museum",
+    "ar": "متحف"
+  },
+  {
+    "index": 1166,
+    "en": "mushroom",
+    "ar": "فطر"
+  },
+  {
+    "index": 1167,
+    "en": "music",
+    "ar": "موسيقى"
+  },
+  {
+    "index": 1168,
+    "en": "must",
+    "ar": "يجب"
+  },
+  {
+    "index": 1169,
+    "en": "mutual",
+    "ar": "متبادل"
+  },
+  {
+    "index": 1170,
+    "en": "myself",
+    "ar": "نفسي"
+  },
+  {
+    "index": 1171,
+    "en": "mystery",
+    "ar": "لغز"
+  },
+  {
+    "index": 1172,
+    "en": "myth",
+    "ar": "خرافة"
+  },
+  {
+    "index": 1173,
+    "en": "naive",
+    "ar": "ساذج"
+  },
+  {
+    "index": 1174,
+    "en": "name",
+    "ar": "اسم"
+  },
+  {
+    "index": 1175,
+    "en": "napkin",
+    "ar": "منديل"
+  },
+  {
+    "index": 1176,
+    "en": "narrow",
+    "ar": "ضيق"
+  },
+  {
+    "index": 1177,
+    "en": "nasty",
+    "ar": "بغيض"
+  },
+  {
+    "index": 1178,
+    "en": "nation",
+    "ar": "امة"
+  },
+  {
+    "index": 1179,
+    "en": "nature",
+    "ar": "طبيعة"
+  },
+  {
+    "index": 1180,
+    "en": "near",
+    "ar": "مجاور"
+  },
+  {
+    "index": 1181,
+    "en": "neck",
+    "ar": "عنق"
+  },
+  {
+    "index": 1182,
+    "en": "need",
+    "ar": "حاجة"
+  },
+  {
+    "index": 1183,
+    "en": "negative",
+    "ar": "سلبي"
+  },
+  {
+    "index": 1184,
+    "en": "neglect",
+    "ar": "اهمال"
+  },
+  {
+    "index": 1185,
+    "en": "neither",
+    "ar": "كلا"
+  },
+  {
+    "index": 1186,
+    "en": "nephew",
+    "ar": "ابن"
+  },
+  {
+    "index": 1187,
+    "en": "nerve",
+    "ar": "عصب"
+  },
+  {
+    "index": 1188,
+    "en": "nest",
+    "ar": "عش"
+  },
+  {
+    "index": 1189,
+    "en": "net",
+    "ar": "صنارة"
+  },
+  {
+    "index": 1190,
+    "en": "network",
+    "ar": "منظومة"
+  },
+  {
+    "index": 1191,
+    "en": "neutral",
+    "ar": "محايد"
+  },
+  {
+    "index": 1192,
+    "en": "never",
+    "ar": "ابدا"
+  },
+  {
+    "index": 1193,
+    "en": "news",
+    "ar": "اخبار"
+  },
+  {
+    "index": 1194,
+    "en": "next",
+    "ar": "تال"
+  },
+  {
+    "index": 1195,
+    "en": "nice",
+    "ar": "لطيف"
+  },
+  {
+    "index": 1196,
+    "en": "night",
+    "ar": "ليل"
+  },
+  {
+    "index": 1197,
+    "en": "noble",
+    "ar": "نبيل"
+  },
+  {
+    "index": 1198,
+    "en": "noise",
+    "ar": "ضجيج"
+  },
+  {
+    "index": 1199,
+    "en": "nominee",
+    "ar": "مسمى"
+  },
+  {
+    "index": 1200,
+    "en": "noodle",
+    "ar": "معكرونة"
+  },
+  {
+    "index": 1201,
+    "en": "normal",
+    "ar": "طبيعي"
+  },
+  {
+    "index": 1202,
+    "en": "north",
+    "ar": "شمال"
+  },
+  {
+    "index": 1203,
+    "en": "nose",
+    "ar": "انف"
+  },
+  {
+    "index": 1204,
+    "en": "notable",
+    "ar": "بارز"
+  },
+  {
+    "index": 1205,
+    "en": "note",
+    "ar": "ملاحظة"
+  },
+  {
+    "index": 1206,
+    "en": "nothing",
+    "ar": "لاشيء"
+  },
+  {
+    "index": 1207,
+    "en": "notice",
+    "ar": "اشعار"
+  },
+  {
+    "index": 1208,
+    "en": "novel",
+    "ar": "رواية"
+  },
+  {
+    "index": 1209,
+    "en": "now",
+    "ar": "الان"
+  },
+  {
+    "index": 1210,
+    "en": "nuclear",
+    "ar": "نووي"
+  },
+  {
+    "index": 1211,
+    "en": "number",
+    "ar": "عدد"
+  },
+  {
+    "index": 1212,
+    "en": "nurse",
+    "ar": "ممرضة"
+  },
+  {
+    "index": 1213,
+    "en": "nut",
+    "ar": "جوزة"
+  },
+  {
+    "index": 1214,
+    "en": "oak",
+    "ar": "بلوط"
+  },
+  {
+    "index": 1215,
+    "en": "obey",
+    "ar": "اطاع"
+  },
+  {
+    "index": 1216,
+    "en": "object",
+    "ar": "كائن"
+  },
+  {
+    "index": 1217,
+    "en": "oblige",
+    "ar": "يلزم"
+  },
+  {
+    "index": 1218,
+    "en": "obscure",
+    "ar": "مبهم"
+  },
+  {
+    "index": 1219,
+    "en": "observe",
+    "ar": "يراقب"
+  },
+  {
+    "index": 1220,
+    "en": "obtain",
+    "ar": "حصل"
+  },
+  {
+    "index": 1221,
+    "en": "obvious",
+    "ar": "واضح"
+  },
+  {
+    "index": 1222,
+    "en": "occur",
+    "ar": "حدث"
+  },
+  {
+    "index": 1223,
+    "en": "ocean",
+    "ar": "محيط"
+  },
+  {
+    "index": 1224,
+    "en": "october",
+    "ar": "اكتوبر"
+  },
+  {
+    "index": 1225,
+    "en": "odor",
+    "ar": "رائحة"
+  },
+  {
+    "index": 1226,
+    "en": "off",
+    "ar": "مطفا"
+  },
+  {
+    "index": 1227,
+    "en": "offer",
+    "ar": "اقتراح"
+  },
+  {
+    "index": 1228,
+    "en": "office",
+    "ar": "ادارة"
+  },
+  {
+    "index": 1229,
+    "en": "often",
+    "ar": "غالبا"
+  },
+  {
+    "index": 1230,
+    "en": "oil",
+    "ar": "زيت"
+  },
+  {
+    "index": 1231,
+    "en": "okay",
+    "ar": "حسنا"
+  },
+  {
+    "index": 1232,
+    "en": "old",
+    "ar": "قديم"
+  },
+  {
+    "index": 1233,
+    "en": "olive",
+    "ar": "زيتون"
+  },
+  {
+    "index": 1234,
+    "en": "olympic",
+    "ar": "اولمبي"
+  },
+  {
+    "index": 1235,
+    "en": "omit",
+    "ar": "حذف"
+  },
+  {
+    "index": 1236,
+    "en": "once",
+    "ar": "مرة"
+  },
+  {
+    "index": 1237,
+    "en": "one",
+    "ar": "واحد"
+  },
+  {
+    "index": 1238,
+    "en": "onion",
+    "ar": "بصل"
+  },
+  {
+    "index": 1239,
+    "en": "online",
+    "ar": "متصل"
+  },
+  {
+    "index": 1240,
+    "en": "only",
+    "ar": "فقط"
+  },
+  {
+    "index": 1241,
+    "en": "open",
+    "ar": "يفتح"
+  },
+  {
+    "index": 1242,
+    "en": "opera",
+    "ar": "اوبرا"
+  },
+  {
+    "index": 1243,
+    "en": "opinion",
+    "ar": "راي"
+  },
+  {
+    "index": 1244,
+    "en": "oppose",
+    "ar": "ناهض"
+  },
+  {
+    "index": 1245,
+    "en": "option",
+    "ar": "خيار"
+  },
+  {
+    "index": 1246,
+    "en": "orange",
+    "ar": "برتقال"
+  },
+  {
+    "index": 1247,
+    "en": "orbit",
+    "ar": "مدار"
+  },
+  {
+    "index": 1248,
+    "en": "orchard",
+    "ar": "بستان"
+  },
+  {
+    "index": 1249,
+    "en": "order",
+    "ar": "امر"
+  },
+  {
+    "index": 1250,
+    "en": "ordinary",
+    "ar": "عادي"
+  },
+  {
+    "index": 1251,
+    "en": "organ",
+    "ar": "جارحة"
+  },
+  {
+    "index": 1252,
+    "en": "orient",
+    "ar": "مشرق"
+  },
+  {
+    "index": 1253,
+    "en": "original",
+    "ar": "اصلي"
+  },
+  {
+    "index": 1254,
+    "en": "orphan",
+    "ar": "يتيم"
+  },
+  {
+    "index": 1255,
+    "en": "ostrich",
+    "ar": "نعامة"
+  },
+  {
+    "index": 1256,
+    "en": "other",
+    "ar": "غير"
+  },
+  {
+    "index": 1257,
+    "en": "outdoor",
+    "ar": "خلوي"
+  },
+  {
+    "index": 1258,
+    "en": "outer",
+    "ar": "خارجي"
+  },
+  {
+    "index": 1259,
+    "en": "output",
+    "ar": "ناتج"
+  },
+  {
+    "index": 1260,
+    "en": "outside",
+    "ar": "خارج"
+  },
+  {
+    "index": 1261,
+    "en": "oval",
+    "ar": "بيضاوي"
+  },
+  {
+    "index": 1262,
+    "en": "oven",
+    "ar": "فرن"
+  },
+  {
+    "index": 1263,
+    "en": "over",
+    "ar": "فوق"
+  },
+  {
+    "index": 1264,
+    "en": "own",
+    "ar": "ملك"
+  },
+  {
+    "index": 1265,
+    "en": "owner",
+    "ar": "مالك"
+  },
+  {
+    "index": 1266,
+    "en": "oxygen",
+    "ar": "اكسجين"
+  },
+  {
+    "index": 1267,
+    "en": "oyster",
+    "ar": "محار"
+  },
+  {
+    "index": 1268,
+    "en": "ozone",
+    "ar": "اوزون"
+  },
+  {
+    "index": 1269,
+    "en": "pact",
+    "ar": "ميثاق"
+  },
+  {
+    "index": 1270,
+    "en": "paddle",
+    "ar": "مجداف"
+  },
+  {
+    "index": 1271,
+    "en": "page",
+    "ar": "صفحة"
+  },
+  {
+    "index": 1272,
+    "en": "pair",
+    "ar": "زوجان"
+  },
+  {
+    "index": 1273,
+    "en": "palace",
+    "ar": "بلاط"
+  },
+  {
+    "index": 1274,
+    "en": "palm",
+    "ar": "نخل"
+  },
+  {
+    "index": 1275,
+    "en": "panda",
+    "ar": "باندا"
+  },
+  {
+    "index": 1276,
+    "en": "panel",
+    "ar": "لوحة"
+  },
+  {
+    "index": 1277,
+    "en": "panic",
+    "ar": "هلع"
+  },
+  {
+    "index": 1278,
+    "en": "panther",
+    "ar": "فهد"
+  },
+  {
+    "index": 1279,
+    "en": "paper",
+    "ar": "ورق"
+  },
+  {
+    "index": 1280,
+    "en": "parade",
+    "ar": "استعراض"
+  },
+  {
+    "index": 1281,
+    "en": "parent",
+    "ar": "والد"
+  },
+  {
+    "index": 1282,
+    "en": "park",
+    "ar": "منتزه"
+  },
+  {
+    "index": 1283,
+    "en": "parrot",
+    "ar": "ببغاء"
+  },
+  {
+    "index": 1284,
+    "en": "party",
+    "ar": "سهرة"
+  },
+  {
+    "index": 1285,
+    "en": "pass",
+    "ar": "عبور"
+  },
+  {
+    "index": 1286,
+    "en": "patch",
+    "ar": "رقعة"
+  },
+  {
+    "index": 1287,
+    "en": "path",
+    "ar": "درب"
+  },
+  {
+    "index": 1288,
+    "en": "patient",
+    "ar": "مصاب"
+  },
+  {
+    "index": 1289,
+    "en": "patrol",
+    "ar": "دورية"
+  },
+  {
+    "index": 1290,
+    "en": "pattern",
+    "ar": "نمط"
+  },
+  {
+    "index": 1291,
+    "en": "pause",
+    "ar": "توقف"
+  },
+  {
+    "index": 1292,
+    "en": "pave",
+    "ar": "رصف"
+  },
+  {
+    "index": 1293,
+    "en": "payment",
+    "ar": "سداد"
+  },
+  {
+    "index": 1294,
+    "en": "peace",
+    "ar": "سلام"
+  },
+  {
+    "index": 1295,
+    "en": "peanut",
+    "ar": "فول سوداني"
+  },
+  {
+    "index": 1296,
+    "en": "pear",
+    "ar": "كمثرى"
+  },
+  {
+    "index": 1297,
+    "en": "peasant",
+    "ar": "فلاح"
+  },
+  {
+    "index": 1298,
+    "en": "pelican",
+    "ar": "بجع"
+  },
+  {
+    "index": 1299,
+    "en": "pen",
+    "ar": "قلم"
+  },
+  {
+    "index": 1300,
+    "en": "penalty",
+    "ar": "عقوبة"
+  },
+  {
+    "index": 1301,
+    "en": "pencil",
+    "ar": "رصاص"
+  },
+  {
+    "index": 1302,
+    "en": "people",
+    "ar": "ناس"
+  },
+  {
+    "index": 1303,
+    "en": "pepper",
+    "ar": "فلفل"
+  },
+  {
+    "index": 1304,
+    "en": "perfect",
+    "ar": "مثالي"
+  },
+  {
+    "index": 1305,
+    "en": "permit",
+    "ar": "تصريح"
+  },
+  {
+    "index": 1306,
+    "en": "person",
+    "ar": "شخص"
+  },
+  {
+    "index": 1307,
+    "en": "pet",
+    "ar": "دلوع"
+  },
+  {
+    "index": 1308,
+    "en": "phone",
+    "ar": "هاتف"
+  },
+  {
+    "index": 1309,
+    "en": "photo",
+    "ar": "فوتوغراف"
+  },
+  {
+    "index": 1310,
+    "en": "phrase",
+    "ar": "عبارة"
+  },
+  {
+    "index": 1311,
+    "en": "physical",
+    "ar": "بدني"
+  },
+  {
+    "index": 1312,
+    "en": "piano",
+    "ar": "بيانو"
+  },
+  {
+    "index": 1313,
+    "en": "picnic",
+    "ar": "نزهة"
+  },
+  {
+    "index": 1314,
+    "en": "picture",
+    "ar": "خيال"
+  },
+  {
+    "index": 1315,
+    "en": "piece",
+    "ar": "قطعة"
+  },
+  {
+    "index": 1316,
+    "en": "pig",
+    "ar": "خنزير"
+  },
+  {
+    "index": 1317,
+    "en": "pigeon",
+    "ar": "حمام"
+  },
+  {
+    "index": 1318,
+    "en": "pill",
+    "ar": "كبسولة"
+  },
+  {
+    "index": 1319,
+    "en": "pilot",
+    "ar": "طيار"
+  },
+  {
+    "index": 1320,
+    "en": "pink",
+    "ar": "وردي"
+  },
+  {
+    "index": 1321,
+    "en": "pioneer",
+    "ar": "رائد"
+  },
+  {
+    "index": 1322,
+    "en": "pipe",
+    "ar": "انبوب"
+  },
+  {
+    "index": 1323,
+    "en": "pistol",
+    "ar": "مسدس"
+  },
+  {
+    "index": 1324,
+    "en": "pitch",
+    "ar": "ميدان"
+  },
+  {
+    "index": 1325,
+    "en": "pizza",
+    "ar": "بيتزا"
+  },
+  {
+    "index": 1326,
+    "en": "place",
+    "ar": "مكان"
+  },
+  {
+    "index": 1327,
+    "en": "planet",
+    "ar": "كوكب"
+  },
+  {
+    "index": 1328,
+    "en": "plastic",
+    "ar": "بلاستيك"
+  },
+  {
+    "index": 1329,
+    "en": "plate",
+    "ar": "صحن"
+  },
+  {
+    "index": 1330,
+    "en": "play",
+    "ar": "لعب"
+  },
+  {
+    "index": 1331,
+    "en": "please",
+    "ar": "رجاء"
+  },
+  {
+    "index": 1332,
+    "en": "pledge",
+    "ar": "تعهد"
+  },
+  {
+    "index": 1333,
+    "en": "pluck",
+    "ar": "نتف"
+  },
+  {
+    "index": 1334,
+    "en": "plug",
+    "ar": "قابس"
+  },
+  {
+    "index": 1335,
+    "en": "plunge",
+    "ar": "غوص"
+  },
+  {
+    "index": 1336,
+    "en": "poem",
+    "ar": "قصيدة"
+  },
+  {
+    "index": 1337,
+    "en": "poet",
+    "ar": "شاعر"
+  },
+  {
+    "index": 1338,
+    "en": "point",
+    "ar": "نقطة"
+  },
+  {
+    "index": 1339,
+    "en": "polar",
+    "ar": "قطبي"
+  },
+  {
+    "index": 1340,
+    "en": "pole",
+    "ar": "سارية"
+  },
+  {
+    "index": 1341,
+    "en": "police",
+    "ar": "شرطة"
+  },
+  {
+    "index": 1342,
+    "en": "pond",
+    "ar": "بركة"
+  },
+  {
+    "index": 1343,
+    "en": "pony",
+    "ar": "مهر"
+  },
+  {
+    "index": 1344,
+    "en": "pool",
+    "ar": "مسبح"
+  },
+  {
+    "index": 1345,
+    "en": "popular",
+    "ar": "رائج"
+  },
+  {
+    "index": 1346,
+    "en": "portion",
+    "ar": "نصيب"
+  },
+  {
+    "index": 1347,
+    "en": "position",
+    "ar": "موضع"
+  },
+  {
+    "index": 1348,
+    "en": "possible",
+    "ar": "ممكن"
+  },
+  {
+    "index": 1349,
+    "en": "post",
+    "ar": "منشور"
+  },
+  {
+    "index": 1350,
+    "en": "potato",
+    "ar": "بطاطا"
+  },
+  {
+    "index": 1351,
+    "en": "pottery",
+    "ar": "فخار"
+  },
+  {
+    "index": 1352,
+    "en": "poverty",
+    "ar": "فقر"
+  },
+  {
+    "index": 1353,
+    "en": "powder",
+    "ar": "مسحوق"
+  },
+  {
+    "index": 1354,
+    "en": "power",
+    "ar": "نفوذ"
+  },
+  {
+    "index": 1355,
+    "en": "practice",
+    "ar": "ممارسة"
+  },
+  {
+    "index": 1356,
+    "en": "praise",
+    "ar": "مدح"
+  },
+  {
+    "index": 1357,
+    "en": "predict",
+    "ar": "تنبا"
+  },
+  {
+    "index": 1358,
+    "en": "prefer",
+    "ar": "فضل"
+  },
+  {
+    "index": 1359,
+    "en": "prepare",
+    "ar": "يعد"
+  },
+  {
+    "index": 1360,
+    "en": "present",
+    "ar": "حاضر"
+  },
+  {
+    "index": 1361,
+    "en": "pretty",
+    "ar": "جميل"
+  },
+  {
+    "index": 1362,
+    "en": "prevent",
+    "ar": "منع"
+  },
+  {
+    "index": 1363,
+    "en": "price",
+    "ar": "سعر"
+  },
+  {
+    "index": 1364,
+    "en": "pride",
+    "ar": "فخر"
+  },
+  {
+    "index": 1365,
+    "en": "primary",
+    "ar": "اولي"
+  },
+  {
+    "index": 1366,
+    "en": "print",
+    "ar": "طبع"
+  },
+  {
+    "index": 1367,
+    "en": "priority",
+    "ar": "اولوية"
+  },
+  {
+    "index": 1368,
+    "en": "prison",
+    "ar": "سجن"
+  },
+  {
+    "index": 1369,
+    "en": "private",
+    "ar": "خاص"
+  },
+  {
+    "index": 1370,
+    "en": "prize",
+    "ar": "جائزة"
+  },
+  {
+    "index": 1371,
+    "en": "problem",
+    "ar": "مشكلة"
+  },
+  {
+    "index": 1372,
+    "en": "process",
+    "ar": "عملية"
+  },
+  {
+    "index": 1373,
+    "en": "produce",
+    "ar": "انتج"
+  },
+  {
+    "index": 1374,
+    "en": "profit",
+    "ar": "ربح"
+  },
+  {
+    "index": 1375,
+    "en": "program",
+    "ar": "برنامج"
+  },
+  {
+    "index": 1376,
+    "en": "project",
+    "ar": "مشروع"
+  },
+  {
+    "index": 1377,
+    "en": "promote",
+    "ar": "يعزز"
+  },
+  {
+    "index": 1378,
+    "en": "proof",
+    "ar": "برهان"
+  },
+  {
+    "index": 1379,
+    "en": "property",
+    "ar": "ملكية"
+  },
+  {
+    "index": 1380,
+    "en": "prosper",
+    "ar": "ازدهر"
+  },
+  {
+    "index": 1381,
+    "en": "protect",
+    "ar": "يحمي"
+  },
+  {
+    "index": 1382,
+    "en": "proud",
+    "ar": "فخور"
+  },
+  {
+    "index": 1383,
+    "en": "provide",
+    "ar": "وفر"
+  },
+  {
+    "index": 1384,
+    "en": "public",
+    "ar": "جماهيري"
+  },
+  {
+    "index": 1385,
+    "en": "pudding",
+    "ar": "مهلبية"
+  },
+  {
+    "index": 1386,
+    "en": "pull",
+    "ar": "سحب"
+  },
+  {
+    "index": 1387,
+    "en": "pulp",
+    "ar": "لباب"
+  },
+  {
+    "index": 1388,
+    "en": "pulse",
+    "ar": "نبض"
+  },
+  {
+    "index": 1389,
+    "en": "pumpkin",
+    "ar": "يقطين"
+  },
+  {
+    "index": 1390,
+    "en": "punch",
+    "ar": "لكمة"
+  },
+  {
+    "index": 1391,
+    "en": "pupil",
+    "ar": "تلميذ"
+  },
+  {
+    "index": 1392,
+    "en": "puppy",
+    "ar": "جرو"
+  },
+  {
+    "index": 1393,
+    "en": "purchase",
+    "ar": "شراء"
+  },
+  {
+    "index": 1394,
+    "en": "purity",
+    "ar": "نقاء"
+  },
+  {
+    "index": 1395,
+    "en": "purpose",
+    "ar": "غرض"
+  },
+  {
+    "index": 1396,
+    "en": "purse",
+    "ar": "محفظة"
+  },
+  {
+    "index": 1397,
+    "en": "push",
+    "ar": "دفع"
+  },
+  {
+    "index": 1398,
+    "en": "put",
+    "ar": "يضع"
+  },
+  {
+    "index": 1399,
+    "en": "puzzle",
+    "ar": "احجية"
+  },
+  {
+    "index": 1400,
+    "en": "pyramid",
+    "ar": "هرم"
+  },
+  {
+    "index": 1401,
+    "en": "quality",
+    "ar": "جودة"
+  },
+  {
+    "index": 1402,
+    "en": "quantum",
+    "ar": "كم"
+  },
+  {
+    "index": 1403,
+    "en": "quarter",
+    "ar": "ربع"
+  },
+  {
+    "index": 1404,
+    "en": "question",
+    "ar": "سؤال"
+  },
+  {
+    "index": 1405,
+    "en": "quick",
+    "ar": "عاجل"
+  },
+  {
+    "index": 1406,
+    "en": "quit",
+    "ar": "ترك"
+  },
+  {
+    "index": 1407,
+    "en": "quiz",
+    "ar": "استفتاء"
+  },
+  {
+    "index": 1408,
+    "en": "quote",
+    "ar": "اقتباس"
+  },
+  {
+    "index": 1409,
+    "en": "rabbit",
+    "ar": "ارنب"
+  },
+  {
+    "index": 1410,
+    "en": "raccoon",
+    "ar": "راكون"
+  },
+  {
+    "index": 1411,
+    "en": "race",
+    "ar": "سباق"
+  },
+  {
+    "index": 1412,
+    "en": "rack",
+    "ar": "رف"
+  },
+  {
+    "index": 1413,
+    "en": "radar",
+    "ar": "رادار"
+  },
+  {
+    "index": 1414,
+    "en": "radio",
+    "ar": "مذياع"
+  },
+  {
+    "index": 1415,
+    "en": "rail",
+    "ar": "سكة"
+  },
+  {
+    "index": 1416,
+    "en": "rain",
+    "ar": "مطر"
+  },
+  {
+    "index": 1417,
+    "en": "raise",
+    "ar": "رفع"
+  },
+  {
+    "index": 1418,
+    "en": "rally",
+    "ar": "تجمع"
+  },
+  {
+    "index": 1419,
+    "en": "ramp",
+    "ar": "منحدر"
+  },
+  {
+    "index": 1420,
+    "en": "ranch",
+    "ar": "عزبة"
+  },
+  {
+    "index": 1421,
+    "en": "random",
+    "ar": "عشوائي"
+  },
+  {
+    "index": 1422,
+    "en": "range",
+    "ar": "مدى"
+  },
+  {
+    "index": 1423,
+    "en": "rapid",
+    "ar": "متسارع"
+  },
+  {
+    "index": 1424,
+    "en": "rare",
+    "ar": "نادر"
+  },
+  {
+    "index": 1425,
+    "en": "rate",
+    "ar": "معدل"
+  },
+  {
+    "index": 1426,
+    "en": "rather",
+    "ar": "بل"
+  },
+  {
+    "index": 1427,
+    "en": "raven",
+    "ar": "غراب"
+  },
+  {
+    "index": 1428,
+    "en": "raw",
+    "ar": "خام"
+  },
+  {
+    "index": 1429,
+    "en": "razor",
+    "ar": "موس"
+  },
+  {
+    "index": 1430,
+    "en": "ready",
+    "ar": "جاهز"
+  },
+  {
+    "index": 1431,
+    "en": "real",
+    "ar": "حقيقي"
+  },
+  {
+    "index": 1432,
+    "en": "reason",
+    "ar": "مبرر"
+  },
+  {
+    "index": 1433,
+    "en": "rebel",
+    "ar": "متمرد"
+  },
+  {
+    "index": 1434,
+    "en": "rebuild",
+    "ar": "يعيد بناء"
+  },
+  {
+    "index": 1435,
+    "en": "recall",
+    "ar": "استدعاء"
+  },
+  {
+    "index": 1436,
+    "en": "receive",
+    "ar": "استلام"
+  },
+  {
+    "index": 1437,
+    "en": "recipe",
+    "ar": "وصفة"
+  },
+  {
+    "index": 1438,
+    "en": "record",
+    "ar": "يسجل"
+  },
+  {
+    "index": 1439,
+    "en": "recycle",
+    "ar": "تدوير"
+  },
+  {
+    "index": 1440,
+    "en": "reduce",
+    "ar": "تقليل"
+  },
+  {
+    "index": 1441,
+    "en": "reflect",
+    "ar": "عكس"
+  },
+  {
+    "index": 1442,
+    "en": "reform",
+    "ar": "اصلاح"
+  },
+  {
+    "index": 1443,
+    "en": "refuse",
+    "ar": "رفض"
+  },
+  {
+    "index": 1444,
+    "en": "region",
+    "ar": "اقليم"
+  },
+  {
+    "index": 1445,
+    "en": "regret",
+    "ar": "ندم"
+  },
+  {
+    "index": 1446,
+    "en": "regular",
+    "ar": "منتظم"
+  },
+  {
+    "index": 1447,
+    "en": "reject",
+    "ar": "صد"
+  },
+  {
+    "index": 1448,
+    "en": "relax",
+    "ar": "استرخاء"
+  },
+  {
+    "index": 1449,
+    "en": "release",
+    "ar": "اطلاق"
+  },
+  {
+    "index": 1450,
+    "en": "relief",
+    "ar": "ارتياح"
+  },
+  {
+    "index": 1451,
+    "en": "rely",
+    "ar": "اعتماد"
+  },
+  {
+    "index": 1452,
+    "en": "remain",
+    "ar": "بقاء"
+  },
+  {
+    "index": 1453,
+    "en": "remember",
+    "ar": "تذكر"
+  },
+  {
+    "index": 1454,
+    "en": "remind",
+    "ar": "تذكير"
+  },
+  {
+    "index": 1455,
+    "en": "remove",
+    "ar": "ازالة"
+  },
+  {
+    "index": 1456,
+    "en": "render",
+    "ar": "تقديم"
+  },
+  {
+    "index": 1457,
+    "en": "renew",
+    "ar": "تجديد"
+  },
+  {
+    "index": 1458,
+    "en": "rent",
+    "ar": "ايجار"
+  },
+  {
+    "index": 1459,
+    "en": "reopen",
+    "ar": "اعادة فتح"
+  },
+  {
+    "index": 1460,
+    "en": "repair",
+    "ar": "ترميم"
+  },
+  {
+    "index": 1461,
+    "en": "repeat",
+    "ar": "تكرار"
+  },
+  {
+    "index": 1462,
+    "en": "replace",
+    "ar": "استبدال"
+  },
+  {
+    "index": 1463,
+    "en": "report",
+    "ar": "تقرير"
+  },
+  {
+    "index": 1464,
+    "en": "require",
+    "ar": "يتطلب"
+  },
+  {
+    "index": 1465,
+    "en": "rescue",
+    "ar": "انقاذ"
+  },
+  {
+    "index": 1466,
+    "en": "resemble",
+    "ar": "شبه"
+  },
+  {
+    "index": 1467,
+    "en": "resist",
+    "ar": "مقاومة"
+  },
+  {
+    "index": 1468,
+    "en": "resource",
+    "ar": "مورد"
+  },
+  {
+    "index": 1469,
+    "en": "response",
+    "ar": "استجابة"
+  },
+  {
+    "index": 1470,
+    "en": "result",
+    "ar": "نتيجة"
+  },
+  {
+    "index": 1471,
+    "en": "retire",
+    "ar": "تقاعد"
+  },
+  {
+    "index": 1472,
+    "en": "retreat",
+    "ar": "انسحاب"
+  },
+  {
+    "index": 1473,
+    "en": "return",
+    "ar": "عودة"
+  },
+  {
+    "index": 1474,
+    "en": "reunion",
+    "ar": "لقاء"
+  },
+  {
+    "index": 1475,
+    "en": "reveal",
+    "ar": "افشاء"
+  },
+  {
+    "index": 1476,
+    "en": "review",
+    "ar": "مراجعة"
+  },
+  {
+    "index": 1477,
+    "en": "reward",
+    "ar": "مكافاة"
+  },
+  {
+    "index": 1478,
+    "en": "rhythm",
+    "ar": "ايقاع"
+  },
+  {
+    "index": 1479,
+    "en": "rib",
+    "ar": "ضلع"
+  },
+  {
+    "index": 1480,
+    "en": "ribbon",
+    "ar": "وشاح"
+  },
+  {
+    "index": 1481,
+    "en": "rice",
+    "ar": "ارز"
+  },
+  {
+    "index": 1482,
+    "en": "rich",
+    "ar": "غني"
+  },
+  {
+    "index": 1483,
+    "en": "ride",
+    "ar": "ركوب"
+  },
+  {
+    "index": 1484,
+    "en": "ridge",
+    "ar": "نتوء"
+  },
+  {
+    "index": 1485,
+    "en": "rifle",
+    "ar": "بندقية"
+  },
+  {
+    "index": 1486,
+    "en": "right",
+    "ar": "حق"
+  },
+  {
+    "index": 1487,
+    "en": "rigid",
+    "ar": "جامد"
+  },
+  {
+    "index": 1488,
+    "en": "ring",
+    "ar": "خاتم"
+  },
+  {
+    "index": 1489,
+    "en": "riot",
+    "ar": "شغب"
+  },
+  {
+    "index": 1490,
+    "en": "ripple",
+    "ar": "تموج"
+  },
+  {
+    "index": 1491,
+    "en": "risk",
+    "ar": "مجازفة"
+  },
+  {
+    "index": 1492,
+    "en": "ritual",
+    "ar": "طقس"
+  },
+  {
+    "index": 1493,
+    "en": "rival",
+    "ar": "منافس"
+  },
+  {
+    "index": 1494,
+    "en": "river",
+    "ar": "نهر"
+  },
+  {
+    "index": 1495,
+    "en": "road",
+    "ar": "سبيل"
+  },
+  {
+    "index": 1496,
+    "en": "roast",
+    "ar": "شواء"
+  },
+  {
+    "index": 1497,
+    "en": "robot",
+    "ar": "روبوت"
+  },
+  {
+    "index": 1498,
+    "en": "robust",
+    "ar": "متين"
+  },
+  {
+    "index": 1499,
+    "en": "rocket",
+    "ar": "صاروخ"
+  },
+  {
+    "index": 1500,
+    "en": "romance",
+    "ar": "غرام"
+  },
+  {
+    "index": 1501,
+    "en": "roof",
+    "ar": "غطاء"
+  },
+  {
+    "index": 1502,
+    "en": "rookie",
+    "ar": "مبتدئ"
+  },
+  {
+    "index": 1503,
+    "en": "room",
+    "ar": "غرفة"
+  },
+  {
+    "index": 1504,
+    "en": "rose",
+    "ar": "وردة"
+  },
+  {
+    "index": 1505,
+    "en": "rotate",
+    "ar": "دوران"
+  },
+  {
+    "index": 1506,
+    "en": "rough",
+    "ar": "خشن"
+  },
+  {
+    "index": 1507,
+    "en": "round",
+    "ar": "مستدير"
+  },
+  {
+    "index": 1508,
+    "en": "route",
+    "ar": "طريق"
+  },
+  {
+    "index": 1509,
+    "en": "royal",
+    "ar": "ملكي"
+  },
+  {
+    "index": 1510,
+    "en": "rubber",
+    "ar": "مطاط"
+  },
+  {
+    "index": 1511,
+    "en": "rude",
+    "ar": "فظ"
+  },
+  {
+    "index": 1512,
+    "en": "rug",
+    "ar": "سجادة"
+  },
+  {
+    "index": 1513,
+    "en": "rule",
+    "ar": "مبدا"
+  },
+  {
+    "index": 1514,
+    "en": "run",
+    "ar": "جري"
+  },
+  {
+    "index": 1515,
+    "en": "runway",
+    "ar": "مدرج"
+  },
+  {
+    "index": 1516,
+    "en": "rural",
+    "ar": "ريفي"
+  },
+  {
+    "index": 1517,
+    "en": "sad",
+    "ar": "حزين"
+  },
+  {
+    "index": 1518,
+    "en": "saddle",
+    "ar": "سرج"
+  },
+  {
+    "index": 1519,
+    "en": "sadness",
+    "ar": "حزن"
+  },
+  {
+    "index": 1520,
+    "en": "safe",
+    "ar": "امن"
+  },
+  {
+    "index": 1521,
+    "en": "sail",
+    "ar": "شراع"
+  },
+  {
+    "index": 1522,
+    "en": "salad",
+    "ar": "سلطة"
+  },
+  {
+    "index": 1523,
+    "en": "salmon",
+    "ar": "سلمون"
+  },
+  {
+    "index": 1524,
+    "en": "salon",
+    "ar": "صالون"
+  },
+  {
+    "index": 1525,
+    "en": "salt",
+    "ar": "ملح"
+  },
+  {
+    "index": 1526,
+    "en": "salute",
+    "ar": "تحية"
+  },
+  {
+    "index": 1527,
+    "en": "same",
+    "ar": "نفس"
+  },
+  {
+    "index": 1528,
+    "en": "sample",
+    "ar": "عينة"
+  },
+  {
+    "index": 1529,
+    "en": "sand",
+    "ar": "رمل"
+  },
+  {
+    "index": 1530,
+    "en": "satisfy",
+    "ar": "ارضاء"
+  },
+  {
+    "index": 1531,
+    "en": "satoshi",
+    "ar": "ساتوشي"
+  },
+  {
+    "index": 1532,
+    "en": "sauce",
+    "ar": "صلصة"
+  },
+  {
+    "index": 1533,
+    "en": "sausage",
+    "ar": "نقانق"
+  },
+  {
+    "index": 1534,
+    "en": "save",
+    "ar": "حفظ"
+  },
+  {
+    "index": 1535,
+    "en": "say",
+    "ar": "قول"
+  },
+  {
+    "index": 1536,
+    "en": "scale",
+    "ar": "مقياس"
+  },
+  {
+    "index": 1537,
+    "en": "scan",
+    "ar": "مسح"
+  },
+  {
+    "index": 1538,
+    "en": "scare",
+    "ar": "خوف"
+  },
+  {
+    "index": 1539,
+    "en": "scatter",
+    "ar": "تبعثر"
+  },
+  {
+    "index": 1540,
+    "en": "scene",
+    "ar": "مشهد"
+  },
+  {
+    "index": 1541,
+    "en": "scheme",
+    "ar": "خطة"
+  },
+  {
+    "index": 1542,
+    "en": "school",
+    "ar": "مدرسة"
+  },
+  {
+    "index": 1543,
+    "en": "science",
+    "ar": "علم"
+  },
+  {
+    "index": 1544,
+    "en": "scissors",
+    "ar": "مقص"
+  },
+  {
+    "index": 1545,
+    "en": "scorpion",
+    "ar": "عقرب"
+  },
+  {
+    "index": 1546,
+    "en": "scout",
+    "ar": "كشاف"
+  },
+  {
+    "index": 1547,
+    "en": "scrap",
+    "ar": "نفاية"
+  },
+  {
+    "index": 1548,
+    "en": "screen",
+    "ar": "شاشة"
+  },
+  {
+    "index": 1549,
+    "en": "script",
+    "ar": "نص"
+  },
+  {
+    "index": 1550,
+    "en": "scrub",
+    "ar": "فرك"
+  },
+  {
+    "index": 1551,
+    "en": "sea",
+    "ar": "بحر"
+  },
+  {
+    "index": 1552,
+    "en": "search",
+    "ar": "بحث"
+  },
+  {
+    "index": 1553,
+    "en": "season",
+    "ar": "موسم"
+  },
+  {
+    "index": 1554,
+    "en": "seat",
+    "ar": "مقعد"
+  },
+  {
+    "index": 1555,
+    "en": "second",
+    "ar": "ثانية"
+  },
+  {
+    "index": 1556,
+    "en": "secret",
+    "ar": "سر"
+  },
+  {
+    "index": 1557,
+    "en": "section",
+    "ar": "قسم"
+  },
+  {
+    "index": 1558,
+    "en": "security",
+    "ar": "امان"
+  },
+  {
+    "index": 1559,
+    "en": "seed",
+    "ar": "بذرة"
+  },
+  {
+    "index": 1560,
+    "en": "seek",
+    "ar": "سعي"
+  },
+  {
+    "index": 1561,
+    "en": "segment",
+    "ar": "مقطع"
+  },
+  {
+    "index": 1562,
+    "en": "select",
+    "ar": "اختيار"
+  },
+  {
+    "index": 1563,
+    "en": "sell",
+    "ar": "بيع"
+  },
+  {
+    "index": 1564,
+    "en": "seminar",
+    "ar": "ندوة"
+  },
+  {
+    "index": 1565,
+    "en": "senior",
+    "ar": "اقدم"
+  },
+  {
+    "index": 1566,
+    "en": "sense",
+    "ar": "حس"
+  },
+  {
+    "index": 1567,
+    "en": "sentence",
+    "ar": "جملة"
+  },
+  {
+    "index": 1568,
+    "en": "series",
+    "ar": "سلسلة"
+  },
+  {
+    "index": 1569,
+    "en": "service",
+    "ar": "خدمة"
+  },
+  {
+    "index": 1570,
+    "en": "session",
+    "ar": "جلسة"
+  },
+  {
+    "index": 1571,
+    "en": "settle",
+    "ar": "تسوية"
+  },
+  {
+    "index": 1572,
+    "en": "setup",
+    "ar": "اعداد"
+  },
+  {
+    "index": 1573,
+    "en": "seven",
+    "ar": "سبع"
+  },
+  {
+    "index": 1574,
+    "en": "shadow",
+    "ar": "ظل"
+  },
+  {
+    "index": 1575,
+    "en": "shaft",
+    "ar": "عمود دوار"
+  },
+  {
+    "index": 1576,
+    "en": "shallow",
+    "ar": "ضحل"
+  },
+  {
+    "index": 1577,
+    "en": "share",
+    "ar": "حصة"
+  },
+  {
+    "index": 1578,
+    "en": "shed",
+    "ar": "سقيفة"
+  },
+  {
+    "index": 1579,
+    "en": "shell",
+    "ar": "صدفة"
+  },
+  {
+    "index": 1580,
+    "en": "sheriff",
+    "ar": "شريف"
+  },
+  {
+    "index": 1581,
+    "en": "shield",
+    "ar": "ترس"
+  },
+  {
+    "index": 1582,
+    "en": "shift",
+    "ar": "تحول"
+  },
+  {
+    "index": 1583,
+    "en": "shine",
+    "ar": "لمعان"
+  },
+  {
+    "index": 1584,
+    "en": "ship",
+    "ar": "سفينة"
+  },
+  {
+    "index": 1585,
+    "en": "shiver",
+    "ar": "ارتعاش"
+  },
+  {
+    "index": 1586,
+    "en": "shock",
+    "ar": "صدمة"
+  },
+  {
+    "index": 1587,
+    "en": "shoe",
+    "ar": "حذاء"
+  },
+  {
+    "index": 1588,
+    "en": "shoot",
+    "ar": "رمي"
+  },
+  {
+    "index": 1589,
+    "en": "shop",
+    "ar": "متجر"
+  },
+  {
+    "index": 1590,
+    "en": "short",
+    "ar": "قصير"
+  },
+  {
+    "index": 1591,
+    "en": "shoulder",
+    "ar": "كتف"
+  },
+  {
+    "index": 1592,
+    "en": "shove",
+    "ar": "دسر"
+  },
+  {
+    "index": 1593,
+    "en": "shrimp",
+    "ar": "جمبري"
+  },
+  {
+    "index": 1594,
+    "en": "shrug",
+    "ar": "هز"
+  },
+  {
+    "index": 1595,
+    "en": "shuffle",
+    "ar": "خلط"
+  },
+  {
+    "index": 1596,
+    "en": "shy",
+    "ar": "خجول"
+  },
+  {
+    "index": 1597,
+    "en": "sibling",
+    "ar": "شقيق"
+  },
+  {
+    "index": 1598,
+    "en": "sick",
+    "ar": "مريض"
+  },
+  {
+    "index": 1599,
+    "en": "side",
+    "ar": "طرف"
+  },
+  {
+    "index": 1600,
+    "en": "siege",
+    "ar": "حصار"
+  },
+  {
+    "index": 1601,
+    "en": "sight",
+    "ar": "بصر"
+  },
+  {
+    "index": 1602,
+    "en": "sign",
+    "ar": "دلالة"
+  },
+  {
+    "index": 1603,
+    "en": "silent",
+    "ar": "صامت"
+  },
+  {
+    "index": 1604,
+    "en": "silk",
+    "ar": "حرير"
+  },
+  {
+    "index": 1605,
+    "en": "silly",
+    "ar": "سخيف"
+  },
+  {
+    "index": 1606,
+    "en": "silver",
+    "ar": "فضة"
+  },
+  {
+    "index": 1607,
+    "en": "similar",
+    "ar": "مشابه"
+  },
+  {
+    "index": 1608,
+    "en": "simple",
+    "ar": "بسيط"
+  },
+  {
+    "index": 1609,
+    "en": "since",
+    "ar": "منذ"
+  },
+  {
+    "index": 1610,
+    "en": "sing",
+    "ar": "غناء"
+  },
+  {
+    "index": 1611,
+    "en": "siren",
+    "ar": "صفارة"
+  },
+  {
+    "index": 1612,
+    "en": "sister",
+    "ar": "اخت"
+  },
+  {
+    "index": 1613,
+    "en": "situate",
+    "ar": "يوطن"
+  },
+  {
+    "index": 1614,
+    "en": "six",
+    "ar": "ستة"
+  },
+  {
+    "index": 1615,
+    "en": "size",
+    "ar": "مقاس"
+  },
+  {
+    "index": 1616,
+    "en": "skate",
+    "ar": "تزحلق"
+  },
+  {
+    "index": 1617,
+    "en": "sketch",
+    "ar": "تخطيط"
+  },
+  {
+    "index": 1618,
+    "en": "ski",
+    "ar": "تزلج"
+  },
+  {
+    "index": 1619,
+    "en": "skill",
+    "ar": "مهارة"
+  },
+  {
+    "index": 1620,
+    "en": "skin",
+    "ar": "جلد"
+  },
+  {
+    "index": 1621,
+    "en": "skirt",
+    "ar": "تنورة"
+  },
+  {
+    "index": 1622,
+    "en": "skull",
+    "ar": "جمجمة"
+  },
+  {
+    "index": 1623,
+    "en": "slab",
+    "ar": "بلاطة"
+  },
+  {
+    "index": 1624,
+    "en": "slam",
+    "ar": "صفق"
+  },
+  {
+    "index": 1625,
+    "en": "sleep",
+    "ar": "نوم"
+  },
+  {
+    "index": 1626,
+    "en": "slender",
+    "ar": "نحيل"
+  },
+  {
+    "index": 1627,
+    "en": "slice",
+    "ar": "شريحة"
+  },
+  {
+    "index": 1628,
+    "en": "slide",
+    "ar": "انزلاق"
+  },
+  {
+    "index": 1629,
+    "en": "slight",
+    "ar": "طفيف"
+  },
+  {
+    "index": 1630,
+    "en": "slim",
+    "ar": "نحيف"
+  },
+  {
+    "index": 1631,
+    "en": "slogan",
+    "ar": "شعار"
+  },
+  {
+    "index": 1632,
+    "en": "slot",
+    "ar": "فتحة"
+  },
+  {
+    "index": 1633,
+    "en": "slow",
+    "ar": "بطيء"
+  },
+  {
+    "index": 1634,
+    "en": "slush",
+    "ar": "وحل"
+  },
+  {
+    "index": 1635,
+    "en": "small",
+    "ar": "ضامر"
+  },
+  {
+    "index": 1636,
+    "en": "smart",
+    "ar": "ذكي"
+  },
+  {
+    "index": 1637,
+    "en": "smile",
+    "ar": "ابتسامة"
+  },
+  {
+    "index": 1638,
+    "en": "smoke",
+    "ar": "دخان"
+  },
+  {
+    "index": 1639,
+    "en": "smooth",
+    "ar": "ناعم"
+  },
+  {
+    "index": 1640,
+    "en": "snack",
+    "ar": "وجبة"
+  },
+  {
+    "index": 1641,
+    "en": "snake",
+    "ar": "ثعبان"
+  },
+  {
+    "index": 1642,
+    "en": "snap",
+    "ar": "قصم"
+  },
+  {
+    "index": 1643,
+    "en": "sniff",
+    "ar": "شم"
+  },
+  {
+    "index": 1644,
+    "en": "snow",
+    "ar": "ثلج"
+  },
+  {
+    "index": 1645,
+    "en": "soap",
+    "ar": "صابون"
+  },
+  {
+    "index": 1646,
+    "en": "soccer",
+    "ar": "كرة قدم"
+  },
+  {
+    "index": 1647,
+    "en": "social",
+    "ar": "اجتماعي"
+  },
+  {
+    "index": 1648,
+    "en": "sock",
+    "ar": "جورب"
+  },
+  {
+    "index": 1649,
+    "en": "soda",
+    "ar": "صودا"
+  },
+  {
+    "index": 1650,
+    "en": "soft",
+    "ar": "لين"
+  },
+  {
+    "index": 1651,
+    "en": "solar",
+    "ar": "شمسي"
+  },
+  {
+    "index": 1652,
+    "en": "soldier",
+    "ar": "جندي"
+  },
+  {
+    "index": 1653,
+    "en": "solid",
+    "ar": "صلب"
+  },
+  {
+    "index": 1654,
+    "en": "solution",
+    "ar": "حل"
+  },
+  {
+    "index": 1655,
+    "en": "solve",
+    "ar": "يحل"
+  },
+  {
+    "index": 1656,
+    "en": "someone",
+    "ar": "احد"
+  },
+  {
+    "index": 1657,
+    "en": "song",
+    "ar": "اغنية"
+  },
+  {
+    "index": 1658,
+    "en": "soon",
+    "ar": "قريبا"
+  },
+  {
+    "index": 1659,
+    "en": "sorry",
+    "ar": "اسف"
+  },
+  {
+    "index": 1660,
+    "en": "sort",
+    "ar": "طراز"
+  },
+  {
+    "index": 1661,
+    "en": "soul",
+    "ar": "روح"
+  },
+  {
+    "index": 1662,
+    "en": "sound",
+    "ar": "صوت"
+  },
+  {
+    "index": 1663,
+    "en": "soup",
+    "ar": "حساء"
+  },
+  {
+    "index": 1664,
+    "en": "source",
+    "ar": "مصدر"
+  },
+  {
+    "index": 1665,
+    "en": "south",
+    "ar": "جنوب"
+  },
+  {
+    "index": 1666,
+    "en": "space",
+    "ar": "فضاء"
+  },
+  {
+    "index": 1667,
+    "en": "spare",
+    "ar": "احتياطي"
+  },
+  {
+    "index": 1668,
+    "en": "spatial",
+    "ar": "مكاني"
+  },
+  {
+    "index": 1669,
+    "en": "spawn",
+    "ar": "يفرخ"
+  },
+  {
+    "index": 1670,
+    "en": "speak",
+    "ar": "تكلم"
+  },
+  {
+    "index": 1671,
+    "en": "special",
+    "ar": "مميز"
+  },
+  {
+    "index": 1672,
+    "en": "speed",
+    "ar": "سرعة"
+  },
+  {
+    "index": 1673,
+    "en": "spell",
+    "ar": "تهجئة"
+  },
+  {
+    "index": 1674,
+    "en": "spend",
+    "ar": "ينفق"
+  },
+  {
+    "index": 1675,
+    "en": "sphere",
+    "ar": "كروية"
+  },
+  {
+    "index": 1676,
+    "en": "spice",
+    "ar": "توابل"
+  },
+  {
+    "index": 1677,
+    "en": "spider",
+    "ar": "عنكبوت"
+  },
+  {
+    "index": 1678,
+    "en": "spike",
+    "ar": "مسمار"
+  },
+  {
+    "index": 1679,
+    "en": "spin",
+    "ar": "يدور"
+  },
+  {
+    "index": 1680,
+    "en": "spirit",
+    "ar": "معنويات"
+  },
+  {
+    "index": 1681,
+    "en": "split",
+    "ar": "انقسام"
+  },
+  {
+    "index": 1682,
+    "en": "spoil",
+    "ar": "يفسد"
+  },
+  {
+    "index": 1683,
+    "en": "sponsor",
+    "ar": "راع"
+  },
+  {
+    "index": 1684,
+    "en": "spoon",
+    "ar": "ملعقة"
+  },
+  {
+    "index": 1685,
+    "en": "sport",
+    "ar": "رياضة"
+  },
+  {
+    "index": 1686,
+    "en": "spot",
+    "ar": "بقعة"
+  },
+  {
+    "index": 1687,
+    "en": "spray",
+    "ar": "رش"
+  },
+  {
+    "index": 1688,
+    "en": "spread",
+    "ar": "نشر"
+  },
+  {
+    "index": 1689,
+    "en": "spring",
+    "ar": "ربيع"
+  },
+  {
+    "index": 1690,
+    "en": "spy",
+    "ar": "جاسوس"
+  },
+  {
+    "index": 1691,
+    "en": "square",
+    "ar": "مربع"
+  },
+  {
+    "index": 1692,
+    "en": "squeeze",
+    "ar": "يعصر"
+  },
+  {
+    "index": 1693,
+    "en": "squirrel",
+    "ar": "سنجاب"
+  },
+  {
+    "index": 1694,
+    "en": "stable",
+    "ar": "مستقر"
+  },
+  {
+    "index": 1695,
+    "en": "stadium",
+    "ar": "ملعب"
+  },
+  {
+    "index": 1696,
+    "en": "staff",
+    "ar": "موظفون"
+  },
+  {
+    "index": 1697,
+    "en": "stage",
+    "ar": "مرحلة"
+  },
+  {
+    "index": 1698,
+    "en": "stairs",
+    "ar": "درج"
+  },
+  {
+    "index": 1699,
+    "en": "stamp",
+    "ar": "طابع"
+  },
+  {
+    "index": 1700,
+    "en": "stand",
+    "ar": "يقف"
+  },
+  {
+    "index": 1701,
+    "en": "start",
+    "ar": "انطلق"
+  },
+  {
+    "index": 1702,
+    "en": "state",
+    "ar": "دولة"
+  },
+  {
+    "index": 1703,
+    "en": "stay",
+    "ar": "يبقى"
+  },
+  {
+    "index": 1704,
+    "en": "steak",
+    "ar": "شريحة لحم"
+  },
+  {
+    "index": 1705,
+    "en": "steel",
+    "ar": "فولاذ"
+  },
+  {
+    "index": 1706,
+    "en": "stem",
+    "ar": "جذع"
+  },
+  {
+    "index": 1707,
+    "en": "step",
+    "ar": "خطوة"
+  },
+  {
+    "index": 1708,
+    "en": "stereo",
+    "ar": "مجسم"
+  },
+  {
+    "index": 1709,
+    "en": "stick",
+    "ar": "عصا"
+  },
+  {
+    "index": 1710,
+    "en": "still",
+    "ar": "ساكن"
+  },
+  {
+    "index": 1711,
+    "en": "sting",
+    "ar": "يلسع"
+  },
+  {
+    "index": 1712,
+    "en": "stock",
+    "ar": "مخزون"
+  },
+  {
+    "index": 1713,
+    "en": "stomach",
+    "ar": "معدة"
+  },
+  {
+    "index": 1714,
+    "en": "stone",
+    "ar": "حجر"
+  },
+  {
+    "index": 1715,
+    "en": "stool",
+    "ar": "دكة"
+  },
+  {
+    "index": 1716,
+    "en": "story",
+    "ar": "قصة"
+  },
+  {
+    "index": 1717,
+    "en": "stove",
+    "ar": "موقد"
+  },
+  {
+    "index": 1718,
+    "en": "strategy",
+    "ar": "استراتيجية"
+  },
+  {
+    "index": 1719,
+    "en": "street",
+    "ar": "شارع"
+  },
+  {
+    "index": 1720,
+    "en": "strike",
+    "ar": "ضرب"
+  },
+  {
+    "index": 1721,
+    "en": "strong",
+    "ar": "قوي"
+  },
+  {
+    "index": 1722,
+    "en": "struggle",
+    "ar": "كفاح"
+  },
+  {
+    "index": 1723,
+    "en": "student",
+    "ar": "طالب"
+  },
+  {
+    "index": 1724,
+    "en": "stuff",
+    "ar": "اشياء"
+  },
+  {
+    "index": 1725,
+    "en": "stumble",
+    "ar": "يتعثر"
+  },
+  {
+    "index": 1726,
+    "en": "style",
+    "ar": "اسلوب"
+  },
+  {
+    "index": 1727,
+    "en": "subject",
+    "ar": "موضوع"
+  },
+  {
+    "index": 1728,
+    "en": "submit",
+    "ar": "يقدم"
+  },
+  {
+    "index": 1729,
+    "en": "subway",
+    "ar": "مترو"
+  },
+  {
+    "index": 1730,
+    "en": "success",
+    "ar": "نجاح"
+  },
+  {
+    "index": 1731,
+    "en": "such",
+    "ar": "كهذا"
+  },
+  {
+    "index": 1732,
+    "en": "sudden",
+    "ar": "مفاجئ"
+  },
+  {
+    "index": 1733,
+    "en": "suffer",
+    "ar": "يعاني"
+  },
+  {
+    "index": 1734,
+    "en": "sugar",
+    "ar": "سكر"
+  },
+  {
+    "index": 1735,
+    "en": "suggest",
+    "ar": "يقترح"
+  },
+  {
+    "index": 1736,
+    "en": "suit",
+    "ar": "بدلة"
+  },
+  {
+    "index": 1737,
+    "en": "summer",
+    "ar": "صيف"
+  },
+  {
+    "index": 1738,
+    "en": "sun",
+    "ar": "شمس"
+  },
+  {
+    "index": 1739,
+    "en": "sunny",
+    "ar": "مشمس"
+  },
+  {
+    "index": 1740,
+    "en": "sunset",
+    "ar": "غروب"
+  },
+  {
+    "index": 1741,
+    "en": "super",
+    "ar": "فائق"
+  },
+  {
+    "index": 1742,
+    "en": "supply",
+    "ar": "امداد"
+  },
+  {
+    "index": 1743,
+    "en": "supreme",
+    "ar": "اعلى"
+  },
+  {
+    "index": 1744,
+    "en": "sure",
+    "ar": "متاكد"
+  },
+  {
+    "index": 1745,
+    "en": "surface",
+    "ar": "سطح"
+  },
+  {
+    "index": 1746,
+    "en": "surge",
+    "ar": "فوران"
+  },
+  {
+    "index": 1747,
+    "en": "surprise",
+    "ar": "مفاجاة"
+  },
+  {
+    "index": 1748,
+    "en": "surround",
+    "ar": "يحيط"
+  },
+  {
+    "index": 1749,
+    "en": "survey",
+    "ar": "استطلاع"
+  },
+  {
+    "index": 1750,
+    "en": "suspect",
+    "ar": "يشتبه"
+  },
+  {
+    "index": 1751,
+    "en": "sustain",
+    "ar": "يدعم"
+  },
+  {
+    "index": 1752,
+    "en": "swallow",
+    "ar": "يبتلع"
+  },
+  {
+    "index": 1753,
+    "en": "swamp",
+    "ar": "مستنقع"
+  },
+  {
+    "index": 1754,
+    "en": "swap",
+    "ar": "مبادلة"
+  },
+  {
+    "index": 1755,
+    "en": "swarm",
+    "ar": "سرب"
+  },
+  {
+    "index": 1756,
+    "en": "swear",
+    "ar": "يحلف"
+  },
+  {
+    "index": 1757,
+    "en": "sweet",
+    "ar": "حلو"
+  },
+  {
+    "index": 1758,
+    "en": "swift",
+    "ar": "خاطف"
+  },
+  {
+    "index": 1759,
+    "en": "swim",
+    "ar": "يسبح"
+  },
+  {
+    "index": 1760,
+    "en": "swing",
+    "ar": "يتارجح"
+  },
+  {
+    "index": 1761,
+    "en": "switch",
+    "ar": "مبدل"
+  },
+  {
+    "index": 1762,
+    "en": "sword",
+    "ar": "سيف"
+  },
+  {
+    "index": 1763,
+    "en": "symbol",
+    "ar": "رمز"
+  },
+  {
+    "index": 1764,
+    "en": "symptom",
+    "ar": "عارض"
+  },
+  {
+    "index": 1765,
+    "en": "syrup",
+    "ar": "شراب"
+  },
+  {
+    "index": 1766,
+    "en": "system",
+    "ar": "نظام"
+  },
+  {
+    "index": 1767,
+    "en": "table",
+    "ar": "طاولة"
+  },
+  {
+    "index": 1768,
+    "en": "tackle",
+    "ar": "معالجة"
+  },
+  {
+    "index": 1769,
+    "en": "tag",
+    "ar": "وسم"
+  },
+  {
+    "index": 1770,
+    "en": "tail",
+    "ar": "ذيل"
+  },
+  {
+    "index": 1771,
+    "en": "talent",
+    "ar": "موهبة"
+  },
+  {
+    "index": 1772,
+    "en": "talk",
+    "ar": "يتحدث"
+  },
+  {
+    "index": 1773,
+    "en": "tank",
+    "ar": "دبابة"
+  },
+  {
+    "index": 1774,
+    "en": "tape",
+    "ar": "لاصق"
+  },
+  {
+    "index": 1775,
+    "en": "target",
+    "ar": "هدف"
+  },
+  {
+    "index": 1776,
+    "en": "task",
+    "ar": "مهمة"
+  },
+  {
+    "index": 1777,
+    "en": "taste",
+    "ar": "مذاق"
+  },
+  {
+    "index": 1778,
+    "en": "tattoo",
+    "ar": "وشم"
+  },
+  {
+    "index": 1779,
+    "en": "taxi",
+    "ar": "اجرة"
+  },
+  {
+    "index": 1780,
+    "en": "teach",
+    "ar": "يعلم"
+  },
+  {
+    "index": 1781,
+    "en": "team",
+    "ar": "فريق"
+  },
+  {
+    "index": 1782,
+    "en": "tell",
+    "ar": "يخبر"
+  },
+  {
+    "index": 1783,
+    "en": "ten",
+    "ar": "عشرة"
+  },
+  {
+    "index": 1784,
+    "en": "tenant",
+    "ar": "مستاجر"
+  },
+  {
+    "index": 1785,
+    "en": "tennis",
+    "ar": "تنس"
+  },
+  {
+    "index": 1786,
+    "en": "tent",
+    "ar": "خيمة"
+  },
+  {
+    "index": 1787,
+    "en": "term",
+    "ar": "مصطلح"
+  },
+  {
+    "index": 1788,
+    "en": "test",
+    "ar": "اختبار"
+  },
+  {
+    "index": 1789,
+    "en": "text",
+    "ar": "متن"
+  },
+  {
+    "index": 1790,
+    "en": "thank",
+    "ar": "يشكر"
+  },
+  {
+    "index": 1791,
+    "en": "that",
+    "ar": "ذلك"
+  },
+  {
+    "index": 1792,
+    "en": "theme",
+    "ar": "مضمون"
+  },
+  {
+    "index": 1793,
+    "en": "then",
+    "ar": "ثم"
+  },
+  {
+    "index": 1794,
+    "en": "theory",
+    "ar": "نظرية"
+  },
+  {
+    "index": 1795,
+    "en": "there",
+    "ar": "هناك"
+  },
+  {
+    "index": 1796,
+    "en": "they",
+    "ar": "هم"
+  },
+  {
+    "index": 1797,
+    "en": "thing",
+    "ar": "شيء"
+  },
+  {
+    "index": 1798,
+    "en": "this",
+    "ar": "هذا"
+  },
+  {
+    "index": 1799,
+    "en": "thought",
+    "ar": "فكر"
+  },
+  {
+    "index": 1800,
+    "en": "three",
+    "ar": "ثلاثة"
+  },
+  {
+    "index": 1801,
+    "en": "thrive",
+    "ar": "نما"
+  },
+  {
+    "index": 1802,
+    "en": "throw",
+    "ar": "رمى"
+  },
+  {
+    "index": 1803,
+    "en": "thumb",
+    "ar": "ابهام"
+  },
+  {
+    "index": 1804,
+    "en": "thunder",
+    "ar": "رعد"
+  },
+  {
+    "index": 1805,
+    "en": "ticket",
+    "ar": "تذكرة"
+  },
+  {
+    "index": 1806,
+    "en": "tide",
+    "ar": "مد"
+  },
+  {
+    "index": 1807,
+    "en": "tiger",
+    "ar": "نمر"
+  },
+  {
+    "index": 1808,
+    "en": "tilt",
+    "ar": "ميل"
+  },
+  {
+    "index": 1809,
+    "en": "timber",
+    "ar": "جذوع"
+  },
+  {
+    "index": 1810,
+    "en": "time",
+    "ar": "وقت"
+  },
+  {
+    "index": 1811,
+    "en": "tiny",
+    "ar": "ضئيل"
+  },
+  {
+    "index": 1812,
+    "en": "tip",
+    "ar": "ذروة"
+  },
+  {
+    "index": 1813,
+    "en": "tired",
+    "ar": "متعب"
+  },
+  {
+    "index": 1814,
+    "en": "tissue",
+    "ar": "نسيج"
+  },
+  {
+    "index": 1815,
+    "en": "title",
+    "ar": "لقب"
+  },
+  {
+    "index": 1816,
+    "en": "toast",
+    "ar": "محمص"
+  },
+  {
+    "index": 1817,
+    "en": "tobacco",
+    "ar": "تبغ"
+  },
+  {
+    "index": 1818,
+    "en": "today",
+    "ar": "اليوم"
+  },
+  {
+    "index": 1819,
+    "en": "toddler",
+    "ar": "دارج"
+  },
+  {
+    "index": 1820,
+    "en": "toe",
+    "ar": "بنان"
+  },
+  {
+    "index": 1821,
+    "en": "together",
+    "ar": "معا"
+  },
+  {
+    "index": 1822,
+    "en": "toilet",
+    "ar": "مرحاض"
+  },
+  {
+    "index": 1823,
+    "en": "token",
+    "ar": "علامة"
+  },
+  {
+    "index": 1824,
+    "en": "tomato",
+    "ar": "طماطم"
+  },
+  {
+    "index": 1825,
+    "en": "tomorrow",
+    "ar": "غد"
+  },
+  {
+    "index": 1826,
+    "en": "tone",
+    "ar": "نبرة"
+  },
+  {
+    "index": 1827,
+    "en": "tongue",
+    "ar": "لسان"
+  },
+  {
+    "index": 1828,
+    "en": "tonight",
+    "ar": "الليلة"
+  },
+  {
+    "index": 1829,
+    "en": "tool",
+    "ar": "اداة"
+  },
+  {
+    "index": 1830,
+    "en": "tooth",
+    "ar": "سن"
+  },
+  {
+    "index": 1831,
+    "en": "top",
+    "ar": "قمة"
+  },
+  {
+    "index": 1832,
+    "en": "topic",
+    "ar": "مبحث"
+  },
+  {
+    "index": 1833,
+    "en": "topple",
+    "ar": "يسقط"
+  },
+  {
+    "index": 1834,
+    "en": "torch",
+    "ar": "شعلة"
+  },
+  {
+    "index": 1835,
+    "en": "tornado",
+    "ar": "اعصار"
+  },
+  {
+    "index": 1836,
+    "en": "tortoise",
+    "ar": "سلحفاة برية"
+  },
+  {
+    "index": 1837,
+    "en": "toss",
+    "ar": "يرمي"
+  },
+  {
+    "index": 1838,
+    "en": "total",
+    "ar": "مجموع"
+  },
+  {
+    "index": 1839,
+    "en": "tourist",
+    "ar": "سائح"
+  },
+  {
+    "index": 1840,
+    "en": "toward",
+    "ar": "نحو"
+  },
+  {
+    "index": 1841,
+    "en": "tower",
+    "ar": "برج"
+  },
+  {
+    "index": 1842,
+    "en": "town",
+    "ar": "بلدة"
+  },
+  {
+    "index": 1843,
+    "en": "toy",
+    "ar": "عروسة"
+  },
+  {
+    "index": 1844,
+    "en": "track",
+    "ar": "مضمار"
+  },
+  {
+    "index": 1845,
+    "en": "trade",
+    "ar": "تجارة"
+  },
+  {
+    "index": 1846,
+    "en": "traffic",
+    "ar": "مرور"
+  },
+  {
+    "index": 1847,
+    "en": "tragic",
+    "ar": "ماساوي"
+  },
+  {
+    "index": 1848,
+    "en": "train",
+    "ar": "قطار"
+  },
+  {
+    "index": 1849,
+    "en": "transfer",
+    "ar": "نقل"
+  },
+  {
+    "index": 1850,
+    "en": "trap",
+    "ar": "فخ"
+  },
+  {
+    "index": 1851,
+    "en": "trash",
+    "ar": "نفايات"
+  },
+  {
+    "index": 1852,
+    "en": "travel",
+    "ar": "سفر"
+  },
+  {
+    "index": 1853,
+    "en": "tray",
+    "ar": "صينية"
+  },
+  {
+    "index": 1854,
+    "en": "treat",
+    "ar": "مداواة"
+  },
+  {
+    "index": 1855,
+    "en": "tree",
+    "ar": "شجرة"
+  },
+  {
+    "index": 1856,
+    "en": "trend",
+    "ar": "اتجاه"
+  },
+  {
+    "index": 1857,
+    "en": "trial",
+    "ar": "محاكمة"
+  },
+  {
+    "index": 1858,
+    "en": "tribe",
+    "ar": "قبيلة"
+  },
+  {
+    "index": 1859,
+    "en": "trick",
+    "ar": "خدعة"
+  },
+  {
+    "index": 1860,
+    "en": "trigger",
+    "ar": "زناد"
+  },
+  {
+    "index": 1861,
+    "en": "trim",
+    "ar": "تشذيب"
+  },
+  {
+    "index": 1862,
+    "en": "trip",
+    "ar": "جولة"
+  },
+  {
+    "index": 1863,
+    "en": "trophy",
+    "ar": "كاس"
+  },
+  {
+    "index": 1864,
+    "en": "trouble",
+    "ar": "عناء"
+  },
+  {
+    "index": 1865,
+    "en": "truck",
+    "ar": "شاحنة"
+  },
+  {
+    "index": 1866,
+    "en": "true",
+    "ar": "واقعي"
+  },
+  {
+    "index": 1867,
+    "en": "truly",
+    "ar": "حقا"
+  },
+  {
+    "index": 1868,
+    "en": "trumpet",
+    "ar": "بوق"
+  },
+  {
+    "index": 1869,
+    "en": "trust",
+    "ar": "ثقة"
+  },
+  {
+    "index": 1870,
+    "en": "truth",
+    "ar": "حقيقة"
+  },
+  {
+    "index": 1871,
+    "en": "try",
+    "ar": "محاولة"
+  },
+  {
+    "index": 1872,
+    "en": "tube",
+    "ar": "ماسورة"
+  },
+  {
+    "index": 1873,
+    "en": "tuition",
+    "ar": "رسوم"
+  },
+  {
+    "index": 1874,
+    "en": "tumble",
+    "ar": "سقوط"
+  },
+  {
+    "index": 1875,
+    "en": "tuna",
+    "ar": "تونة"
+  },
+  {
+    "index": 1876,
+    "en": "tunnel",
+    "ar": "نفق"
+  },
+  {
+    "index": 1877,
+    "en": "turkey",
+    "ar": "ديك"
+  },
+  {
+    "index": 1878,
+    "en": "turn",
+    "ar": "دور"
+  },
+  {
+    "index": 1879,
+    "en": "turtle",
+    "ar": "سلحفاة"
+  },
+  {
+    "index": 1880,
+    "en": "twelve",
+    "ar": "اثنا"
+  },
+  {
+    "index": 1881,
+    "en": "twenty",
+    "ar": "عشرون"
+  },
+  {
+    "index": 1882,
+    "en": "twice",
+    "ar": "مرتان"
+  },
+  {
+    "index": 1883,
+    "en": "twin",
+    "ar": "توام"
+  },
+  {
+    "index": 1884,
+    "en": "twist",
+    "ar": "فتل"
+  },
+  {
+    "index": 1885,
+    "en": "two",
+    "ar": "اثنان"
+  },
+  {
+    "index": 1886,
+    "en": "type",
+    "ar": "نوع"
+  },
+  {
+    "index": 1887,
+    "en": "typical",
+    "ar": "نموذجي"
+  },
+  {
+    "index": 1888,
+    "en": "ugly",
+    "ar": "قبيح"
+  },
+  {
+    "index": 1889,
+    "en": "umbrella",
+    "ar": "مظلة"
+  },
+  {
+    "index": 1890,
+    "en": "unable",
+    "ar": "عاجز"
+  },
+  {
+    "index": 1891,
+    "en": "unaware",
+    "ar": "غافل"
+  },
+  {
+    "index": 1892,
+    "en": "uncle",
+    "ar": "عم"
+  },
+  {
+    "index": 1893,
+    "en": "uncover",
+    "ar": "كشف"
+  },
+  {
+    "index": 1894,
+    "en": "under",
+    "ar": "تحت"
+  },
+  {
+    "index": 1895,
+    "en": "undo",
+    "ar": "تراجع"
+  },
+  {
+    "index": 1896,
+    "en": "unfair",
+    "ar": "جائر"
+  },
+  {
+    "index": 1897,
+    "en": "unfold",
+    "ar": "بسط"
+  },
+  {
+    "index": 1898,
+    "en": "unhappy",
+    "ar": "تعيس"
+  },
+  {
+    "index": 1899,
+    "en": "uniform",
+    "ar": "زي"
+  },
+  {
+    "index": 1900,
+    "en": "unique",
+    "ar": "فريد"
+  },
+  {
+    "index": 1901,
+    "en": "unit",
+    "ar": "وحدة"
+  },
+  {
+    "index": 1902,
+    "en": "universe",
+    "ar": "كون"
+  },
+  {
+    "index": 1903,
+    "en": "unknown",
+    "ar": "مجهول"
+  },
+  {
+    "index": 1904,
+    "en": "unlock",
+    "ar": "فتح"
+  },
+  {
+    "index": 1905,
+    "en": "until",
+    "ar": "حتى"
+  },
+  {
+    "index": 1906,
+    "en": "unusual",
+    "ar": "مالوف"
+  },
+  {
+    "index": 1907,
+    "en": "unveil",
+    "ar": "ازاحة"
+  },
+  {
+    "index": 1908,
+    "en": "update",
+    "ar": "تحديث"
+  },
+  {
+    "index": 1909,
+    "en": "upgrade",
+    "ar": "ترقية"
+  },
+  {
+    "index": 1910,
+    "en": "uphold",
+    "ar": "دعم"
+  },
+  {
+    "index": 1911,
+    "en": "upon",
+    "ar": "على"
+  },
+  {
+    "index": 1912,
+    "en": "upper",
+    "ar": "علوي"
+  },
+  {
+    "index": 1913,
+    "en": "upset",
+    "ar": "منزعج"
+  },
+  {
+    "index": 1914,
+    "en": "urban",
+    "ar": "حضري"
+  },
+  {
+    "index": 1915,
+    "en": "urge",
+    "ar": "حث"
+  },
+  {
+    "index": 1916,
+    "en": "usage",
+    "ar": "استخدام"
+  },
+  {
+    "index": 1917,
+    "en": "use",
+    "ar": "استعمال"
+  },
+  {
+    "index": 1918,
+    "en": "used",
+    "ar": "مستعمل"
+  },
+  {
+    "index": 1919,
+    "en": "useful",
+    "ar": "مفيد"
+  },
+  {
+    "index": 1920,
+    "en": "useless",
+    "ar": "عديم"
+  },
+  {
+    "index": 1921,
+    "en": "usual",
+    "ar": "معتاد"
+  },
+  {
+    "index": 1922,
+    "en": "utility",
+    "ar": "منفعة"
+  },
+  {
+    "index": 1923,
+    "en": "vacant",
+    "ar": "شاغر"
+  },
+  {
+    "index": 1924,
+    "en": "vacuum",
+    "ar": "خواء"
+  },
+  {
+    "index": 1925,
+    "en": "vague",
+    "ar": "غامض"
+  },
+  {
+    "index": 1926,
+    "en": "valid",
+    "ar": "صالح"
+  },
+  {
+    "index": 1927,
+    "en": "valley",
+    "ar": "واد"
+  },
+  {
+    "index": 1928,
+    "en": "valve",
+    "ar": "صمام"
+  },
+  {
+    "index": 1929,
+    "en": "van",
+    "ar": "ناقلة"
+  },
+  {
+    "index": 1930,
+    "en": "vanish",
+    "ar": "يختفي"
+  },
+  {
+    "index": 1931,
+    "en": "vapor",
+    "ar": "بخار"
+  },
+  {
+    "index": 1932,
+    "en": "various",
+    "ar": "متنوع"
+  },
+  {
+    "index": 1933,
+    "en": "vast",
+    "ar": "شاسع"
+  },
+  {
+    "index": 1934,
+    "en": "vault",
+    "ar": "قبو"
+  },
+  {
+    "index": 1935,
+    "en": "vehicle",
+    "ar": "مركبة"
+  },
+  {
+    "index": 1936,
+    "en": "velvet",
+    "ar": "مخمل"
+  },
+  {
+    "index": 1937,
+    "en": "vendor",
+    "ar": "بائع"
+  },
+  {
+    "index": 1938,
+    "en": "venture",
+    "ar": "مغامرة"
+  },
+  {
+    "index": 1939,
+    "en": "venue",
+    "ar": "موقع"
+  },
+  {
+    "index": 1940,
+    "en": "verb",
+    "ar": "فعل"
+  },
+  {
+    "index": 1941,
+    "en": "verify",
+    "ar": "تحقق"
+  },
+  {
+    "index": 1942,
+    "en": "version",
+    "ar": "نسخة"
+  },
+  {
+    "index": 1943,
+    "en": "very",
+    "ar": "جدا"
+  },
+  {
+    "index": 1944,
+    "en": "vessel",
+    "ar": "وعاء"
+  },
+  {
+    "index": 1945,
+    "en": "veteran",
+    "ar": "مخضرم"
+  },
+  {
+    "index": 1946,
+    "en": "viable",
+    "ar": "قابل للتطبيق"
+  },
+  {
+    "index": 1947,
+    "en": "vibrant",
+    "ar": "نابض"
+  },
+  {
+    "index": 1948,
+    "en": "vicious",
+    "ar": "شرس"
+  },
+  {
+    "index": 1949,
+    "en": "victory",
+    "ar": "نصر"
+  },
+  {
+    "index": 1950,
+    "en": "video",
+    "ar": "فيديو"
+  },
+  {
+    "index": 1951,
+    "en": "view",
+    "ar": "منظر"
+  },
+  {
+    "index": 1952,
+    "en": "village",
+    "ar": "قرية"
+  },
+  {
+    "index": 1953,
+    "en": "vintage",
+    "ar": "عتيق"
+  },
+  {
+    "index": 1954,
+    "en": "violin",
+    "ar": "كمان"
+  },
+  {
+    "index": 1955,
+    "en": "virtual",
+    "ar": "افتراضي"
+  },
+  {
+    "index": 1956,
+    "en": "virus",
+    "ar": "فيروس"
+  },
+  {
+    "index": 1957,
+    "en": "visa",
+    "ar": "تاشيرة"
+  },
+  {
+    "index": 1958,
+    "en": "visit",
+    "ar": "زيارة"
+  },
+  {
+    "index": 1959,
+    "en": "visual",
+    "ar": "بصري"
+  },
+  {
+    "index": 1960,
+    "en": "vital",
+    "ar": "حيوي"
+  },
+  {
+    "index": 1961,
+    "en": "vivid",
+    "ar": "زاه"
+  },
+  {
+    "index": 1962,
+    "en": "vocal",
+    "ar": "صوتي"
+  },
+  {
+    "index": 1963,
+    "en": "voice",
+    "ar": "نطق"
+  },
+  {
+    "index": 1964,
+    "en": "void",
+    "ar": "فراغ"
+  },
+  {
+    "index": 1965,
+    "en": "volcano",
+    "ar": "بركان"
+  },
+  {
+    "index": 1966,
+    "en": "volume",
+    "ar": "سعة"
+  },
+  {
+    "index": 1967,
+    "en": "vote",
+    "ar": "تصويت"
+  },
+  {
+    "index": 1968,
+    "en": "voyage",
+    "ar": "سفرة"
+  },
+  {
+    "index": 1969,
+    "en": "wage",
+    "ar": "اجر"
+  },
+  {
+    "index": 1970,
+    "en": "wagon",
+    "ar": "قاطرة"
+  },
+  {
+    "index": 1971,
+    "en": "wait",
+    "ar": "ينتظر"
+  },
+  {
+    "index": 1972,
+    "en": "walk",
+    "ar": "مشي"
+  },
+  {
+    "index": 1973,
+    "en": "wall",
+    "ar": "جدار"
+  },
+  {
+    "index": 1974,
+    "en": "walnut",
+    "ar": "جوز"
+  },
+  {
+    "index": 1975,
+    "en": "want",
+    "ar": "يريد"
+  },
+  {
+    "index": 1976,
+    "en": "warfare",
+    "ar": "حرب"
+  },
+  {
+    "index": 1977,
+    "en": "warm",
+    "ar": "دافئ"
+  },
+  {
+    "index": 1978,
+    "en": "warrior",
+    "ar": "محارب"
+  },
+  {
+    "index": 1979,
+    "en": "wash",
+    "ar": "غسل"
+  },
+  {
+    "index": 1980,
+    "en": "wasp",
+    "ar": "دبور"
+  },
+  {
+    "index": 1981,
+    "en": "waste",
+    "ar": "هدر"
+  },
+  {
+    "index": 1982,
+    "en": "water",
+    "ar": "ماء"
+  },
+  {
+    "index": 1983,
+    "en": "wave",
+    "ar": "موجة"
+  },
+  {
+    "index": 1984,
+    "en": "way",
+    "ar": "نهج"
+  },
+  {
+    "index": 1985,
+    "en": "wealth",
+    "ar": "ثروة"
+  },
+  {
+    "index": 1986,
+    "en": "weapon",
+    "ar": "سلاح"
+  },
+  {
+    "index": 1987,
+    "en": "wear",
+    "ar": "لبس"
+  },
+  {
+    "index": 1988,
+    "en": "weasel",
+    "ar": "عرس"
+  },
+  {
+    "index": 1989,
+    "en": "weather",
+    "ar": "جو"
+  },
+  {
+    "index": 1990,
+    "en": "web",
+    "ar": "انترنت"
+  },
+  {
+    "index": 1991,
+    "en": "wedding",
+    "ar": "زفاف"
+  },
+  {
+    "index": 1992,
+    "en": "weekend",
+    "ar": "اجازة"
+  },
+  {
+    "index": 1993,
+    "en": "weird",
+    "ar": "غريب"
+  },
+  {
+    "index": 1994,
+    "en": "welcome",
+    "ar": "ترحيب"
+  },
+  {
+    "index": 1995,
+    "en": "west",
+    "ar": "غرب"
+  },
+  {
+    "index": 1996,
+    "en": "wet",
+    "ar": "مبلل"
+  },
+  {
+    "index": 1997,
+    "en": "whale",
+    "ar": "حوت"
+  },
+  {
+    "index": 1998,
+    "en": "what",
+    "ar": "ماذا"
+  },
+  {
+    "index": 1999,
+    "en": "wheat",
+    "ar": "قمح"
+  },
+  {
+    "index": 2000,
+    "en": "wheel",
+    "ar": "دولاب"
+  },
+  {
+    "index": 2001,
+    "en": "when",
+    "ar": "متى"
+  },
+  {
+    "index": 2002,
+    "en": "where",
+    "ar": "اين"
+  },
+  {
+    "index": 2003,
+    "en": "whip",
+    "ar": "سوط"
+  },
+  {
+    "index": 2004,
+    "en": "whisper",
+    "ar": "همس"
+  },
+  {
+    "index": 2005,
+    "en": "wide",
+    "ar": "عريض"
+  },
+  {
+    "index": 2006,
+    "en": "width",
+    "ar": "اتساع"
+  },
+  {
+    "index": 2007,
+    "en": "wife",
+    "ar": "زوجة"
+  },
+  {
+    "index": 2008,
+    "en": "wild",
+    "ar": "بري"
+  },
+  {
+    "index": 2009,
+    "en": "will",
+    "ar": "ارادة"
+  },
+  {
+    "index": 2010,
+    "en": "win",
+    "ar": "فوز"
+  },
+  {
+    "index": 2011,
+    "en": "window",
+    "ar": "نافذة"
+  },
+  {
+    "index": 2012,
+    "en": "wine",
+    "ar": "خمر"
+  },
+  {
+    "index": 2013,
+    "en": "wing",
+    "ar": "جناح"
+  },
+  {
+    "index": 2014,
+    "en": "wink",
+    "ar": "غمزة"
+  },
+  {
+    "index": 2015,
+    "en": "winner",
+    "ar": "فائز"
+  },
+  {
+    "index": 2016,
+    "en": "winter",
+    "ar": "شتاء"
+  },
+  {
+    "index": 2017,
+    "en": "wire",
+    "ar": "سلك"
+  },
+  {
+    "index": 2018,
+    "en": "wisdom",
+    "ar": "حكمة"
+  },
+  {
+    "index": 2019,
+    "en": "wise",
+    "ar": "حكيم"
+  },
+  {
+    "index": 2020,
+    "en": "wish",
+    "ar": "امنية"
+  },
+  {
+    "index": 2021,
+    "en": "witness",
+    "ar": "شاهد"
+  },
+  {
+    "index": 2022,
+    "en": "wolf",
+    "ar": "ذئب"
+  },
+  {
+    "index": 2023,
+    "en": "woman",
+    "ar": "امراة"
+  },
+  {
+    "index": 2024,
+    "en": "wonder",
+    "ar": "عجب"
+  },
+  {
+    "index": 2025,
+    "en": "wood",
+    "ar": "خشب"
+  },
+  {
+    "index": 2026,
+    "en": "wool",
+    "ar": "صوف"
+  },
+  {
+    "index": 2027,
+    "en": "word",
+    "ar": "كلمة"
+  },
+  {
+    "index": 2028,
+    "en": "work",
+    "ar": "شغل"
+  },
+  {
+    "index": 2029,
+    "en": "world",
+    "ar": "عالم"
+  },
+  {
+    "index": 2030,
+    "en": "worry",
+    "ar": "انشغال"
+  },
+  {
+    "index": 2031,
+    "en": "worth",
+    "ar": "قيمة"
+  },
+  {
+    "index": 2032,
+    "en": "wrap",
+    "ar": "تغليف"
+  },
+  {
+    "index": 2033,
+    "en": "wreck",
+    "ar": "حطام"
+  },
+  {
+    "index": 2034,
+    "en": "wrestle",
+    "ar": "مصارعة"
+  },
+  {
+    "index": 2035,
+    "en": "wrist",
+    "ar": "معصم"
+  },
+  {
+    "index": 2036,
+    "en": "write",
+    "ar": "كتب"
+  },
+  {
+    "index": 2037,
+    "en": "wrong",
+    "ar": "خاطئ"
+  },
+  {
+    "index": 2038,
+    "en": "yard",
+    "ar": "فناء"
+  },
+  {
+    "index": 2039,
+    "en": "year",
+    "ar": "سنة"
+  },
+  {
+    "index": 2040,
+    "en": "yellow",
+    "ar": "اصفر"
+  },
+  {
+    "index": 2041,
+    "en": "you",
+    "ar": "انت"
+  },
+  {
+    "index": 2042,
+    "en": "young",
+    "ar": "شاب"
+  },
+  {
+    "index": 2043,
+    "en": "youth",
+    "ar": "شباب"
+  },
+  {
+    "index": 2044,
+    "en": "zebra",
+    "ar": "حمار مخطط"
+  },
+  {
+    "index": 2045,
+    "en": "zero",
+    "ar": "صفر"
+  },
+  {
+    "index": 2046,
+    "en": "zone",
+    "ar": "نطاق"
+  },
+  {
+    "index": 2047,
+    "en": "zoo",
+    "ar": "حديقة حيوان"
+  }
+]
