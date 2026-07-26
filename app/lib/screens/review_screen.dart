@@ -5,9 +5,11 @@ import 'package:qr_flutter/qr_flutter.dart';
 
 import '../core/theme/clay.dart';
 import '../core/theme/tokens.dart';
+import '../data/card_pdf.dart';
 import '../data/khazna.dart';
 import '../state/session.dart';
 import '../widgets/step_bar.dart';
+import 'verify_screen.dart';
 
 /// شاشة المراجعة — تصفّح المحافظ المولّدة، عرض الكلمات (إنجليزي + عربي خزنة)
 /// والعناوين وأكواد QR، مع حذف وطباعة.
@@ -57,10 +59,22 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
               const SizedBox(height: 10),
               GoldButton(
                 label: '🖨️  طباعة / مشاركة PDF',
-                onTap: () {
-                  ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-                      content: Text('الطباعة تُضاف في الخطوة التالية')));
+                onTap: () async {
+                  try {
+                    await sharePrintPdf(cards);
+                  } catch (e) {
+                    if (context.mounted) {
+                      ScaffoldMessenger.of(context).showSnackBar(
+                          SnackBar(content: Text('تعذّرت الطباعة: $e')));
+                    }
+                  }
                 },
+              ),
+              const SizedBox(height: 8),
+              GhostButton(
+                label: 'تحقّق من نسختي',
+                onTap: () => Navigator.push(context,
+                    MaterialPageRoute(builder: (_) => const VerifyScreen())),
               ),
             ],
           ),
