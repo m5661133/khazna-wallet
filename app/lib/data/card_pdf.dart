@@ -7,154 +7,56 @@ import 'package:printing/printing.dart';
 
 import 'khazna.dart';
 
-/// يبني مستند PDF لبطاقات المحافظ — **بطاقتان في صفحة A4**.
-/// كل بطاقة: الاسم، الكلمات (إنجليزي + عربي خزنة)، عنوانا الشبكتين مع QR،
-/// قسم قصّ لكلمة السرّ، وتحذير أمان. خط أحادي المسافة يميّز 0/O و 1/l.
+// ألوان الطباعة (هوية قسط الذهبية على ورق أبيض)
+const _gold = PdfColor.fromInt(0xFFB8912B);
+const _goldDeep = PdfColor.fromInt(0xFF8A6A2E);
+const _ink = PdfColor.fromInt(0xFF1A1A1A);
+const _line = PdfColor.fromInt(0xFFE0D6BE);
+const _faint = PdfColor.fromInt(0xFFF3EEDF);
+const _red = PdfColor.fromInt(0xFFB0453E);
+const _grey = PdfColor.fromInt(0xFF6B6B6B);
+
+/// يبني مستند PDF لبطاقات المحافظ.
+/// - محفظة واحدة → تخطيط غنيّ في صفحة كاملة.
+/// - أكثر من محفظة → تخطيط مدمج (نفس المعلومات مصغّرة) يتدفّق ويملأ كل صفحة.
+///
+/// كل بطاقة تحمل: باركود عبارة الاسترجاع كاملة، الكلمات (إنجليزي + عربي خزنة)،
+/// ولكل شبكة: عنوان التحويل (QR) والمفتاح الخاص (QR). خطوط مضمّنة بلا جلب شبكي.
 Future<Uint8List> buildWalletsPdf(List<WalletCard> cards) async {
   final doc = pw.Document(title: 'حِرز — بطاقات المحافظ');
 
-  // خطوط مضمّنة (بلا أي جلب شبكي — وعد العزل):
-  // العربية عبر Amiri المضمّن، واللاتيني/التقني عبر Courier المدمج في pdf.
-  final amiriBold =
-      pw.Font.ttf(await rootBundle.load('assets/fonts/Amiri-Bold.ttf'));
-  final ar = pw.Font.ttf(await rootBundle.load('assets/fonts/Amiri-Regular.ttf'));
+  final amiri = pw.Font.ttf(await rootBundle.load('assets/fonts/Amiri-Regular.ttf'));
+  final amiriBold = pw.Font.ttf(await rootBundle.load('assets/fonts/Amiri-Bold.ttf'));
   final mono = pw.Font.courier();
 
-  const gold = PdfColor.fromInt(0xFFB8912B);
-  const ink = PdfColor.fromInt(0xFF1A1A1A);
-  const line = PdfColor.fromInt(0xFFE0D6BE);
-  const red = PdfColor.fromInt(0xFFB0453E);
+  final b = _CardBuilder(amiri: amiri, amiriBold: amiriBold, mono: mono);
 
-  pw.Widget wordCell(int n, String en) {
-    final arWord = Khazna.instance.arabicForEnglish(en) ?? '';
-    return pw.Expanded(
-      child: pw.Container(
-        decoration: pw.BoxDecoration(
-          border: pw.Border.all(color: const PdfColor.fromInt(0xFFF0EAD8)),
-          borderRadius: pw.BorderRadius.circular(4),
-        ),
-        margin: const pw.EdgeInsets.all(2),
-        padding: const pw.EdgeInsets.symmetric(horizontal: 5, vertical: 3),
-        child: pw.Row(children: [
-          pw.Text('$n', style: pw.TextStyle(font: mono, fontSize: 7, color: gold)),
-          pw.SizedBox(width: 4),
-          pw.Text(en, style: pw.TextStyle(font: mono, fontSize: 8, color: ink)),
-          pw.Spacer(),
-          pw.Text(arWord,
-              style: pw.TextStyle(font: ar, fontSize: 8, color: const PdfColor.fromInt(0xFF6B6B6B)),
-              textDirection: pw.TextDirection.rtl),
-        ]),
-      ),
-    );
-  }
-
-  // شبكة الكلمات كصفوف يدوية (3 أعمدة) — pw.GridView لا يُرسَم داخل Column.
-  pw.Widget wordsGrid(List<String> words) {
-    final rows = <pw.Widget>[];
-    for (var r = 0; r * 3 < words.length; r++) {
-      rows.add(pw.Row(children: [
-        for (var c = 0; c < 3; c++)
-          if (r * 3 + c < words.length)
-            wordCell(r * 3 + c + 1, words[r * 3 + c])
-          else
-            pw.Expanded(child: pw.SizedBox()),
-      ]));
-    }
-    return pw.Column(children: rows);
-  }
-
-  pw.Widget addrRow(DerivedAccount acc) {
-    final isBtc = acc.network == HirzNetwork.bitcoin;
-    final label = isBtc ? 'عنوان بتكوين' : 'عنوان EVM / Base';
-    final qr = isBtc ? 'bitcoin:${acc.address}' : 'ethereum:${acc.address}';
-    return pw.Container(
-      decoration: const pw.BoxDecoration(
-          border: pw.Border(top: pw.BorderSide(color: line))),
-      padding: const pw.EdgeInsets.only(top: 6),
-      margin: const pw.EdgeInsets.only(top: 6),
-      child: pw.Row(crossAxisAlignment: pw.CrossAxisAlignment.center, children: [
-        pw.BarcodeWidget(
-          barcode: pw.Barcode.qrCode(),
-          data: qr,
-          width: 46,
-          height: 46,
-        ),
-        pw.SizedBox(width: 8),
-        pw.Expanded(
-          child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
-            pw.Text('$label — ${acc.derivationPath}',
-                style: pw.TextStyle(font: amiriBold, fontSize: 8, color: gold),
-                textDirection: pw.TextDirection.rtl),
-            pw.SizedBox(height: 2),
-            pw.Text(acc.address,
-                style: pw.TextStyle(font: mono, fontSize: 7.5, color: ink)),
-          ]),
-        ),
-      ]),
-    );
-  }
-
-  pw.Widget card(WalletCard c, int index) {
-    final words = c.mnemonic.split(' ');
-    return pw.Container(
-      decoration: pw.BoxDecoration(
-        border: pw.Border.all(color: line, width: 1.5),
-        borderRadius: pw.BorderRadius.circular(8),
-      ),
-      padding: const pw.EdgeInsets.all(16),
-      child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.stretch, children: [
-        // رأس البطاقة
-        pw.Container(
-          decoration: const pw.BoxDecoration(
-              border: pw.Border(bottom: pw.BorderSide(color: line))),
-          padding: const pw.EdgeInsets.only(bottom: 8),
-          child: pw.Row(mainAxisAlignment: pw.MainAxisAlignment.spaceBetween, children: [
-            pw.Text(c.label,
-                style: pw.TextStyle(font: amiriBold, fontSize: 15, color: const PdfColor.fromInt(0xFF8A6A2E)),
-                textDirection: pw.TextDirection.rtl),
-            pw.Text('حِرز · HIRZ · محفظة ${index + 1}',
-                style: pw.TextStyle(font: amiriBold, fontSize: 10, color: gold),
-                textDirection: pw.TextDirection.rtl),
-          ]),
-        ),
-        pw.SizedBox(height: 10),
-        wordsGrid(words),
-        pw.SizedBox(height: 8),
-        for (final acc in c.accounts) addrRow(acc),
-        // قسم القصّ لكلمة السرّ
-        if (c.passphrase != null) ...[
-          pw.SizedBox(height: 10),
-          pw.Text('✂ - - - - قُصّ هنا · كلمة السرّ: ${c.passphrase} — احفظها في مكان مختلف - - - -',
-              style: pw.TextStyle(font: mono, fontSize: 8, color: gold),
-              textDirection: pw.TextDirection.rtl),
-        ],
-        pw.SizedBox(height: 8),
-        pw.Text(
-          'من يملك هذه الورقة يملك المال. لا تصوّرها ولا ترفعها على أي جهاز متصل. الاسترجاع بالكلمات الإنجليزية — العربية للفهم.',
-          style: pw.TextStyle(font: ar, fontSize: 7.5, color: red),
-          textAlign: pw.TextAlign.center,
-          textDirection: pw.TextDirection.rtl,
-        ),
-      ]),
-    );
-  }
-
-  // بطاقتان في كل صفحة A4
-  for (var i = 0; i < cards.length; i += 2) {
-    final pair = cards.skip(i).take(2).toList();
+  if (cards.length == 1) {
     doc.addPage(pw.Page(
       pageFormat: PdfPageFormat.a4,
-      margin: const pw.EdgeInsets.all(28),
-      build: (ctx) => pw.Column(children: [
-        card(pair[0], i),
-        if (pair.length > 1) ...[
-          pw.SizedBox(height: 16),
-          card(pair[1], i + 1),
-        ],
-      ]),
+      margin: const pw.EdgeInsets.all(30),
+      build: (_) => b.richCard(cards.first, 0),
     ));
+  } else {
+    // محفظتان في كل صفحة — بطاقات كاملة لا تنقسم بين الصفحات
+    // (كلمات محفظة يجب ألا تُفصَل عن مفاتيحها).
+    const perPage = 2;
+    for (var i = 0; i < cards.length; i += perPage) {
+      final group = <pw.Widget>[];
+      for (var j = i; j < i + perPage && j < cards.length; j++) {
+        if (j > i) group.add(pw.SizedBox(height: 16));
+        group.add(b.denseCard(cards[j], j));
+      }
+      doc.addPage(pw.Page(
+        pageFormat: PdfPageFormat.a4,
+        margin: const pw.EdgeInsets.all(28),
+        build: (_) => pw.Column(
+          crossAxisAlignment: pw.CrossAxisAlignment.stretch,
+          children: group,
+        ),
+      ));
+    }
   }
-
   return doc.save();
 }
 
@@ -162,4 +64,202 @@ Future<Uint8List> buildWalletsPdf(List<WalletCard> cards) async {
 Future<void> sharePrintPdf(List<WalletCard> cards) async {
   final bytes = await buildWalletsPdf(cards);
   await Printing.sharePdf(bytes: bytes, filename: 'hirz-wallets.pdf');
+}
+
+class _CardBuilder {
+  _CardBuilder({required this.amiri, required this.amiriBold, required this.mono});
+  final pw.Font amiri, amiriBold, mono;
+
+  pw.Widget _ar(String s, {double size = 9, PdfColor c = _ink, bool bold = false}) =>
+      pw.Text(s,
+          style: pw.TextStyle(font: bold ? amiriBold : amiri, fontSize: size, color: c),
+          textDirection: pw.TextDirection.rtl);
+
+  pw.Widget _m(String s, {double size = 9, PdfColor c = _ink}) =>
+      pw.Text(s, style: pw.TextStyle(font: mono, fontSize: size, color: c));
+
+  pw.Widget _qr(String data, double sz) =>
+      pw.BarcodeWidget(barcode: pw.Barcode.qrCode(), data: data, width: sz, height: sz);
+
+  String _arabicOf(String en) => Khazna.instance.arabicForEnglish(en) ?? '';
+
+  /// شبكة الكلمات كصفوف يدوية (3 أعمدة) — pw.GridView لا يُرسَم داخل Column.
+  pw.Widget _wordsGrid(List<String> words, {double fs = 8}) {
+    final rows = <pw.Widget>[];
+    for (var r = 0; r * 3 < words.length; r++) {
+      rows.add(pw.Row(children: [
+        for (var c = 0; c < 3; c++)
+          if (r * 3 + c < words.length)
+            pw.Expanded(
+              child: pw.Container(
+                decoration: pw.BoxDecoration(
+                    border: pw.Border.all(color: _line),
+                    borderRadius: pw.BorderRadius.circular(4)),
+                margin: const pw.EdgeInsets.all(2),
+                padding: const pw.EdgeInsets.symmetric(horizontal: 5, vertical: 4),
+                child: pw.Row(children: [
+                  _m('${r * 3 + c + 1}', size: fs - 1, c: _gold),
+                  pw.SizedBox(width: 4),
+                  _m(words[r * 3 + c], size: fs, c: _ink),
+                  pw.Spacer(),
+                  _ar(_arabicOf(words[r * 3 + c]), size: fs, c: _grey),
+                ]),
+              ),
+            )
+          else
+            pw.Expanded(child: pw.SizedBox()),
+      ]));
+    }
+    return pw.Column(children: rows);
+  }
+
+  // ── التخطيط الغني (محفظة/صفحة) ──
+
+  pw.Widget _qrRow(String label, String value, String qrData, double qsz) => pw.Row(
+        crossAxisAlignment: pw.CrossAxisAlignment.center,
+        children: [
+          _qr(qrData, qsz),
+          pw.SizedBox(width: 8),
+          pw.Expanded(
+            child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
+              _ar(label, size: 8.5, c: _goldDeep, bold: true),
+              pw.SizedBox(height: 2),
+              _m(value, size: 7.5, c: _ink),
+            ]),
+          ),
+        ],
+      );
+
+  pw.Widget _netBlock(DerivedAccount a) {
+    final isBtc = a.network == HirzNetwork.bitcoin;
+    final title = isBtc ? 'بتكوين — ${a.derivationPath}' : 'EVM / Base — ${a.derivationPath}';
+    final addrQr = isBtc ? 'bitcoin:${a.address}' : 'ethereum:${a.address}';
+    return pw.Container(
+      margin: const pw.EdgeInsets.only(top: 8),
+      padding: const pw.EdgeInsets.all(9),
+      decoration: pw.BoxDecoration(color: _faint, borderRadius: pw.BorderRadius.circular(6)),
+      child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.stretch, children: [
+        _ar(title, size: 9.5, c: _goldDeep, bold: true),
+        pw.SizedBox(height: 6),
+        _qrRow('عنوان التحويل (للاستقبال)', a.address, addrQr, 46),
+        pw.Divider(color: _line, height: 12),
+        _qrRow('المفتاح الخاص (لا تشاركه)', a.privateKey, a.privateKey, 46),
+      ]),
+    );
+  }
+
+  pw.Widget richCard(WalletCard c, int idx) {
+    final words = c.mnemonic.split(' ');
+    return pw.Container(
+      decoration: pw.BoxDecoration(
+          border: pw.Border.all(color: _line, width: 1.5),
+          borderRadius: pw.BorderRadius.circular(9)),
+      padding: const pw.EdgeInsets.all(16),
+      child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.stretch, children: [
+        pw.Container(
+          decoration: const pw.BoxDecoration(border: pw.Border(bottom: pw.BorderSide(color: _line))),
+          padding: const pw.EdgeInsets.only(bottom: 8),
+          child: pw.Row(mainAxisAlignment: pw.MainAxisAlignment.spaceBetween, children: [
+            _ar(c.label, size: 15, c: _goldDeep, bold: true),
+            _ar('حِرز · HIRZ · محفظة ${idx + 1}', size: 10, c: _gold, bold: true),
+          ]),
+        ),
+        pw.SizedBox(height: 10),
+        pw.Row(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
+          pw.Expanded(
+            child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.stretch, children: [
+              _ar('عبارة الاسترجاع — ${words.length} كلمة', size: 10, c: _goldDeep, bold: true),
+              pw.SizedBox(height: 6),
+              _wordsGrid(words, fs: 8.5),
+            ]),
+          ),
+          pw.SizedBox(width: 10),
+          pw.Column(children: [
+            _qr(c.mnemonic, 78),
+            pw.SizedBox(height: 3),
+            _ar('امسح الكلمات', size: 7, c: _goldDeep),
+          ]),
+        ]),
+        for (final a in c.accounts) _netBlock(a),
+        if (c.passphrase != null) ...[
+          pw.SizedBox(height: 8),
+          _ar('✂ - - - قُصّ · كلمة السرّ: ${c.passphrase} — احفظها منفصلة - - -',
+              size: 8, c: _gold),
+        ],
+        pw.SizedBox(height: 8),
+        _ar(
+            'من يملك هذه الورقة يملك المال. لا تصوّرها ولا ترفعها على أي جهاز متصل. الاسترجاع بالكلمات الإنجليزية — العربية للفهم.',
+            size: 7.5,
+            c: _red),
+      ]),
+    );
+  }
+
+  // ── التخطيط المدمج (عدة محافظ/صفحة، نفس المعلومات مصغّرة) ──
+
+  pw.Widget _miniQr(String label, String value, String qrData, PdfColor lc) => pw.Expanded(
+        child: pw.Row(crossAxisAlignment: pw.CrossAxisAlignment.center, children: [
+          _qr(qrData, 30),
+          pw.SizedBox(width: 4),
+          pw.Expanded(
+            child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
+              _ar(label, size: 6.5, c: lc, bold: true),
+              _m(value, size: 5),
+            ]),
+          ),
+        ]),
+      );
+
+  pw.Widget _denseNet(DerivedAccount a) {
+    final isBtc = a.network == HirzNetwork.bitcoin;
+    final title = isBtc ? 'BTC — ${a.derivationPath}' : 'EVM/Base — ${a.derivationPath}';
+    final addrQr = isBtc ? 'bitcoin:${a.address}' : 'ethereum:${a.address}';
+    return pw.Container(
+      margin: const pw.EdgeInsets.only(top: 5),
+      padding: const pw.EdgeInsets.all(6),
+      decoration: pw.BoxDecoration(color: _faint, borderRadius: pw.BorderRadius.circular(5)),
+      child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.stretch, children: [
+        _ar(title, size: 7.5, c: _goldDeep, bold: true),
+        pw.SizedBox(height: 4),
+        pw.Row(children: [
+          _miniQr('عنوان التحويل', a.address, addrQr, _goldDeep),
+          pw.SizedBox(width: 8),
+          _miniQr('المفتاح الخاص', a.privateKey, a.privateKey, _red),
+        ]),
+      ]),
+    );
+  }
+
+  pw.Widget denseCard(WalletCard c, int idx) {
+    final words = c.mnemonic.split(' ');
+    return pw.Container(
+      decoration: pw.BoxDecoration(
+          border: pw.Border.all(color: _line, width: 1.2),
+          borderRadius: pw.BorderRadius.circular(8)),
+      padding: const pw.EdgeInsets.all(11),
+      child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.stretch, children: [
+        pw.Row(mainAxisAlignment: pw.MainAxisAlignment.spaceBetween, children: [
+          _ar(c.label, size: 12, c: _goldDeep, bold: true),
+          _ar('حِرز · محفظة ${idx + 1}', size: 8, c: _gold, bold: true),
+        ]),
+        pw.Divider(color: _line, height: 8),
+        pw.Row(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
+          pw.Expanded(child: _wordsGrid(words, fs: 7)),
+          pw.SizedBox(width: 6),
+          pw.Column(children: [
+            _qr(c.mnemonic, 46),
+            pw.SizedBox(height: 1),
+            _ar('الكلمات', size: 5.5, c: _goldDeep),
+          ]),
+        ]),
+        for (final a in c.accounts) _denseNet(a),
+        if (c.passphrase != null) ...[
+          pw.SizedBox(height: 4),
+          _ar('✂ كلمة السرّ: ${c.passphrase} — احفظها منفصلة', size: 6.5, c: _gold),
+        ],
+        pw.SizedBox(height: 4),
+        _ar('من يملك هذه الورقة يملك المال. لا تصوّرها. الاسترجاع بالإنجليزية.', size: 6.5, c: _red),
+      ]),
+    );
+  }
 }
