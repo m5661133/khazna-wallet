@@ -6,6 +6,7 @@ import '../core/theme/tokens.dart';
 import '../state/session.dart';
 import '../widgets/step_bar.dart';
 import 'coin_toss_screen.dart';
+import 'recovery_screen.dart';
 import 'review_screen.dart';
 
 /// شاشة مصدر العشوائية — النظام (افتراضي) / القرعة / وضع محترف.
@@ -17,17 +18,54 @@ class EntropyScreen extends ConsumerStatefulWidget {
 }
 
 class _EntropyScreenState extends ConsumerState<EntropyScreen> {
-  int _selected = 0; // 0=النظام · 1=القرعة
+  int _selected = 0; // 0=النظام · 1=القرعة · 2=وضع محترف
 
   void _proceed() {
     if (_selected == 1) {
       Navigator.push(context, MaterialPageRoute(builder: (_) => const CoinTossScreen()));
       return;
     }
+    if (_selected == 2) {
+      Navigator.push(context,
+          MaterialPageRoute(builder: (_) => const RecoveryScreen(professional: true)));
+      return;
+    }
     // النظام: توليد مباشر
     final cfg = ref.read(setupProvider);
     ref.read(walletSessionProvider.notifier).generate(count: cfg.walletCount, words: cfg.words);
     Navigator.push(context, MaterialPageRoute(builder: (_) => const ReviewScreen()));
+  }
+
+  /// بوابة تحذير قبل الوضع المحترف — يجب تأكيد واعٍ.
+  Future<void> _openProfessionalGate() async {
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (_) => Directionality(
+        textDirection: TextDirection.rtl,
+        child: AlertDialog(
+          backgroundColor: HZ.cream,
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+          title: Text('تحذير — الوضع المحترف', style: HZ.serif(size: 20, c: HZ.danger)),
+          content: Text(
+            'اختيار كلمات سهلة التوقّع من أشهر أسباب سرقة المال. عقلك ليس عشوائياً — '
+            'ما يخطر ببالك يخطر ببال غيرك. لا تستخدم هذا إلا إن كنت تعرف تماماً ما تفعله.',
+            style: HZ.sans(size: 13, c: HZ.ink),
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(context, false),
+              child: Text('رجوع', style: HZ.sans(size: 14, c: HZ.muted)),
+            ),
+            TextButton(
+              onPressed: () => Navigator.pop(context, true),
+              child: Text('أفهم المخاطر — متابعة',
+                  style: HZ.sans(size: 14, w: FontWeight.w700, c: HZ.danger)),
+            ),
+          ],
+        ),
+      ),
+    );
+    if (ok == true) setState(() => _selected = 2);
   }
 
   @override
@@ -70,17 +108,22 @@ class _EntropyScreenState extends ConsumerState<EntropyScreen> {
                 selected: _selected == 1,
                 onTap: () => setState(() => _selected = 1),
               ),
-              const _Option(
+              _Option(
                 icon: '⚙️',
                 title: 'وضع محترف — اختيار الكلمات يدوياً 🔒',
                 warn:
                     'اختيار كلمات سهلة التوقّع من أشهر أسباب سرقة المال. عقلك ليس عشوائياً — ما يخطر ببالك يخطر ببال غيرك.',
-                soon: true,
+                selected: _selected == 2,
+                onTap: _openProfessionalGate,
               ),
 
               const Spacer(),
               GoldButton(
-                label: _selected == 1 ? 'ابدأ القرعة' : 'ولِّد المحافظ',
+                label: switch (_selected) {
+                  1 => 'ابدأ القرعة',
+                  2 => 'أدخِل كلماتك',
+                  _ => 'ولِّد المحافظ',
+                },
                 icon: Icons.arrow_back,
                 onTap: _proceed,
               ),
@@ -100,13 +143,12 @@ class _Option extends StatelessWidget {
     this.badge,
     this.warn,
     this.selected = false,
-    this.soon = false,
     this.onTap,
   });
 
   final String icon, title;
   final String? body, badge, warn;
-  final bool selected, soon;
+  final bool selected;
   final VoidCallback? onTap;
 
   @override
@@ -147,10 +189,6 @@ class _Option extends StatelessWidget {
                       if (badge != null) ...[
                         const SizedBox(width: 8),
                         _chip(badge!, HZ.success),
-                      ],
-                      if (soon) ...[
-                        const SizedBox(width: 8),
-                        _chip('قريباً', HZ.muted),
                       ],
                     ],
                   ),

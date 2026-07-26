@@ -111,6 +111,9 @@ class _VerifyScreenState extends ConsumerState<VerifyScreen> {
                       controller: _input,
                       autofocus: true,
                       textAlign: TextAlign.center,
+                      autocorrect: false,
+                      enableSuggestions: false,
+                      textCapitalization: TextCapitalization.none,
                       onSubmitted: (_) => _check(),
                       style: HZ.mono(size: 17),
                       decoration: const InputDecoration(

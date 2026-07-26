@@ -12,7 +12,11 @@ import 'review_screen.dart';
 /// العربية ممكنة لأن خزنة مُجمّدة 1:1؛ تُحوّل كل كلمة عربية إلى الإنجليزية
 /// المعيارية ثم يُتحقّق من checksum عبر النواة (`generateFromMnemonic`).
 class RecoveryScreen extends ConsumerStatefulWidget {
-  const RecoveryScreen({super.key});
+  const RecoveryScreen({super.key, this.professional = false});
+
+  /// وضع محترف: إنشاء محفظة بكلمات يختارها المستخدم (بدل استرجاع موجودة).
+  /// وظيفياً متطابقان: إدخال + تخمين + تحقّق checksum؛ يختلف العنوان فقط.
+  final bool professional;
 
   @override
   ConsumerState<RecoveryScreen> createState() => _RecoveryScreenState();
@@ -76,7 +80,8 @@ class _RecoveryScreenState extends ConsumerState<RecoveryScreen> {
       english.add(en);
     }
     try {
-      ref.read(walletSessionProvider.notifier).restore(english.join(' '));
+      ref.read(walletSessionProvider.notifier).restore(english.join(' '),
+          label: widget.professional ? 'محفظة مختارة' : 'محفظة مسترجَعة');
       Navigator.pushReplacement(
           context, MaterialPageRoute(builder: (_) => const ReviewScreen()));
     } catch (_) {
@@ -103,9 +108,13 @@ class _RecoveryScreenState extends ConsumerState<RecoveryScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Text('استرجاع محفظة', style: HZ.serif(size: 27)),
+              Text(widget.professional ? 'كلمات مختارة' : 'استرجاع محفظة',
+                  style: HZ.serif(size: 27)),
               const SizedBox(height: 3),
-              Text('اكتب كلماتك؛ التطبيق يخمّن لتسرّع الكتابة. لا تُحفَظ ولا تُرسَل.',
+              Text(
+                  widget.professional
+                      ? 'أدخِل كلماتك المختارة؛ يجب أن يصحّ رقم التحقّق (checksum).'
+                      : 'اكتب كلماتك؛ التطبيق يخمّن لتسرّع الكتابة. لا تُحفَظ ولا تُرسَل.',
                   style: HZ.sans(size: 13, c: HZ.muted)),
               const SizedBox(height: 14),
 
@@ -193,6 +202,14 @@ class _RecoveryScreenState extends ConsumerState<RecoveryScreen> {
                         child: TextField(
                           controller: _input,
                           autofocus: true,
+                          // حرج: تعطيل تصحيح iOS/كبر الأحرف — وإلا يبدّل كلمات
+                          // الاسترجاع صامتاً (aban→Anna) فيضيع المال.
+                          autocorrect: false,
+                          enableSuggestions: false,
+                          textCapitalization: TextCapitalization.none,
+                          keyboardType: _arabic
+                              ? TextInputType.text
+                              : TextInputType.visiblePassword,
                           onChanged: (_) => setState(() {}),
                           onSubmitted: (_) {
                             if (_suggestions.isNotEmpty) _pick(_suggestions.first);
@@ -226,7 +243,7 @@ class _RecoveryScreenState extends ConsumerState<RecoveryScreen> {
               ),
               const SizedBox(height: 12),
               GoldButton(
-                label: 'استرجع واعرض العناوين',
+                label: widget.professional ? 'أنشئ واعرض العناوين' : 'استرجع واعرض العناوين',
                 icon: Icons.arrow_back,
                 onTap: _complete ? _restore : null,
               ),
