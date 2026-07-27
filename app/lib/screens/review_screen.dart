@@ -246,21 +246,28 @@ class _NetworkBlock extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 10),
-          _KeyRow(
-            label: 'عنوان التحويل (للاستقبال)',
-            value: acc.address,
-            qrData: addrQr,
-            danger: false,
-          ),
-          const Padding(
-            padding: EdgeInsets.symmetric(vertical: 9),
-            child: Divider(height: 1, color: HZ.line),
-          ),
-          _KeyRow(
-            label: 'المفتاح الخاص (لا تشاركه)',
-            value: acc.privateKey,
-            qrData: acc.privateKey,
-            danger: true,
+          // باركودان جنباً لجنب (استلام · مفتاح) لمنع تداخل المسح
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Expanded(
+                child: _KeyCol(
+                  label: 'عنوان التحويل\n(للاستقبال)',
+                  value: acc.address,
+                  qrData: addrQr,
+                  danger: false,
+                ),
+              ),
+              const SizedBox(width: 16),
+              Expanded(
+                child: _KeyCol(
+                  label: 'المفتاح الخاص\n(لا تشاركه)',
+                  value: acc.privateKey,
+                  qrData: acc.privateKey,
+                  danger: true,
+                ),
+              ),
+            ],
           ),
         ],
       ),
@@ -268,9 +275,9 @@ class _NetworkBlock extends StatelessWidget {
   }
 }
 
-/// صف عنوان/مفتاح — QR + تسمية + قيمة مختصرة.
-class _KeyRow extends StatelessWidget {
-  const _KeyRow({
+/// عمود عنوان/مفتاح — QR فوق التسمية فوق القيمة المختصرة (للتجاور الأفقي).
+class _KeyCol extends StatelessWidget {
+  const _KeyCol({
     required this.label,
     required this.value,
     required this.qrData,
@@ -281,27 +288,20 @@ class _KeyRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Row(
+    return Column(
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
-        _QrTile(data: qrData, size: 44),
-        const SizedBox(width: 11),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(label,
-                  style: HZ.sans(
-                      size: 11, w: FontWeight.w600, c: danger ? HZ.danger : HZ.muted)),
-              const SizedBox(height: 2),
-              Text(_short(value), style: HZ.mono(size: 11, c: HZ.ink)),
-            ],
-          ),
-        ),
+        _QrTile(data: qrData, size: 60),
+        const SizedBox(height: 6),
+        Text(label,
+            textAlign: TextAlign.center,
+            style: HZ.sans(size: 10.5, w: FontWeight.w600, c: danger ? HZ.danger : HZ.muted)),
+        const SizedBox(height: 3),
+        Text(_short(value), style: HZ.mono(size: 10, c: HZ.ink), textAlign: TextAlign.center),
       ],
     );
   }
 
   static String _short(String a) =>
-      a.length > 24 ? '${a.substring(0, 15)}…${a.substring(a.length - 6)}' : a;
+      a.length > 16 ? '${a.substring(0, 9)}…${a.substring(a.length - 5)}' : a;
 }

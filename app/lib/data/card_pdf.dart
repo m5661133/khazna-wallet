@@ -115,19 +115,19 @@ class _CardBuilder {
 
   // ── التخطيط الغني (محفظة/صفحة) ──
 
-  pw.Widget _qrRow(String label, String value, String qrData, double qsz) => pw.Row(
-        crossAxisAlignment: pw.CrossAxisAlignment.center,
-        children: [
-          _qr(qrData, qsz),
-          pw.SizedBox(width: 8),
-          pw.Expanded(
-            child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
-              _ar(label, size: 8.5, c: _goldDeep, bold: true),
-              pw.SizedBox(height: 2),
-              _m(value, size: 7.5, c: _ink),
-            ]),
-          ),
-        ],
+  /// عمود QR واحد (باركود فوق التسمية فوق القيمة) — للتجاور الأفقي.
+  pw.Widget _qrCol(String label, String value, String qrData, double qsz,
+          {PdfColor labelColor = _goldDeep}) =>
+      pw.Expanded(
+        child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
+          pw.Row(crossAxisAlignment: pw.CrossAxisAlignment.center, children: [
+            _qr(qrData, qsz),
+            pw.SizedBox(width: 7),
+            pw.Expanded(child: _ar(label, size: 8, c: labelColor, bold: true)),
+          ]),
+          pw.SizedBox(height: 3),
+          _m(value, size: 6.5, c: _ink),
+        ]),
       );
 
   pw.Widget _netBlock(DerivedAccount a) {
@@ -141,9 +141,12 @@ class _CardBuilder {
       child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.stretch, children: [
         _ar(title, size: 9.5, c: _goldDeep, bold: true),
         pw.SizedBox(height: 6),
-        _qrRow('عنوان التحويل (للاستقبال)', a.address, addrQr, 46),
-        pw.Divider(color: _line, height: 12),
-        _qrRow('المفتاح الخاص (لا تشاركه)', a.privateKey, a.privateKey, 46),
+        // باركودان جنباً لجنب (استلام يسار · مفتاح يمين) لمنع تداخل المسح
+        pw.Row(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
+          _qrCol('عنوان التحويل (للاستقبال)', a.address, addrQr, 46),
+          pw.Container(width: 1, height: 54, color: _line, margin: const pw.EdgeInsets.symmetric(horizontal: 8)),
+          _qrCol('المفتاح الخاص (لا تشاركه)', a.privateKey, a.privateKey, 46, labelColor: _red),
+        ]),
       ]),
     );
   }

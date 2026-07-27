@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:hirz_core/hirz_core.dart';
 
 import '../core/theme/clay.dart';
 import '../core/theme/tokens.dart';
@@ -30,9 +31,40 @@ class _RecoveryScreenState extends ConsumerState<RecoveryScreen> {
   String _error = '';
 
   Khazna get _kh => Khazna.instance;
+  final _mnemonic = MnemonicService(WordList.english());
 
-  List<String> get _suggestions =>
-      _kh.suggest(_input.text, arabic: _arabic, limit: 3);
+  /// هل نحن على الكلمة الأخيرة في الوضع المحترف؟
+  /// عندها نُقيّد الاقتراحات على ما يُكمّل checksum صحيحاً، فلا يظهر خطأ.
+  bool get _lastWordProfessional =>
+      widget.professional && _words.length == _wordCount - 1;
+
+  List<String> get _suggestions {
+    if (_lastWordProfessional) return _validLastWords();
+    return _kh.suggest(_input.text, arabic: _arabic, limit: 3);
+  }
+
+  /// اقتراحات الكلمة الأخيرة التي تُنتج عبارة صالحة (checksum صحيح).
+  List<String> _validLastWords() {
+    final prefix = _input.text.trim();
+    if (prefix.isEmpty) return const [];
+    // الكلمات الإنجليزية للـ (n-1) المُدخَلة
+    final prior = <String>[];
+    for (final w in _words) {
+      final en = _arabic ? _kh.englishForArabic(w) : w;
+      if (en == null) return const [];
+      prior.add(en);
+    }
+    final out = <String>[];
+    for (final cand in _kh.suggest(prefix, arabic: _arabic, limit: 2048)) {
+      final en = _arabic ? _kh.englishForArabic(cand) : cand;
+      if (en == null) continue;
+      if (_mnemonic.validateMnemonic([...prior, en].join(' '))) {
+        out.add(cand);
+        if (out.length >= 3) break;
+      }
+    }
+    return out;
+  }
 
   bool get _complete => _words.length == _wordCount;
 
@@ -219,7 +251,9 @@ class _RecoveryScreenState extends ConsumerState<RecoveryScreen> {
                               : HZ.mono(size: 15),
                           decoration: InputDecoration(
                             border: InputBorder.none,
-                            hintText: 'الكلمة ${_arNum(_words.length + 1)}',
+                            hintText: _lastWordProfessional
+                                ? 'الكلمة الأخيرة — اختر من المقترحات الصالحة'
+                                : 'الكلمة ${_arNum(_words.length + 1)}',
                             hintStyle: HZ.sans(size: 14, c: HZ.faint),
                           ),
                         ),
