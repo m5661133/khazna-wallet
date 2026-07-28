@@ -93,6 +93,36 @@ class SetupScreen extends ConsumerWidget {
                   ],
                 ),
               ),
+              // حقل الإدخال يظهر عند التفعيل
+              if (cfg.passphraseEnabled)
+                ClayCard(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      ClayInset(
+                        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 4),
+                        child: TextField(
+                          onChanged: ctrl.setPassphrase,
+                          autocorrect: false,
+                          enableSuggestions: false,
+                          textCapitalization: TextCapitalization.none,
+                          style: HZ.mono(size: 15),
+                          decoration: InputDecoration(
+                            border: InputBorder.none,
+                            hintText: 'اكتب كلمة السرّ الإضافية',
+                            hintStyle: HZ.sans(size: 13, c: HZ.faint),
+                          ),
+                        ),
+                      ),
+                      const SizedBox(height: 10),
+                      Text(
+                        '⚠ تُنشئ محفظة مختلفة تماماً. نسيانها = ضياع كامل بلا استرجاع. '
+                        'احفظها في مكان مختلف عن الكلمات.',
+                        style: HZ.sans(size: 11, c: HZ.danger),
+                      ),
+                    ],
+                  ),
+                ),
 
               const Spacer(),
               GoldButton(

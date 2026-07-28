@@ -32,7 +32,11 @@ class _EntropyScreenState extends ConsumerState<EntropyScreen> {
     }
     // النظام: توليد مباشر
     final cfg = ref.read(setupProvider);
-    ref.read(walletSessionProvider.notifier).generate(count: cfg.walletCount, words: cfg.words);
+    ref.read(walletSessionProvider.notifier).generate(
+          count: cfg.walletCount,
+          words: cfg.words,
+          passphrase: cfg.effectivePassphrase,
+        );
     Navigator.push(context, MaterialPageRoute(builder: (_) => const ReviewScreen()));
   }
 

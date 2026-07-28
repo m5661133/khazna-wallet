@@ -51,6 +51,7 @@ class _CoinTossScreenState extends ConsumerState<CoinTossScreen> {
           count: cfg.walletCount,
           words: cfg.words,
           userEntropy: _toBytes(),
+          passphrase: cfg.effectivePassphrase,
         );
     Navigator.pushReplacement(
         context, MaterialPageRoute(builder: (_) => const ReviewScreen()));

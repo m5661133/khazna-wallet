@@ -154,6 +154,8 @@ class _WalletView extends StatelessWidget {
           _NetworkBlock(acc: acc),
           const SizedBox(height: 10),
         ],
+        // كلمة السرّ الإضافية (إن وُجدت) — قسم منفصل بتحذير
+        if (card.passphrase != null) _PassphraseCard(passphrase: card.passphrase!),
       ],
     );
   }
@@ -183,6 +185,45 @@ class _WordCell extends StatelessWidget {
           const Spacer(),
           if (ar != null)
             Text(ar, style: HZ.sans(size: 12, c: HZ.muted)),
+        ],
+      ),
+    );
+  }
+}
+
+/// بطاقة كلمة السرّ الإضافية — قسم منفصل بتحذير «احفظها في مكان مختلف».
+class _PassphraseCard extends StatelessWidget {
+  const _PassphraseCard({required this.passphrase});
+  final String passphrase;
+
+  @override
+  Widget build(BuildContext context) {
+    return ClayCard(
+      padding: const EdgeInsets.all(13),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Row(
+            children: [
+              const Icon(Icons.key_outlined, size: 16, color: HZ.danger),
+              const SizedBox(width: 7),
+              Text('كلمة السرّ الإضافية',
+                  style: HZ.sans(size: 13, w: FontWeight.w700, c: HZ.danger)),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Row(
+            children: [
+              _QrTile(data: passphrase, size: 44),
+              const SizedBox(width: 11),
+              Expanded(
+                child: Text(passphrase, style: HZ.mono(size: 13, c: HZ.ink)),
+              ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Text('✂ احفظها في مكان مختلف عن الكلمات — من يجدها مع الكلمات يملك المال.',
+              style: HZ.sans(size: 11, c: HZ.muted)),
         ],
       ),
     );

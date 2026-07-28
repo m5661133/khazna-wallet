@@ -9,16 +9,24 @@ class SetupConfig {
     this.walletCount = 3,
     this.words = 12,
     this.passphraseEnabled = false,
+    this.passphrase = '',
   });
 
   final int walletCount; // 1..7
   final int words; // 12 | 24
   final bool passphraseEnabled;
+  final String passphrase; // كلمة السرّ الإضافية (تُطبَّق على كل محافظ الجلسة)
 
-  SetupConfig copyWith({int? walletCount, int? words, bool? passphraseEnabled}) => SetupConfig(
+  /// كلمة السرّ الفعّالة (فارغة إن كان المفتاح مطفأ).
+  String get effectivePassphrase => passphraseEnabled ? passphrase.trim() : '';
+
+  SetupConfig copyWith(
+          {int? walletCount, int? words, bool? passphraseEnabled, String? passphrase}) =>
+      SetupConfig(
         walletCount: walletCount ?? this.walletCount,
         words: words ?? this.words,
         passphraseEnabled: passphraseEnabled ?? this.passphraseEnabled,
+        passphrase: passphrase ?? this.passphrase,
       );
 }
 
@@ -28,6 +36,7 @@ class SetupController extends StateNotifier<SetupConfig> {
   void setWalletCount(int n) => state = state.copyWith(walletCount: n.clamp(1, 7));
   void setWords(int w) => state = state.copyWith(words: w == 24 ? 24 : 12);
   void togglePassphrase(bool v) => state = state.copyWith(passphraseEnabled: v);
+  void setPassphrase(String p) => state = state.copyWith(passphrase: p);
 }
 
 final setupProvider =
