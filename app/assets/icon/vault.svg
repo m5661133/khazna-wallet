@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#EDE7DB"/>
+  <g transform="translate(512,512)" fill="none" stroke="#B8912B" stroke-width="34" stroke-linejoin="round" stroke-linecap="round">
+    <!-- جسم الخزنة -->
+    <rect x="-300" y="-300" width="600" height="600" rx="70"/>
+    <!-- باب دائري -->
+    <circle cx="0" cy="0" r="205"/>
+    <!-- قرص المزج الداخلي -->
+    <circle cx="0" cy="0" r="95" stroke="#3FCAA0"/>
+    <!-- مقابض القرص (أشعة) -->
+    <g stroke="#3FCAA0" stroke-width="30">
+      <line x1="0" y1="-150" x2="0" y2="-235"/>
+      <line x1="0" y1="150" x2="0" y2="235"/>
+      <line x1="-150" y1="0" x2="-235" y2="0"/>
+      <line x1="150" y1="0" x2="235" y2="0"/>
+    </g>
+  </g>
+</svg>
