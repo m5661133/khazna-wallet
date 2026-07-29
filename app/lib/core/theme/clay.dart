@@ -71,10 +71,17 @@ class ClayInset extends StatelessWidget {
 
 /// الزر الذهبي البطل (CTA).
 class GoldButton extends StatelessWidget {
-  const GoldButton({super.key, required this.label, this.icon, this.onTap, this.danger = false});
+  const GoldButton(
+      {super.key,
+      required this.label,
+      this.icon,
+      this.imageAsset,
+      this.onTap,
+      this.danger = false});
 
   final String label;
   final IconData? icon;
+  final String? imageAsset;
   final VoidCallback? onTap;
   final bool danger;
 
@@ -104,7 +111,13 @@ class GoldButton extends StatelessWidget {
           child: Row(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              if (icon != null) ...[
+              if (imageAsset != null) ...[
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(9),
+                  child: Image.asset(imageAsset!, width: 30, height: 30, fit: BoxFit.cover),
+                ),
+                const SizedBox(width: 10),
+              ] else if (icon != null) ...[
                 Icon(icon, size: 19, color: danger ? Colors.white : const Color(0xFF3A2E08)),
                 const SizedBox(width: 8),
               ],
@@ -123,9 +136,10 @@ class GoldButton extends StatelessWidget {
 
 /// زر ثانوي طيني (شبح).
 class GhostButton extends StatelessWidget {
-  const GhostButton({super.key, required this.label, this.onTap});
+  const GhostButton({super.key, required this.label, this.imageAsset, this.onTap});
 
   final String label;
+  final String? imageAsset;
   final VoidCallback? onTap;
 
   @override
@@ -141,7 +155,19 @@ class GhostButton extends StatelessWidget {
           boxShadow: HZ.raisedSm,
         ),
         alignment: Alignment.center,
-        child: Text(label, style: HZ.sans(size: 14, w: FontWeight.w600, c: HZ.ink)),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            if (imageAsset != null) ...[
+              ClipRRect(
+                borderRadius: BorderRadius.circular(8),
+                child: Image.asset(imageAsset!, width: 26, height: 26, fit: BoxFit.cover),
+              ),
+              const SizedBox(width: 9),
+            ],
+            Text(label, style: HZ.sans(size: 14, w: FontWeight.w600, c: HZ.ink)),
+          ],
+        ),
       ),
     );
   }

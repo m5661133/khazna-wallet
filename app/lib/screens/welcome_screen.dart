@@ -50,13 +50,14 @@ class WelcomeScreen extends StatelessWidget {
               const Spacer(flex: 3),
               GoldButton(
                 label: 'أنشئ محفظة جديدة',
-                icon: Icons.arrow_back, // في RTL يشير للأمام
+                imageAsset: 'assets/icons/opt_create.png',
                 onTap: () => Navigator.push(
                     context, MaterialPageRoute(builder: (_) => const SetupScreen())),
               ),
               const SizedBox(height: 10),
               GhostButton(
                 label: 'استرجاع محفظة موجودة',
+                imageAsset: 'assets/icons/opt_recover.png',
                 onTap: () => Navigator.push(
                     context, MaterialPageRoute(builder: (_) => const RecoveryScreen())),
               ),

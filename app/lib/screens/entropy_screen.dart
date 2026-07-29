@@ -22,7 +22,7 @@ class _EntropyScreenState extends ConsumerState<EntropyScreen> {
 
   void _proceed() {
     if (_selected == 1) {
-      Navigator.push(context, MaterialPageRoute(builder: (_) => const CoinTossScreen()));
+      _goToCoinToss();
       return;
     }
     if (_selected == 2) {
@@ -30,7 +30,11 @@ class _EntropyScreenState extends ConsumerState<EntropyScreen> {
           MaterialPageRoute(builder: (_) => const RecoveryScreen(professional: true)));
       return;
     }
-    // النظام: توليد مباشر
+    _goToSystemReview();
+  }
+
+  /// النظام: توليد مباشر ثم مراجعة.
+  void _goToSystemReview() {
     final cfg = ref.read(setupProvider);
     ref.read(walletSessionProvider.notifier).generate(
           count: cfg.walletCount,
@@ -38,6 +42,22 @@ class _EntropyScreenState extends ConsumerState<EntropyScreen> {
           passphrase: cfg.effectivePassphrase,
         );
     Navigator.push(context, MaterialPageRoute(builder: (_) => const ReviewScreen()));
+  }
+
+  void _goToCoinToss() {
+    Navigator.push(context, MaterialPageRoute(builder: (_) => const CoinTossScreen()));
+  }
+
+  /// نقر بطاقة «عشوائية النظام»: يحدّد ويتابع مباشرة.
+  void _selectSystemAndGo() {
+    setState(() => _selected = 0);
+    _goToSystemReview();
+  }
+
+  /// نقر بطاقة «القرعة»: يحدّد ويتابع مباشرة.
+  void _selectCoinTossAndGo() {
+    setState(() => _selected = 1);
+    _goToCoinToss();
   }
 
   /// بوابة تحذير قبل الوضع المحترف — يجب تأكيد واعٍ.
@@ -69,7 +89,11 @@ class _EntropyScreenState extends ConsumerState<EntropyScreen> {
         ),
       ),
     );
-    if (ok == true) setState(() => _selected = 2);
+    if (ok == true && mounted) {
+      setState(() => _selected = 2);
+      Navigator.push(context,
+          MaterialPageRoute(builder: (_) => const RecoveryScreen(professional: true)));
+    }
   }
 
   @override
@@ -98,22 +122,22 @@ class _EntropyScreenState extends ConsumerState<EntropyScreen> {
               const SizedBox(height: 16),
 
               _Option(
-                icon: '✓',
+                imageAsset: 'assets/icons/opt_system.png',
                 title: 'عشوائية النظام',
                 badge: 'افتراضي',
                 body: 'مولّد آمن مدمج. لا يحتاج أي خطوة منك.',
                 selected: _selected == 0,
-                onTap: () => setState(() => _selected = 0),
+                onTap: _selectSystemAndGo,
               ),
               _Option(
-                icon: '🪙',
+                imageAsset: 'assets/icons/opt_cointoss.png',
                 title: 'القرعة — أضِف عشوائيتك',
                 body: 'ارمِ عملة معدنية؛ تُمزَج مع النظام فتزيد الأمان ولا تُضعفه. (بديل النرد)',
                 selected: _selected == 1,
-                onTap: () => setState(() => _selected = 1),
+                onTap: _selectCoinTossAndGo,
               ),
               _Option(
-                icon: '⚙️',
+                imageAsset: 'assets/icons/opt_pro.png',
                 title: 'وضع محترف — اختيار الكلمات يدوياً 🔒',
                 warn:
                     'اختيار كلمات سهلة التوقّع من أشهر أسباب سرقة المال. عقلك ليس عشوائياً — ما يخطر ببالك يخطر ببال غيرك.',
@@ -123,11 +147,7 @@ class _EntropyScreenState extends ConsumerState<EntropyScreen> {
 
               const Spacer(),
               GoldButton(
-                label: switch (_selected) {
-                  1 => 'ابدأ القرعة',
-                  2 => 'أدخِل كلماتك',
-                  _ => 'ولِّد المحافظ',
-                },
+                label: 'ابدأ الإنشاء',
                 icon: Icons.arrow_back,
                 onTap: _proceed,
               ),
@@ -141,7 +161,7 @@ class _EntropyScreenState extends ConsumerState<EntropyScreen> {
 
 class _Option extends StatelessWidget {
   const _Option({
-    required this.icon,
+    required this.imageAsset,
     required this.title,
     this.body,
     this.badge,
@@ -150,7 +170,8 @@ class _Option extends StatelessWidget {
     this.onTap,
   });
 
-  final String icon, title;
+  final String imageAsset;
+  final String title;
   final String? body, badge, warn;
   final bool selected;
   final VoidCallback? onTap;
@@ -171,16 +192,9 @@ class _Option extends StatelessWidget {
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Container(
-              width: 40,
-              height: 40,
-              decoration: BoxDecoration(
-                color: HZ.cream,
-                borderRadius: BorderRadius.circular(12),
-                boxShadow: HZ.raisedSm,
-              ),
-              alignment: Alignment.center,
-              child: Text(icon, style: const TextStyle(fontSize: 17)),
+            ClipRRect(
+              borderRadius: BorderRadius.circular(12),
+              child: Image.asset(imageAsset, width: 46, height: 46, fit: BoxFit.cover),
             ),
             const SizedBox(width: 13),
             Expanded(
