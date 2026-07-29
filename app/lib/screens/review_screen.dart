@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hirz_core/hirz_core.dart';
 import 'package:qr_flutter/qr_flutter.dart';
@@ -219,6 +220,8 @@ class _PassphraseCard extends StatelessWidget {
               Expanded(
                 child: Text(passphrase, style: HZ.mono(size: 13, c: HZ.ink)),
               ),
+              const SizedBox(width: 8),
+              _CopyBtn(value: passphrase, danger: true),
             ],
           ),
           const SizedBox(height: 8),
@@ -310,6 +313,25 @@ class _NetworkBlock extends StatelessWidget {
               ),
             ],
           ),
+          const SizedBox(height: 11),
+          // تحذير: المفتاح الخاص = مفتاح الخزنة
+          ClayInset(
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                const Icon(Icons.warning_amber_rounded, size: 15, color: HZ.danger),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    'المفتاح الخاص هو مفتاح الخزنة — إذا ضاع أو سُرق، ضاعت فلوسك. '
+                    'لا تشاركه، ولا تصوّره، ولا ترفعه على الإنترنت.',
+                    style: HZ.sans(size: 11, c: const Color(0xFFB85049)),
+                  ),
+                ),
+              ],
+            ),
+          ),
         ],
       ),
     );
@@ -339,10 +361,59 @@ class _KeyCol extends StatelessWidget {
             style: HZ.sans(size: 10.5, w: FontWeight.w600, c: danger ? HZ.danger : HZ.muted)),
         const SizedBox(height: 3),
         Text(_short(value), style: HZ.mono(size: 10, c: HZ.ink), textAlign: TextAlign.center),
+        const SizedBox(height: 5),
+        _CopyBtn(value: value, danger: danger),
       ],
     );
   }
 
   static String _short(String a) =>
       a.length > 16 ? '${a.substring(0, 9)}…${a.substring(a.length - 5)}' : a;
+}
+
+/// زر نسخ القيمة كاملة إلى الحافظة، مع تأكيد. للمفتاح الخاص يضيف تنبيه أمان.
+class _CopyBtn extends StatelessWidget {
+  const _CopyBtn({required this.value, required this.danger});
+  final String value;
+  final bool danger;
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      onTap: () {
+        Clipboard.setData(ClipboardData(text: value));
+        ScaffoldMessenger.of(context)
+          ..hideCurrentSnackBar()
+          ..showSnackBar(SnackBar(
+            behavior: SnackBarBehavior.floating,
+            duration: const Duration(seconds: 3),
+            backgroundColor: HZ.ink,
+            content: Text(
+              danger
+                  ? 'نُسخ المفتاح الخاص ✓  امسح الحافظة بعد اللصق'
+                  : 'نُسخ العنوان ✓',
+              style: HZ.sans(size: 12.5, c: Colors.white),
+            ),
+          ));
+      },
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 5),
+        decoration: BoxDecoration(
+          color: HZ.cream,
+          borderRadius: BorderRadius.circular(9),
+          boxShadow: HZ.raisedSm,
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(Icons.copy_rounded, size: 12, color: danger ? HZ.danger : HZ.goldDeep),
+            const SizedBox(width: 5),
+            Text('نسخ',
+                style: HZ.sans(
+                    size: 11, w: FontWeight.w700, c: danger ? HZ.danger : HZ.goldDeep)),
+          ],
+        ),
+      ),
+    );
+  }
 }

@@ -147,9 +147,19 @@ class _CoinTossScreenState extends ConsumerState<CoinTossScreen> {
               if (!_done)
                 Row(
                   children: [
-                    Expanded(child: _TossBtn(label: 'صورة', sub: '(١)', onTap: () => _toss(true))),
+                    Expanded(
+                        child: _TossBtn(
+                            image: 'assets/icons/coin_sura.png',
+                            label: 'صورة',
+                            sub: '(١)',
+                            onTap: () => _toss(true))),
                     const SizedBox(width: 12),
-                    Expanded(child: _TossBtn(label: 'كتابة', sub: '(٠)', onTap: () => _toss(false))),
+                    Expanded(
+                        child: _TossBtn(
+                            image: 'assets/icons/coin_kataba.png',
+                            label: 'كتابة',
+                            sub: '(٠)',
+                            onTap: () => _toss(false))),
                   ],
                 ),
               const SizedBox(height: 10),
@@ -169,8 +179,9 @@ class _CoinTossScreenState extends ConsumerState<CoinTossScreen> {
 }
 
 class _TossBtn extends StatelessWidget {
-  const _TossBtn({required this.label, required this.sub, required this.onTap});
-  final String label, sub;
+  const _TossBtn(
+      {required this.image, required this.label, required this.sub, required this.onTap});
+  final String image, label, sub;
   final VoidCallback onTap;
 
   @override
@@ -178,7 +189,7 @@ class _TossBtn extends StatelessWidget {
     return GestureDetector(
       onTap: onTap,
       child: Container(
-        padding: const EdgeInsets.symmetric(vertical: 18),
+        padding: const EdgeInsets.symmetric(vertical: 14),
         decoration: BoxDecoration(
           color: HZ.cream,
           borderRadius: BorderRadius.circular(18),
@@ -186,8 +197,13 @@ class _TossBtn extends StatelessWidget {
         ),
         child: Column(
           children: [
-            Text(label, style: HZ.serif(size: 20, c: HZ.goldDeep)),
-            Text(sub, style: HZ.mono(size: 12, c: HZ.muted)),
+            ClipRRect(
+              borderRadius: BorderRadius.circular(16),
+              child: Image.asset(image, width: 72, height: 72, fit: BoxFit.cover),
+            ),
+            const SizedBox(height: 8),
+            Text('$label $sub',
+                style: HZ.serif(size: 17, c: HZ.goldDeep)),
           ],
         ),
       ),
