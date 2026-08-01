@@ -28,7 +28,16 @@ class _RecoveryScreenState extends ConsumerState<RecoveryScreen> {
   int _wordCount = 12; // 12 | 24
   final List<String> _words = []; // الكلمات المؤكّدة (باللغة المختارة)
   final _input = TextEditingController();
+  bool _usePassphrase = false; // هل استخدم المستخدم كلمة سرّ إضافية؟
+  final _passCtrl = TextEditingController();
   String _error = '';
+
+  @override
+  void dispose() {
+    _input.dispose();
+    _passCtrl.dispose();
+    super.dispose();
+  }
 
   Khazna get _kh => Khazna.instance;
   final _mnemonic = MnemonicService(WordList.english());
@@ -113,7 +122,8 @@ class _RecoveryScreenState extends ConsumerState<RecoveryScreen> {
     }
     try {
       ref.read(walletSessionProvider.notifier).restore(english.join(' '),
-          label: widget.professional ? 'محفظة مختارة' : 'محفظة مسترجَعة');
+          label: widget.professional ? 'محفظة مختارة' : 'محفظة مسترجَعة',
+          passphrase: _usePassphrase ? _passCtrl.text.trim() : '');
       Navigator.pushReplacement(
           context, MaterialPageRoute(builder: (_) => const ReviewScreen()));
     } catch (_) {
@@ -269,7 +279,50 @@ class _RecoveryScreenState extends ConsumerState<RecoveryScreen> {
                 ),
               ],
 
-              const SizedBox(height: 12),
+              const SizedBox(height: 10),
+              // كلمة السرّ الإضافية — ضرورية إن استُخدمت عند الإنشاء، وإلا فتحت محفظة خاطئة
+              GestureDetector(
+                behavior: HitTestBehavior.opaque,
+                onTap: () => setState(() => _usePassphrase = !_usePassphrase),
+                child: Row(
+                  children: [
+                    const Icon(Icons.key_outlined, size: 15, color: HZ.goldDeep),
+                    const SizedBox(width: 7),
+                    Expanded(
+                      child: Text('استخدمتُ كلمة سرّ إضافية',
+                          style: HZ.sans(size: 12.5, w: FontWeight.w600, c: HZ.ink)),
+                    ),
+                    _MiniSwitch(
+                      on: _usePassphrase,
+                      onTap: () => setState(() => _usePassphrase = !_usePassphrase),
+                    ),
+                  ],
+                ),
+              ),
+              if (_usePassphrase) ...[
+                const SizedBox(height: 8),
+                ClayInset(
+                  padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 4),
+                  child: TextField(
+                    controller: _passCtrl,
+                    autocorrect: false,
+                    enableSuggestions: false,
+                    textCapitalization: TextCapitalization.none,
+                    keyboardType: TextInputType.visiblePassword,
+                    onChanged: (_) => setState(() {}),
+                    style: HZ.mono(size: 14),
+                    decoration: InputDecoration(
+                      border: InputBorder.none,
+                      hintText: 'اكتب كلمة السرّ نفسها بالضبط',
+                      hintStyle: HZ.sans(size: 12.5, c: HZ.faint),
+                    ),
+                  ),
+                ),
+                const SizedBox(height: 6),
+                Text('يجب أن تطابق ما استخدمتَه عند الإنشاء حرفاً بحرف — غيرها = محفظة أخرى.',
+                    style: HZ.sans(size: 11, c: HZ.danger)),
+              ],
+              const SizedBox(height: 10),
               _ValidBar(
                 filled: _words.length,
                 total: _wordCount,
@@ -290,6 +343,44 @@ class _RecoveryScreenState extends ConsumerState<RecoveryScreen> {
 
   static String _arNum(int n) =>
       n.toString().replaceAllMapped(RegExp(r'\d'), (m) => '٠١٢٣٤٥٦٧٨٩'[int.parse(m[0]!)]);
+}
+
+/// مفتاح صغير طيني (كلمة السرّ الإضافية).
+class _MiniSwitch extends StatelessWidget {
+  const _MiniSwitch({required this.on, required this.onTap});
+  final bool on;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      onTap: onTap,
+      child: Container(
+        width: 44,
+        height: 26,
+        decoration: BoxDecoration(
+          gradient: on ? HZ.goldGradient : null,
+          color: on ? null : HZ.cream,
+          borderRadius: BorderRadius.circular(20),
+          boxShadow: HZ.raisedSm,
+        ),
+        child: AnimatedAlign(
+          duration: const Duration(milliseconds: 160),
+          alignment: on ? Alignment.centerLeft : Alignment.centerRight,
+          child: Container(
+            width: 20,
+            height: 20,
+            margin: const EdgeInsets.all(3),
+            decoration: const BoxDecoration(
+              color: Colors.white,
+              shape: BoxShape.circle,
+              boxShadow: HZ.raisedSm,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
 }
 
 class _Toggle extends StatelessWidget {
